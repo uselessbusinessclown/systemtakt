@@ -1,58 +1,66 @@
-"""Der exakte Optimierer (src/lib/pesp_sym.py) an kleinen Netzen mit bekannter Lösung."""
-import pytest
+"""Der exakte Optimierer (src/lib/pesp_sym.py) an Netzen mit bekannter Lösung.
 
-pytest.importorskip("scipy")
-import pesp_sym  # noqa: E402
+Braucht SciPy; ohne wird der Test übersprungen.
+"""
+import sys
+import unittest
+
+from _daten import ROOT
+
+sys.path.insert(0, str(ROOT / "src" / "lib"))
+try:
+    import pesp_sym
+except ImportError:  # scipy fehlt
+    pesp_sym = None
 
 
-def _kante(a, b, t, w=1.0):
+def kante(a, b, t, w=1.0):
     return (a, b, t, t, w, 0.0, w, 0.0)
 
 
-def _pruefe_taktbedingung(r):
-    phi, off = r["phi"], r["offsets"]
-    for a, b, t, r1, r2, *_ in r["kanten"]:
-        assert r1 >= t and r2 >= t
-        assert ((phi[b] - off[b]["a1"]) - (phi[a] + off[a]["d1"]) - r1) % 30 == 0
-        assert ((phi[a] - off[a]["a2"]) - (phi[b] + off[b]["d2"]) - r2) % 30 == 0
-    for o in off.values():
-        assert all(2 <= v <= 5 for v in o.values())
+@unittest.skipIf(pesp_sym is None, "SciPy nicht installiert")
+class Optimierer(unittest.TestCase):
+    def loesen(self, rows, anker="A"):
+        r = pesp_sym.solve(rows, anchor=anker, time_limit=30)
+        self.assertIsNotNone(r)
+        self.assertTrue(r["optimal"])
+        self.pruefe_taktbedingung(r)
+        return r
+
+    def pruefe_taktbedingung(self, r):
+        phi, off = r["phi"], r["offsets"]
+        for a, b, t, r1, r2, *_ in r["kanten"]:
+            self.assertGreaterEqual(min(r1, r2), t)
+            self.assertEqual(((phi[b] - off[b]["a1"]) - (phi[a] + off[a]["d1"]) - r1) % 30, 0)
+            self.assertEqual(((phi[a] - off[a]["a2"]) - (phi[b] + off[b]["d2"]) - r2) % 30, 0)
+        for o in off.values():
+            self.assertTrue(all(2 <= v <= 5 for v in o.values()), o)
+
+    def test_einzelkante_ohne_zuschlag(self):
+        """Hin und zurück schließen zum Kreis: 2·T + (a1_b + d1_a + a2_a + d2_b) ≡ 0 (mod 30),
+        mit Fenstern von je 2 bis 5 Minuten. Für T = 37 reicht die Fenstersumme 16."""
+        r = self.loesen([kante("A", "B", 37)])
+        self.assertEqual(r["phi"]["A"], 0)
+        (_, _, _, _, _, p1, p2, *_), = r["kanten"]
+        self.assertEqual((p1, p2), (0, 0))
+        self.assertEqual(r["reserve_pct"], 0)
+
+    def test_einzelkante_mit_kleinstem_zuschlag(self):
+        """Für T = 64 bräuchte es die Fenstersumme 22, erlaubt sind höchstens 20:
+        zwei Minuten Zuschlag sind der kleinste Ausweg."""
+        r = self.loesen([kante("A", "B", 64)])
+        (_, _, _, _, _, p1, p2, *_), = r["kanten"]
+        self.assertEqual(p1 + p2, 2)
+
+    def test_dreieck_bleibt_taktkonform(self):
+        r = self.loesen([kante("A", "B", 31), kante("B", "C", 31), kante("A", "C", 31)])
+        self.assertGreater(r["kosten"], 0)
+
+    def test_anker_verschiebt_nur(self):
+        """Welcher Bahnhof auf :00 liegt, ändert den Zielfunktionswert nicht (Ergebnis 3)."""
+        rows = [kante("A", "B", 31), kante("B", "C", 44), kante("A", "C", 58), kante("C", "D", 27)]
+        self.assertEqual(len({self.loesen(rows, a)["kosten"] for a in "ABCD"}), 1)
 
 
-def test_einzelkante_ohne_reserve_wenn_die_fenster_reichen():
-    """Hin und zurück müssen zusammen ein Vielfaches von 30 ergeben:
-    2·T + (a1_b + d1_a + a2_a + d2_b) ≡ 0 (mod 30), mit Fenstern von je 2 bis 5 Minuten.
-    Für T = 37 reicht eine Fenstersumme von 16 — kein Zuschlag nötig."""
-    r = pesp_sym.solve([_kante("A", "B", 37)], anchor="A", time_limit=30)
-    assert r is not None and r["optimal"]
-    assert r["phi"]["A"] == 0
-    (_, _, _, r1, r2, p1, p2, *_), = r["kanten"]
-    assert (p1, p2) == (0, 0)
-    assert r["reserve_pct"] == 0
-    _pruefe_taktbedingung(r)
-
-
-def test_einzelkante_mit_minimalem_zuschlag():
-    """Für T = 64 bräuchte es eine Fenstersumme von 22, erlaubt sind höchstens 20.
-    Der kleinste Ausweg sind zwei Minuten Zuschlag, verteilt auf beide Richtungen."""
-    r = pesp_sym.solve([_kante("A", "B", 64)], anchor="A", time_limit=30)
-    assert r is not None and r["optimal"]
-    (_, _, _, r1, r2, p1, p2, *_), = r["kanten"]
-    assert p1 + p2 == 2
-    _pruefe_taktbedingung(r)
-
-
-def test_kreis_erzwingt_reserve_und_bleibt_taktkonform():
-    """Ein Dreieck mit unpassenden Fahrzeiten kann nicht ohne Zuschlag schließen."""
-    rows = [_kante("A", "B", 31), _kante("B", "C", 31), _kante("A", "C", 31)]
-    r = pesp_sym.solve(rows, anchor="A", time_limit=30)
-    assert r is not None and r["optimal"]
-    assert r["kosten"] > 0
-    _pruefe_taktbedingung(r)
-
-
-def test_anker_verschiebt_nur():
-    """Der Anker ändert den Zielfunktionswert nicht (Ergebnis 3 der Studie)."""
-    rows = [_kante("A", "B", 31), _kante("B", "C", 44), _kante("A", "C", 58), _kante("C", "D", 27)]
-    werte = {pesp_sym.solve(rows, anchor=a, time_limit=30)["kosten"] for a in "ABCD"}
-    assert len(werte) == 1
+if __name__ == "__main__":
+    unittest.main()

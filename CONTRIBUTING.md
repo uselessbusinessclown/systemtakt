@@ -31,24 +31,22 @@ cd src/web && npm install
 
 ## Vor dem Pull Request
 
-Die drei Prüfungen, die auch im CI laufen:
+Die Prüfungen, die auch im CI laufen:
 
 ```bash
 python -m compileall -q src && python tools/check_bootstrap.py && python tools/check_links.py
+python -m unittest discover -s tests
 ```
 
-Dazu die Regressionstests (`pip install -r requirements-dev.txt`, Laufzeit wenige
-Sekunden):
+Die Tests in `tests/` prüfen `data/bahn.db` gegen die beiden Zusagen der Studie: Jeder
+Halt an einem Vollknoten liegt in dessen Fenster, und keine Kante wird schneller befahren
+als heute. Wer die Datenbank neu baut, prüft sie vor dem Einchecken; eine andere Datei
+lässt sich mit `SYSTEMTAKT_DB=pfad/zur/bahn.db` prüfen. `make pruefen` fährt alles zusammen.
 
-```bash
-make test        # oder: python -m pytest tests -q
-```
-
-Sie prüfen die Datenbank, nicht den Code allein: dass jede Kante die Taktbedingung in
-beiden Richtungen erfüllt, keine schneller fährt als heute, jeder Halt an einem Vollknoten
-im Knotenfenster liegt und die Zahlen im README mit der Datenbank übereinstimmen. Nach
-einem eigenen `make all` gehören sie zuerst gerechnet. Wer eine Zahl im README ändert,
-ändert damit einen Test — gewollt.
+Dieselben Tests vergleichen auch die Kennzahlen im README mit der Datenbank: Wer eine
+Zahl im README ändert, ohne die Datenbank zu ändern (oder umgekehrt), bekommt einen
+roten Test — gewollt. Die Prüfung des Optimierers (`tests/test_optimierer.py`) braucht
+SciPy und wird ohne es übersprungen.
 
 Zusätzlich, wenn `ruff` installiert ist:
 

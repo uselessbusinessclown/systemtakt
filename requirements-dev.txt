@@ -1,2 +1,0 @@
-# Nur für die Regressionstests unter tests/ (make test)
-pytest>=8.0

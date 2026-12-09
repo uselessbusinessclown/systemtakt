@@ -80,7 +80,7 @@ Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
 
 ### Offen: Jede sechste Knoten-zu-Knoten-Fahrt verpasst ihre Soll-Lage
 
-Aufgefallen beim Schreiben der Tests unter [`tests/`](../tests/). Von den 2.754
+Aufgefallen beim Schreiben von [`tests/test_zuege.py`](../tests/test_zuege.py). Von den 2.754
 Fahrten zwischen zwei benachbarten Vollknoten im Tagesfahrplan treffen 2.286 die
 Soll-Fahrzeit aus `itf_ergebnis` genau. Die übrigen **468** brauchen 30, 60 oder 90
 Minuten länger — zusammen 17.550 Zugminuten je Tag. Taktkonform ist das (die Tests
@@ -115,12 +115,12 @@ Taktlage für diese Linien beheben lässt, ist nicht untersucht.
 * **Die Lizenz nennt keinen Rechteinhaber.** In [`LICENSE`](../LICENSE) steht
   „Copyright (c) 2026" ohne Namen.
 * **Erledigt: Tests.** [`tests/`](../tests/) prüft im CI an der eingecheckten Datenbank,
-  ob der Plan das Modell einhält: Taktbedingung beider Richtungen je Kante, keine Kante
-  unter der heute schnellsten Fahrt, jeder Halt an einem Vollknoten im Knotenfenster,
-  Knoten-zu-Knoten-Zeiten im Fahrplan gleich der Soll-Zeit (modulo 30), die Kennzahlen
-  im README gegen die Datenbank, und der Optimierer an kleinen Netzen mit bekannter
-  Lösung. *Nicht* geprüft wird, ob die Lösung optimal ist — dafür steht weiter der
-  Nachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
+  ob der Plan das Modell einhält: jeder Halt an einem Vollknoten im Fenster seiner
+  Richtung, nichts schneller als heute (Netzkante, Knotenabschnitt, Teilstrecke), die
+  Taktbedingung beider Richtungen je Kante, Knotenabschnitte gleich der Soll-Zeit modulo
+  30, die Kennzahlen im README gegen die Datenbank, und der Optimierer an kleinen Netzen
+  mit bekannter Lösung. *Nicht* geprüft wird, ob die Lösung optimal ist — dafür steht
+  weiter der Nachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
 
 ---
 

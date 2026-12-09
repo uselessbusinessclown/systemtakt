@@ -14,6 +14,7 @@
 
 ```bash
 python -m compileall -q src && python tools/check_bootstrap.py && python tools/check_links.py
+python -m unittest discover -s tests
 ```
 
 - [ ] durchgelaufen

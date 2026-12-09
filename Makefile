@@ -87,12 +87,12 @@ pruefen:
 	$(PY) -m compileall -q $(SRC)
 	$(PY) tools/check_bootstrap.py
 	$(PY) tools/check_links.py
+	$(PY) -m unittest discover -s tests
 	@command -v ruff >/dev/null && ruff check $(SRC) tests || echo "ruff nicht installiert — übersprungen"
-	$(MAKE) test
 
-## Regressionstests: hält der Plan in der Datenbank das Modell ein?
+## Nur die Regressionstests (SYSTEMTAKT_DB=pfad/zur/bahn.db für eine andere Datenbank)
 test:
-	$(PY) -m pytest tests -q
+	$(PY) -m unittest discover -s tests
 
 clean:
 	rm -rf data/gtfs_fv
