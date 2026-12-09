@@ -26,7 +26,12 @@ best={}
 for tid,(kat,korr,vs,ns,dur,vt) in TS.items():
     if kat!='ICE-SPRINTER' or not dur: continue
     if korr not in best or dur<best[korr][0]: best[korr]=(dur,tid)
-cur.execute("DELETE FROM sprinter_soll"); rows=[]
+# sprinter_soll wurde früher nur geleert, nie angelegt — auf einer frisch aufgebauten Datenbank
+# brach der Schritt deshalb ab.
+cur.executescript("""DROP TABLE IF EXISTS sprinter_soll;
+CREATE TABLE sprinter_soll(korridor TEXT PRIMARY KEY, relation TEXT, knoten_a TEXT, phi_a INT,
+ knoten_b TEXT, phi_b INT, abfahrt TEXT, ankunft TEXT, t_heute_best INT, t_soll INT,
+ delta INT, bewertung TEXT);"""); rows=[]
 for k,(dur,tid) in sorted(best.items()):
     path=[x for x in seq[tid] if x in PHI]
     if len(path)<2: continue

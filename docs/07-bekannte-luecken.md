@@ -2,27 +2,195 @@
 
 [`06-grenzen.md`](06-grenzen.md) benennt die **fachlichen** Grenzen: was die Untersuchung
 inhaltlich nicht leistet. Dieses Blatt hält die **handwerklichen** Lücken fest — die
-Stellen, an denen `make all` heute nicht durchläuft oder nur deshalb durchläuft, weil ein
-Zwischenergebnis eingecheckt ist.
+Stellen, an denen `make all` nicht durchlief oder nur deshalb durchlief, weil ein
+Zwischenergebnis eingecheckt war.
 
-Die Ergebnisse selbst sind davon nicht berührt: `data/bahn.db`, die CSV-Ausleitung und
-alle Dokumente unter `output/` stammen aus vollständigen Läufen. Wer sie nachrechnen will,
-stößt aber auf das Folgende.
+Stand jetzt: Jede Tabelle in `data/bahn.db` (bis auf eine, siehe unten), jedes
+Zwischenergebnis unter `data/` und jede Ausgabe hat einen Erzeuger im Makefile, und kein
+aktives Skript liest mehr etwas, das nur `src/legacy/` herstellt. Geprüft ist das mit einem
+Lauf aller Schritte ab `make analyse` in Makefile-Reihenfolge auf der mitgelieferten
+Datenbank; `make daten` braucht die GTFS-Rohdaten aus dem Netz und ist dabei nicht
+mitgelaufen.
 
 ---
 
-## Die Pipeline kann `itf_ergebnis` nicht neu aufbauen
+## Offen
 
-Die Tabelle `itf_ergebnis` hält die optimierten Soll-Fahrzeiten je Netzkante. In der
-mitgelieferten Datenbank hat sie das Schema der Fassung 4 — richtungsgetrennt, mit
-`t_soll_r1` und `t_soll_r2`.
+### Die Frankfurter Varianten sind nicht ziffergenau nachzurechnen
 
-**Kein Skript der aktiven Pipeline erzeugt diese Tabelle.** Angelegt wird sie nur in
-`src/legacy/optimize.py`, `src/legacy/rebuild.py` und `src/legacy/apply_n1.py` — und dort
-im alten Schema der Fassung 3 mit einer einzigen Spalte `t_soll`. Das Skript, das die
-Fassung-4-Fassung geschrieben hat, ist nicht im Repository.
+`src/26_frankfurt_rechnen.py` (vormals `legacy/variant.py`) löst die Varianten V0–V2
+heuristisch, mit simuliertem Ausglühen und festem Startwert. Mit dem Code im Repository
+trifft V0 die eingecheckte `data/varianten.json` (13 934,3 gegen 13 934,8), V1 und V2 nicht:
 
-Solange das so ist, ist `data/bahn.db` für diese Tabelle die einzige Quelle.
+| Variante | eingecheckt | 240 Läufe (Vorgabe) | 1 500 Läufe |
+|---|---|---|---|
+| V1 (Sprinter am Flughafen) | 20 907,6 | 21 633,1 | 19 734,1 |
+| V2 (alles am Flughafen) | 15 979,2 | 17 542,7 | 16 727,1 |
+
+Die eingecheckten Werte stammen also aus einer anderen Fassung des Skripts oder einem
+anderen Startwert. Am Befund ändert das nichts — der Status quo bleibt in jedem Lauf die
+beste Variante —, wohl aber an den Prozentzahlen. `17_frankfurt_varianten.py` leitet seine
+Bewertungstexte („Taktqualität 43 % schlechter“) deshalb jetzt aus den Zahlen ab, statt sie
+fest zu verdrahten. Eine exakte Lösung mit `lib/pesp.py` würde die Streuung beseitigen.
+
+### Die finale Lösung K20 ist nicht nachzurechnen, nur zu bewahren
+
+`12_optimize_final.py` löst K20 mit 900 s Zeitlimit, und HiGHS beweist in dieser Zeit keine
+Optimalität. Was es bis zum Limit findet, hängt von der Maschine und ihrer Auslastung ab.
+Drei Neuläufe auf der Prüfmaschine trafen die eingecheckte Lösung (Zielfunktion 26 848,8)
+nicht: 26 913,4 und 29 384,9, beide unter Last.
+
+Damit ein Neulauf auf einem langsameren Rechner nicht den ganzen Fahrplan verschiebt,
+überschreibt `12_optimize_final.py` eine vorhandene `data/pesp_sym_K20.json` nur noch mit
+einer besseren Lösung. Wer bewusst neu rechnen will, löscht die Datei vorher.
+
+Die übrigen exakten Läufe kamen trotz Zeitlimit identisch heraus: Knotenzahl-Studie,
+kuratierte Mengen, Beschleunigungsvergleich und alle acht Zentrierungsläufe (bis auf eine
+Rundung in der letzten Stelle eines Knotengewichts: Hannover 753,5 statt 753,6).
+
+Die Tabelle `takt_varianten` wies T1 bisher als „Optimalität bewiesen“ aus, obwohl die
+Lösung K20 am Zeitlimit endet. `27_takt_varianten.py` schreibt jetzt, was der Löser
+meldet. Ebenso korrigiert: der größte Zuschlag von T1 stand auf 29 Minuten — der Wert der
+Fassung 3; in der Lösung K20 sind es 26.
+
+### Zwei Taktlagen hängen an der Gleitkommarundung
+
+`19_ist_takt.py` wertet eine Linie an einem Knoten nur aus, wenn sie dort mindestens eine
+Abfahrt je Tag hat (`tot<1.0` scheidet aus). Bei rund 40 Lagen ist es genau eine Abfahrt,
+als Summe von Monatsanteilen gerechnet; ob die Summe dann 1,0 oder 0,999… ergibt, hängt von
+der Reihenfolge der Additionen ab. Der Neulauf ergibt 474 statt 472 Lagen (ICE 11 in
+Stuttgart, ICE 12 in Hannover). Mit gerundetem Vergleich kämen alle diese Lagen hinein,
+das wären 513 — eine fachliche Entscheidung, die hier nicht getroffen ist.
+
+### Datenbank, Studie und Arbeitsmappe waren nicht auf einem Stand
+
+Ein voller Neulauf ab `make analyse` reproduziert 32 der 36 Tabellen Zeile für Zeile, beide
+PDF-Bände textgleich und alle 36 CSV-Dateien byteidentisch. Die Abweichungen:
+
+* `takt_varianten` — die zwei Korrekturen oben;
+* `ist_takt` — die zwei Lagen oben;
+* `zentrierung` — die Rundung oben;
+* `ziel_linie` — die Spalte `knotenfolge` stammte noch aus Fassung 3 und nannte Knoten wie
+  Basel SBB, die keine Vollknoten mehr sind. Alle anderen Spalten sind identisch.
+
+Die mitgelieferten Dokumente sind älter als die Datenbank. In der Excel-Arbeitsmappe
+stehen in „Takt heute“ und „Knotenkapazität“ noch die Fassung-3-Tabellen (875 Lagen,
+64 Knoten). Zur Word-Studie siehe unten.
+
+### Eine Tabelle ohne Erzeuger: `knoten_kante`
+
+`knoten_kante` stammt aus Fassung 1, wird von keinem Skript geschrieben und von keinem
+gelesen. Sie überlebt nur in der mitgelieferten Datenbank; ein Neuaufbau mit `make daten`
+verliert sie, und die CSV-Ausleitung hat dann 35 statt 36 Dateien.
+
+### Die mitgelieferte Word-Studie ist älter als die Datenbank
+
+Mit `src/28_doc_data.py` läuft `makedoc.js` wieder. Das Ergebnis stimmt in 19 der 23
+Tabellen mit `output/Systemtakt_Fernverkehr_Deutschland.docx` überein. Die übrigen vier —
+Taktqualität (Tabelle 3), Taktvarianten (8), Sprinter-Fahrplanlagen (11) und Gleisbedarf
+(15) — zeigen den neueren Stand der Datenbank. Der Fließtext steht fest in `makedoc.js`
+und nennt teils noch die alten Zahlen (etwa „83 Prozent aller Abfahrten“ zu Tabelle 3).
+Vor einem Neuerzeugen der Studie ist der Text an diesen vier Stellen nachzuziehen.
+
+### Das Dashboard wird nirgends zusammengesetzt
+
+`src/web/dashboard.html` (133 KB) ist eingecheckt. Die Bausteine `head.part`,
+`style.part`, `body.part` und `script.part` ergeben aneinandergehängt nur 58 KB — der
+Zusammenbau ist also mehr als eine Verkettung, und der Schritt, der ihn leistet, fehlt.
+Bis er nachgereicht ist, ist `dashboard.html` von Hand zu pflegen und die `.part`-Dateien
+sind Referenz, nicht Quelle.
+
+### Vorsicht: `01_build_db.py` löscht die Datenbank ohne Rückfrage
+
+Die erste Anweisung des Skripts lautet sinngemäß „falls `data/bahn.db` existiert, lösche
+sie". Wer die Skripte der Reihe nach aufruft, um zu prüfen, ob sie anlaufen, verliert
+dabei den gesamten mitgelieferten Datenbestand — die Rohdaten unter `data/gtfs_fv/` liegen
+nicht im Repository, ein Wiederaufbau ist ohne `make daten` also nicht möglich.
+
+Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
+
+### Kleinigkeiten
+
+* **`/tmp` fest verdrahtet.** `src/02_stations.py` liest die Staats- und
+  Bundeslandgrenzen aus `/tmp/countries.geojson` und `/tmp/bl.geojson` — genau dorthin lädt
+  das Makefile sie. Unter Windows läuft das nicht.
+* **`make clean` räumt nicht auf.** Entfernt werden nur `data/gtfs_fv` und die
+  `__pycache__`-Verzeichnisse, nicht die heruntergeladenen GeoJSON-Dateien.
+* **`data/pesp_final.json` wird von nichts mehr gebraucht.** Es ist die exakte Lösung der
+  Fassung 3 und bleibt als Beleg liegen.
+* **Die Lizenz nennt keinen Rechteinhaber.** In [`LICENSE`](../LICENSE) steht
+  „Copyright (c) 2026" ohne Namen.
+* **Keine Tests.** Geprüft wird im CI nur, dass alles übersetzt, keine Namen undefiniert
+  sind, der Pfad-Bootstrap trägt und kein Verweis in der Dokumentation tot ist. Ob die
+  Optimierung das Richtige rechnet, prüft niemand automatisch — dafür steht der
+  Optimalitätsnachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
+
+---
+
+## Erledigt: Die Pipeline baut den Knotenplan wieder selbst auf
+
+`itf_ergebnis` und `itf_knotenzeit` wurden nur von `src/legacy/optimize.py` angelegt, und
+dort im Schema der Fassung 3. `src/12b_knotenplan.py` schreibt beide jetzt aus
+`data/pesp_sym_K20.json` im Schema der Fassung 4, dazu die Tabelle `knotenzahl`. Aus der
+eingecheckten Lösung entstehen alle drei Tabellen Zeile für Zeile identisch mit der
+mitgelieferten Datenbank.
+
+## Erledigt: Alle Zwischenergebnisse haben einen Erzeuger im Makefile
+
+| Datei / Tabelle | gelesen von | erzeugt jetzt von | Nachrechnung |
+|---|---|---|---|
+| `data/zentralitaet.json` | `18_zentrierung.py` | `22_zentralitaet.py` (neu) | identisch |
+| `data/knotenwahl2.json` | `12_optimize_final.py` | `11b_knotenwahl_kuratiert.py` (vormals `legacy/run_kw2.py`) | identisch |
+| `data/zentrierung_exakt.json` | `18_zentrierung.py` | `25_zentrierung_rechnen.py` (vormals `legacy/run_exakt2.py`) | identisch bis auf eine Rundung |
+| `data/neubaufrei.json` | `takt_varianten` | `23_vergleich_raster.py` (vormals `legacy/run_neubaufrei.py`) | identisch |
+| `data/pesp_acc3.json`, `pesp_acc6.json` | `takt_varianten` | `24_vergleich_beschleunigung.py` (vormals `legacy/run_acc.py`) | identisch |
+| `data/varianten.json` | `17_frankfurt_varianten.py` | `26_frankfurt_rechnen.py` (vormals `legacy/variant.py`) | siehe oben |
+| Tabelle `takt_varianten` | `16_build_xlsx.py`, Studie | `27_takt_varianten.py` (neu; vormals `legacy/apply_n1.py`) | bis auf die zwei Korrekturen oben identisch |
+| `src/web/doc_data.json` | `makedoc.js` | `28_doc_data.py` (neu) | siehe Word-Studie |
+| `data/csv/*.csv` | — | `29_csv_export.py` (neu) | alle 36 Dateien byteidentisch |
+
+`25_zentrierung_rechnen.py` las seine Basislösung aus `data/pesp_N1.json`, das nicht im
+Repository lag (erzeugt von `legacy/run_pesp.py`). Die Basis wird jetzt im Skript selbst
+gerechnet und trifft die eingecheckten Werte (1,622 je Gewicht, 7,68 % Reserve).
+
+Damit die Vergleiche auf der heutigen Bestzeit rechnen, wie sie es immer getan haben, behält
+`itf_kante` diese jetzt in einer eigenen Spalte `t_best`; `t_min` hebt Schritt 10 weiterhin
+auf die Systemfahrzeit an. Vorher hing es von der Reihenfolge der Aufrufe ab, welche der
+beiden Zeiten ein Vergleich sah.
+
+## Erledigt: Die Sprinterlinien hatten keinen Erzeuger
+
+Die sieben Linien „ICE-Sprinter 1“ bis „7“ in `linie` und ihre Zeilen als Ebene 1 in
+`ziel_linie` schrieb kein Skript im Repository. `07_analysis.py` baut `linie` neu auf, und
+danach fehlten sie: Der Tagesfahrplan verlor alle 126 Sprinterzüge (1 574 statt 1 700 Züge),
+und das Kursbuch alle sieben Sprinterlinien. `08_ziel_liniennetz.py` legt sie jetzt an — je
+Korridor die schnellste Sprintertrasse zwischen seinen beiden Hauptstädten, Ziel
+Zweistundentakt mit 9 Fahrten je Richtung. Das trifft alle sieben Laufwege, Fahrzeiten und
+Entfernungen der mitgelieferten Datenbank; Fahrplan und Kursbuch kommen danach identisch
+heraus. Damit die Linien nicht in die Knotenwahl oder die Systemfahrzeiten zurücklaufen,
+lesen `lib/knotenwahl.py` und `10_systemfahrzeiten.py` sie nicht mit.
+
+## Erledigt: Schritt 10 brach ab
+
+`10_systemfahrzeiten.py` importierte `fahrplan` — ein Modul, das es nur unter
+`src/legacy/` gibt und das außerdem die Spalte `t_soll` der Fassung 3 abfragt. `make
+analyse` brach deshalb an dieser Stelle ab. Das Skript ist jetzt eigenständig und nimmt als
+Knotenmenge die Endpunkte von `itf_kante`, wie es der Lauf getan hat, der die mitgelieferten
+Basiszeiten erzeugt hat: Das Ergebnis ist mit allen 173 Kanten der Datenbank identisch.
+
+## Erledigt: Reihenfolge der Stufen
+
+`08_ziel_liniennetz.py`, `19_ist_takt.py` und `20_kapazitaet.py` standen in `make analyse`,
+lesen aber die Knotenminuten aus `itf_knotenzeit`, die erst die Optimierung liefert. Sie
+laufen jetzt in `make fahrplan`. `11_knotenwahl.py` bildete seine Rangfolge „Top n nach
+Verkehr“ aus `itf_knotenzeit` — vor der Optimierung leer, danach nur noch 20 Knoten. Die
+Rangfolge kommt jetzt aus den Kantengewichten in `itf_kante` und ergibt dieselben Mengen.
+
+Zwei Schritte scheiterten auf einer frisch aufgebauten Datenbank: `08_ziel_liniennetz.py`
+leerte `betriebsleistung`, bevor die Tabelle angelegt war, und `21_sprinter_ueberholung.py`
+leerte `sprinter_soll`, das kein Skript je anlegte. Beide legen ihre Tabellen jetzt selbst an.
+
+`makedoc.js` schrieb die Studie ins Arbeitsverzeichnis `src/web/` statt nach `output/`.
 
 ## Erledigt: die beiden Analyseschritte an der Spaltenumbenennung
 
@@ -43,48 +211,6 @@ Lauf des Skripts hätte die richtungsgetrennte Knotenbindung der Fassung 4 — d
 eigentlichen Fortschritt dieser Fassung — aus der Datenbank gelöscht. Die Fenster werden
 jetzt aus `off_a1`/`off_d1`/`off_a2`/`off_d2` neu gebildet.
 
-## Drei Zwischenergebnisse haben keinen Erzeuger im Repository
-
-| Datei | wird gelesen von | erzeugt von |
-|---|---|---|
-| `data/zentralitaet.json` | `18_zentrierung.py` | — |
-| `data/varianten.json` | `17_frankfurt_varianten.py` | — |
-| `data/pesp_final.json` | — | — |
-
-Die beiden erstgenannten sind eingecheckt, deshalb laufen 17 und 18 durch. Ein Lauf von
-Grund auf könnte sie nicht herstellen. `pesp_final.json` wird von nichts mehr gebraucht.
-
-## Zwei weitere Zwischenergebnisse kommen aus `legacy/`
-
-`data/knotenwahl2.json` (gelesen von `12_optimize_final.py`) stammt aus
-`src/legacy/run_kw2.py`, `data/zentrierung_exakt.json` (gelesen von `18_zentrierung.py`)
-aus `src/legacy/run_exakt2.py`. Beide Erzeuger stehen nicht im Makefile. Die aktive
-Pipeline hängt damit an Skripten, die als verworfen dokumentiert sind.
-
-## Der Dokumentgenerator hat keine Eingabedatei
-
-`src/web/makedoc.js` liest in der ersten Zeile `doc_data.json` aus dem Arbeitsverzeichnis.
-Diese Datei liegt nicht im Repository, und kein Skript erzeugt sie. Der letzte Schritt von
-`make ausgaben` scheitert deshalb:
-
-```
-Error: ENOENT: no such file or directory, open 'doc_data.json'
-```
-
-`output/Systemtakt_Fernverkehr_Deutschland.docx` ist trotzdem gültig — es stammt aus einem
-Lauf, bei dem die Datei vorhanden war.
-
-Die Node-Abhängigkeit ist inzwischen in [`src/web/package.json`](../src/web/package.json)
-deklariert (`npm install` vor `node makedoc.js`); geprüft ist sie gegen `docx` 8.5 und 9.7.
-
-## Das Dashboard wird nirgends zusammengesetzt
-
-`src/web/dashboard.html` (133 KB) ist eingecheckt. Die Bausteine `head.part`,
-`style.part`, `body.part` und `script.part` ergeben aneinandergehängt nur 58 KB — der
-Zusammenbau ist also mehr als eine Verkettung, und der Schritt, der ihn leistet, fehlt.
-Bis er nachgereicht ist, ist `dashboard.html` von Hand zu pflegen und die `.part`-Dateien
-sind Referenz, nicht Quelle.
-
 ## Erledigt: drei Tabellen stammten aus Fassung 3
 
 `ist_takt`, `soll_skelett` und `knoten_kapazitaet` waren seit Fassung 3 nicht neu erzeugt
@@ -101,26 +227,3 @@ Ebenfalls behoben: Die Taktbewertung stand in `20_kapazitaet.py` und las die Ant
 der gerundeten Anzeigespalte `minuten` zurück. Dadurch kamen 75 der 472 Lagen auf Anteile
 über 100 %, und sechs wurden falsch eingestuft. Die Bewertung steht jetzt in
 `19_ist_takt.py`, wo die Rohwerte vorliegen.
-
-## Vorsicht: `01_build_db.py` löscht die Datenbank ohne Rückfrage
-
-Die erste Anweisung des Skripts lautet sinngemäß „falls `data/bahn.db` existiert, lösche
-sie". Wer die Skripte der Reihe nach aufruft, um zu prüfen, ob sie anlaufen, verliert
-dabei den gesamten mitgelieferten Datenbestand — die Rohdaten unter `data/gtfs_fv/` liegen
-nicht im Repository, ein Wiederaufbau ist ohne `make daten` also nicht möglich.
-
-Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
-
-## Kleinigkeiten
-
-* **`/tmp` fest verdrahtet.** `src/02_stations.py` liest die Staats- und
-  Bundeslandgrenzen aus `/tmp/countries.geojson` und `/tmp/bl.geojson` — genau dorthin lädt
-  das Makefile sie. Unter Windows läuft das nicht.
-* **`make clean` räumt nicht auf.** Entfernt werden nur `data/gtfs_fv` und die
-  `__pycache__`-Verzeichnisse, nicht die heruntergeladenen GeoJSON-Dateien.
-* **Die Lizenz nennt keinen Rechteinhaber.** In [`LICENSE`](../LICENSE) steht
-  „Copyright (c) 2026" ohne Namen.
-* **Keine Tests.** Geprüft wird im CI nur, dass alles übersetzt, keine Namen undefiniert
-  sind, der Pfad-Bootstrap trägt und kein Verweis in der Dokumentation tot ist. Ob die
-  Optimierung das Richtige rechnet, prüft niemand automatisch — dafür steht der
-  Optimalitätsnachweis von HiGHS in [`02-methodik.md`](02-methodik.md).

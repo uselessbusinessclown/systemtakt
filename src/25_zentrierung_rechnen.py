@@ -1,14 +1,19 @@
+"""Wirkung einer Zentrierung auf acht Kandidaten (exakt, 64 Knoten) -> data/zentrierung_exakt.json (liest 18_zentrierung.py)."""
 import os, sys
 _HERE = os.path.dirname(os.path.abspath(__file__))
 # paths.py liegt in src/lib — erreichbar sowohl aus src/ als auch aus src/lib und src/legacy
 sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE), 'lib')]
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
-import opt2, pesp, json, time, sqlite3, collections, os
-rows=opt2.load()
+import opt2, pesp, json, time
+rows=opt2.load(zeit='t_best')
 res={}
 # --- Zentrierung: Prioritätsknoten (exakt, moderates Zeitlimit)
 CAND=['Frankfurt(Main)Hbf','Hannover Hbf','Mannheim Hbf','Köln Hbf','Nürnberg Hbf','Kassel-Wilhelmshöhe','Fulda','Berlin Hbf']
-base=json.load(open(os.path.join(DATA, 'pesp_N1.json')))
+# Basis: dieselbe exakte neubaufreie Lösung ohne Prioritätsknoten. Früher aus data/pesp_N1.json
+# (legacy/run_pesp.py, nicht eingecheckt) gelesen, jetzt hier gerechnet.
+t=time.time()
+base=pesp.solve_exact(rows, anchor='Berlin Hbf', max_acc=0, time_limit=1500)
+print('Basis gerechnet', round(time.time()-t), 's', flush=True)
 def qual(kanten,node,wkey=7):
     e=[k for k in kanten if k[0]==node or k[1]==node]; w=sum(x[wkey] for x in e)
     return {'kanten':len(e),'gewicht':round(w,1),

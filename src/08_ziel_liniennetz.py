@@ -9,6 +9,9 @@ BSTD=17   # Betriebsstunden 05–22 Uhr
 STUFEN=[('120 min',BSTD//2+1),('60 min',BSTD),('30 min',2*BSTD)]
 F=1.2
 PHIm=dict(cur.execute("SELECT name,knotenminute FROM itf_knotenzeit"))
+# Die sieben Sprinterlinien ("ICE-Sprinter 1" bis "7") hängt dieser Schritt unten an linie an;
+# ein früherer Lauf darf sie hier nicht als gewöhnliche ICE-Linien wieder einlesen.
+cur.execute("DELETE FROM linie WHERE linie_key LIKE 'ICE-Sprinter %'")
 
 cur.executescript("""
 DROP TABLE IF EXISTS ziel_linie; DROP TABLE IF EXISTS ziel_sprinter;
@@ -67,7 +70,6 @@ out.sort(key=lambda r:(r[0],-r[5]))
 cur.executemany("INSERT INTO ziel_linie VALUES(%s)"%','.join('?'*20), out)
 
 # ---------- Betriebsleistung ----------
-cur.execute("DELETE FROM betriebsleistung")
 cur.executescript('''DROP TABLE IF EXISTS betriebsleistung;
 CREATE TABLE betriebsleistung(ebene TEXT, zugkm_tag_ist REAL, zugkm_tag_A REAL, zugkm_tag_B REAL,
  mio_jahr_ist REAL, mio_jahr_A REAL, mio_jahr_B REAL, delta_A_pct REAL, delta_B_pct REAL);''')
@@ -85,7 +87,38 @@ ti=sum(v[0] for v in agg.values()); tA=sum(v[1] for v in agg.values()); tB=sum(v
 rows.append(('GESAMT',round(ti),round(tA),round(tB),round(ti*365/1e6,1),round(tA*365/1e6,1),round(tB*365/1e6,1),
              round(100*(tA-ti)/ti,1),round(100*(tB-ti)/ti,1)))
 cur.executemany("INSERT INTO betriebsleistung VALUES(?,?,?,?,?,?,?,?,?)", rows)
+
+# ---------- Ebene 1 als Linien: je Korridor eine Sprinterlinie für den Fahrplan ----------
+# Laufweg ist die schnellste Sprintertrasse zwischen den beiden Hauptstädten des Korridors.
+# Die Linien gehen nach linie (13_build_fahrplan.py verknüpft ziel_linie damit) und als
+# Ebene 1 nach ziel_linie — erst nach der Betriebsleistung, die Ebene 1 oben aus den
+# Korridoren rechnet und sie sonst doppelt zählte. Ziel: 120-min-Takt, 9 Fahrten je Richtung.
+SPR_LINIE={'SPR-1':(('Hamburg','Frankfurt'),'Hamburg – Hannover – Frankfurt'),
+ 'SPR-2':(('Hamburg','Köln'),'Hamburg – Bremen/Münster – Ruhr – Köln'),
+ 'SPR-3':(('Köln','Berlin'),'Berlin – Hannover – Ruhr – Köln'),
+ 'SPR-4':(('München','Berlin'),'Berlin – Halle/Erfurt – Nürnberg – München'),
+ 'SPR-5':(('Frankfurt','Berlin'),'Berlin – Halle/Erfurt – Frankfurt'),
+ 'SPR-6':(('Paris','Saarbrücken'),'Saarbrücken – Paris'),
+ 'SPR-7':(('Stuttgart','Berlin'),'Stuttgart – Nürnberg – Berlin')}
+s2st=dict(cur.execute("SELECT stop_id,station_id FROM stop_station")); nm=dict(cur.execute("SELECT station_id,name FROM station"))
+lrows=[]; zrows=[]
+for k,(paar,label) in SPR_LINIE.items():
+    tr=[r for r in cur.execute("""SELECT trip_id,dauer_min,km_luftlinie,von_stadt,nach_stadt FROM trip_summary
+          WHERE kategorie='ICE-SPRINTER' AND sprinter_korridor=? AND dauer_min IS NOT NULL ORDER BY dauer_min, trip_id""",(k,))
+        if {r[3],r[4]}==set(paar)]
+    if not tr: print(f"  {k}: keine Sprintertrasse {paar[0]}–{paar[1]} – Linie entfällt"); continue
+    tid,dur,kml=tr[0][:3]
+    halte=[nm[s2st[x[0]]] for x in cur.execute("SELECT stop_id FROM stop_time WHERE trip_id=? ORDER BY stop_seq",(tid,))]
+    key=f"ICE-Sprinter {k.split('-')[1]}"; lauf=' > '.join(halte); a,b=halte[0],halte[-1]
+    lrows.append((key,'ICE',k.split('-')[1],'ICE','DB Fernverkehr AG',f"{a} – {b}",lauf,len(halte),
+                  18.0,18.0,dur,kml,round(kml/(dur/60),1),a,b))
+    km=kml*F
+    zrows.append((1,'Ebene 1 – ICE-Sprinter',key,label,'DB Fernverkehr AG',18.0,9.0,'~120 min','120 min',9,18,
+                  '±0 Fahrten/Ri/Tag',km,int(18*km),int(18*km),'120 min',9,int(18*km),'',lauf))
+cur.executemany("INSERT INTO linie VALUES(%s)"%','.join('?'*15), lrows)
+cur.executemany("INSERT INTO ziel_linie VALUES(%s)"%','.join('?'*20), zrows)
 con.commit()
+print(f"Ebene 1: {len(zrows)} Sprinterlinien angelegt")
 for r in rows: print(f"  {r[0]:26s} ist {r[1]:8,}  A {r[2]:8,} ({r[7]:+6.1f}%)  B {r[3]:8,} ({r[8]:+6.1f}%)  Zug-km/Tag")
 print()
 print("Ebene 2 – Taktveränderung (Top 12):")

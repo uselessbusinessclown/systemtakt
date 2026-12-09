@@ -6,11 +6,17 @@ sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE),
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
 import sqlite3, os, random, math, collections
 DW, RES = 6, 0.07
-def load(db=None):
+def load(db=None, zeit='t_min'):
+    """Kanten aus itf_kante. zeit='t_best' liefert die heutige Bestzeit (vor Schritt 10),
+    zeit='t_min' die auf die Systemfahrzeit angehobene Basiszeit."""
+    assert zeit in ('t_min','t_best')
     con=sqlite3.connect(db or DB); cur=con.cursor()
     nm=dict(cur.execute("SELECT station_id,name FROM station"))
+    spalten=[r[1] for r in cur.execute("PRAGMA table_info(itf_kante)")]
+    if zeit not in spalten:
+        raise SystemExit(f"itf_kante hat keine Spalte {zeit} – erst src/09_itf_edges.py laufen lassen (make analyse)")
     rows=[(nm[a],nm[b],t,p15,w,fs,fi,fc) for a,b,t,p15,w,fs,fi,fc in
-          cur.execute("SELECT a_id,b_id,t_min,t_p15,gewicht,f_sprinter,f_ice,f_ic FROM itf_kante")]
+          cur.execute(f"SELECT a_id,b_id,{zeit},t_p15,gewicht,f_sprinter,f_ice,f_ic FROM itf_kante")]
     con.close(); return rows
 def ecost(d,T0,w,allow_acc=True):
     if d>=0: return w*(0.15*d + 2.0*max(0.0, d-RES*T0-2))

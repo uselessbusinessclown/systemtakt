@@ -6,6 +6,17 @@ warum — die verworfenen Fassungen liegen unter [`src/legacy/`](../src/legacy/)
 
 ---
 
+## Nach Fassung 4 — Reproduktionspfad geschlossen
+
+Keine inhaltliche Änderung am Knotenplan. `make all` hat jetzt für jede Tabelle und jedes
+Zwischenergebnis einen Erzeuger; die Vergleichsläufe aus `src/legacy/` sind als Schritte 11b
+und 23–26 in die Pipeline übernommen, der Knotenplan wird von `12b_knotenplan.py` in die
+Datenbank geschrieben. Zwei Werte in `takt_varianten` waren falsch und sind berichtigt: T1
+endet am Zeitlimit und ist nicht als optimal bewiesen, und sein größter Zuschlag beträgt 26
+statt 29 Minuten. Einzelheiten in [07-bekannte-luecken.md](07-bekannte-luecken.md).
+
+---
+
 ## Fassung 4 — 20 Vollknoten, beidseitige Bindung, Fahrplan
 
 **Neu**

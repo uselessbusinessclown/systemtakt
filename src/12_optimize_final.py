@@ -3,7 +3,7 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 # paths.py liegt in src/lib — erreichbar sowohl aus src/ als auch aus src/lib und src/legacy
 sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE), 'lib')]
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
-import sys; import knotenwahl as K, pesp_sym, json, time
+import knotenwahl as K, pesp_sym, json, time
 for name in ('K16 kuratiert','K20 kuratiert'):
     NODES=set(json.load(open(os.path.join(DATA, 'knotenwahl2.json')))[name]['knoten'])
     ed=K.build_edges(NODES)
@@ -12,4 +12,14 @@ for name in ('K16 kuratiert','K20 kuratiert'):
     if r is None: print(name,'keine Lösung',flush=True); continue
     print(name, {k:v for k,v in r.items() if k in ('kosten','kosten_je_gewicht','reserve_pct','sollband_pct','optimal')},
           round(time.time()-t),'s', flush=True)
-    json.dump(r, open(os.path.join(DATA, f"pesp_sym_{name.split()[0]}.json"),'w'), ensure_ascii=False)
+    # Der Lauf endet bei K20 am Zeitlimit; was HiGHS bis dahin findet, hängt von der Maschine ab.
+    # Eine schlechtere Lösung überschreibt deshalb keine bessere, die schon vorliegt — sonst
+    # änderte jeder Neulauf auf einem langsameren Rechner den ganzen Fahrplan.
+    ziel=os.path.join(DATA, f"pesp_sym_{name.split()[0]}.json")
+    if os.path.exists(ziel):
+        alt=json.load(open(ziel))
+        if alt.get('optimal') or alt['kosten']<=r['kosten']:
+            print(f"   vorhandene Lösung behalten (Zielfunktion {alt['kosten']} gegen {r['kosten']}"
+                  f"{', bewiesen optimal' if alt.get('optimal') else ''})", flush=True)
+            continue
+    json.dump(r, open(ziel,'w'), ensure_ascii=False)

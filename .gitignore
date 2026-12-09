@@ -24,3 +24,8 @@ preview.html
 backtest/input/
 backtest/intermediate/
 backtest/out/
+
+# Eingabe des Dokumentgenerators, erzeugt von src/27_doc_data.py
+src/web/doc_data.json
+# Nebenprodukt von 12_optimize_final.py (K16 wird gerechnet, aber nirgends gelesen)
+data/pesp_sym_K16.json

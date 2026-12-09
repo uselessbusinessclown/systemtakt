@@ -12,7 +12,7 @@ seq=collections.defaultdict(list)
 for tid,sq,sid,arr,dep in cur.execute("SELECT trip_id,stop_seq,stop_id,arr,dep FROM stop_time ORDER BY trip_id,stop_seq"):
     seq[tid].append((nm[s2st[sid]],arr,dep))
 TS={r[0]:r[1:] for r in cur.execute("SELECT trip_id,kategorie,verkehrstage,gattung,linie,betreiber FROM trip_summary")}
-LIN=list(cur.execute("SELECT linie_key,laufweg,fahrten_tag,fahrzeit_min FROM linie WHERE produkt IN ('ICE','IC') AND fahrten_tag>=1"))
+LIN=list(cur.execute("SELECT linie_key,laufweg,fahrten_tag,fahrzeit_min FROM linie WHERE produkt IN ('ICE','IC') AND fahrten_tag>=1 AND linie_key NOT LIKE 'ICE-Sprinter %'"))
 legs=collections.defaultdict(lambda: collections.defaultdict(list))
 for tid,p in seq.items():
     kat,vt,g,lin,op=TS[tid]; key=f"{g} {lin}" if lin else f"{g} ({op})"

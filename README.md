@@ -73,7 +73,7 @@ müssen frei bleiben.
 ## Aufbau
 
 ```
-Makefile    Der Reproduktionspfad, in fünf Stufen — `make help` zeigt sie
+Makefile    Der Reproduktionspfad, in sechs Stufen — `make help` zeigt sie
 docs/       Methodik, Ergebnisse, Grenzen, Änderungsprotokoll
 src/        Die vollständige Pipeline, in Ausführungsreihenfolge nummeriert
 src/lib/    Die Optimierer und die Fahrplan-Engine
@@ -115,16 +115,17 @@ neuer.
 
 ```bash
 pip install -r requirements.txt
-make help         # zeigt die fünf Stufen einzeln
+make help         # zeigt die sechs Stufen einzeln
 make all          # lädt die Rohdaten, baut die Datenbank, optimiert, erzeugt alle Ausgaben
 ```
 
 Die Optimierung läuft mit HiGHS über `scipy.optimize.milp`. Der finale Lauf braucht auf
-zwei Kernen rund 15 Minuten; die Knotenzahl-Studie in Summe etwa eine Stunde.
+zwei Kernen rund 15 Minuten; die Knotenzahl-Studie in Summe etwa eine Stunde, die
+Vergleichsrechnungen (`make vergleich`) noch einmal gut eine Stunde.
 
-Einige Schritte laufen derzeit nicht durch — welche und warum, steht vollständig in
-[docs/07-bekannte-luecken.md](docs/07-bekannte-luecken.md). Die mitgelieferten Ergebnisse
-sind davon nicht berührt.
+Jeder Schritt hat seinen Erzeuger im Makefile. Wo eine Neuberechnung nicht ziffergenau
+dasselbe liefert (heuristische Frankfurter Varianten, MILP-Läufe am Zeitlimit) und was sonst
+noch offen ist, steht in [docs/07-bekannte-luecken.md](docs/07-bekannte-luecken.md).
 
 ## Datenquellen
 

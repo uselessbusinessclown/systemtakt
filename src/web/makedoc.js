@@ -2,7 +2,10 @@ const fs=require('fs');
 const {Document,Packer,Paragraph,TextRun,HeadingLevel,Table,TableRow,TableCell,WidthType,
   AlignmentType,BorderStyle,ShadingType,PageBreak,Footer,PageNumber,TableOfContents,
   LevelFormat,convertInchesToTwip}=require('docx');
-const D=JSON.parse(fs.readFileSync('doc_data.json','utf8'));
+const path=require('path');
+// doc_data.json erzeugt src/27_doc_data.py aus data/bahn.db
+const D=JSON.parse(fs.readFileSync(path.join(__dirname,'doc_data.json'),'utf8'));
+const ZIEL=path.join(__dirname,'..','..','output','Systemtakt_Fernverkehr_Deutschland.docx');
 const W=9360; // 6.5"
 const FONT='Arial';
 const NAVY='1F3864', LIGHT='EDF1F8', GREY='595959';
@@ -403,4 +406,4 @@ const doc=new Document({
       children:[new TextRun({text:'Systemtakt Fernverkehr Deutschland  ·  Seite ',font:FONT,size:16,color:GREY}),
                 new TextRun({children:[PageNumber.CURRENT],font:FONT,size:16,color:GREY})]})]})},
     children:body}]});
-Packer.toBuffer(doc).then(b=>{fs.writeFileSync('Systemtakt_Fernverkehr_Deutschland.docx',b);console.log('ok',b.length);});
+Packer.toBuffer(doc).then(b=>{fs.writeFileSync(ZIEL,b);console.log('ok',path.relative(process.cwd(),ZIEL),b.length);});

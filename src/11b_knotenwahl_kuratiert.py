@@ -1,9 +1,10 @@
+"""Kuratierte, geografisch ausgewogene Knotenmengen K16/K20/K24 exakt lösen -> data/knotenwahl2.json (liest 12_optimize_final.py)."""
 import os, sys
 _HERE = os.path.dirname(os.path.abspath(__file__))
 # paths.py liegt in src/lib — erreichbar sowohl aus src/ als auch aus src/lib und src/legacy
 sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE), 'lib')]
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
-import sys; import knotenwahl as K, pesp, json, time
+import knotenwahl as K, pesp, json, time
 SETS={
  'K20 kuratiert': ['Hamburg Hbf','Bremen Hbf','Hannover Hbf','Berlin Hbf','Leipzig Hbf','Erfurt Hbf',
    'Dresden Hbf','Dortmund Hbf','Duisburg Hbf','Köln Hbf','Frankfurt(Main)Hbf','Kassel-Wilhelmshöhe',
