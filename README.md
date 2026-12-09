@@ -29,9 +29,10 @@ Linien und alle Bahnhöfe.
 
 **1. Der Takt braucht keinen Neubau.**
 Unter der harten Nebenbedingung, dass keine Netzkante schneller befahren werden darf als
-heute, liegt die mittlere Fahrzeitreserve bei **6,6 %** — unter dem schweizerischen Zielwert
-von 7 %. Erlaubt man Beschleunigungen bis zu drei Minuten, sinkt sie auf 7,0 %; verdoppelt
-man den erlaubten Ausbau auf sechs Minuten, auf 6,97 %. Der Nutzen von Streckenausbau für
+heute, liegt die mittlere Fahrzeitreserve bei **8,1 %** — gut einen Prozentpunkt über dem
+schweizerischen Zielwert von 7 %. Im Vergleichsnetz mit 64 Knoten sinkt sie, wenn man
+Beschleunigungen bis zu drei Minuten erlaubt, von 7,7 auf 7,0 %; verdoppelt man den
+erlaubten Ausbau auf sechs Minuten, auf 6,97 %. Der Nutzen von Streckenausbau für
 die Taktbildung ist nach wenigen Minuten erschöpft.
 
 **2. Die Zahl der Vollknoten ist der eigentliche Stellhebel.**

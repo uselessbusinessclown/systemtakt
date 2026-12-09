@@ -33,41 +33,11 @@ beste Variante —, wohl aber an den Prozentzahlen. `17_frankfurt_varianten.py` 
 Bewertungstexte („Taktqualität 43 % schlechter“) deshalb jetzt aus den Zahlen ab, statt sie
 fest zu verdrahten. Eine exakte Lösung mit `lib/pesp.py` würde die Streuung beseitigen.
 
-### Die finale Lösung K20 lässt sich aus dem Code nicht wieder herstellen
-
-Das ist die gewichtigste offene Lücke. `data/pesp_sym_K20.json`, aus dem Knotenplan,
-Fahrplan und Kursbuch abgeleitet sind, wurde auf Kantenzeiten gerechnet, die
-`lib/knotenwahl.py` heute nicht liefert. 64 der 68 Kanten stimmen, vier nicht:
-
-| Kante | in der Lösung | aus dem Code |
-|---|---|---|
-| Berlin Hbf – Erfurt Hbf | 97 | 104 |
-| Erfurt Hbf – Leipzig Hbf | 39 | 42 |
-| Dortmund Hbf – Münster(Westf)Hbf | 34 | 30 |
-| Berlin Hbf – Nürnberg Hbf | 163 | 164 |
-
-Dieselbe Funktion liefert für die kuratierten Mengen in `knotenwahl2.json` exakt die
-eingecheckten Zeiten; die Abweichung muss also aus einem Zwischenstand stammen, der nicht im
-Repository liegt. Auf den Kantenzeiten des Codes findet HiGHS in 60 Minuten eine Lösung
-mit Zielfunktion 29 384,9 und beweist sie bis auf die eingestellte Lücke von 0,4 % als
-optimal (Ø Reserve 8,36 %, Sollband 52,0 %). Die eingecheckte hat 26 848,8 (6,61 %, 54,4 %)
-— auf einem anderen Problem. Mit dem 900-s-Limit von `12_optimize_final.py` endeten zwei
-Neuläufe unter Last bei 26 913,4 und 29 384,9.
-
-`12_optimize_final.py` ersetzt eine vorhandene `data/pesp_sym_K20.json` deshalb nur noch
-durch eine bessere Lösung desselben Problems; gehört die vorhandene zu anderen
-Kantenzeiten, bleibt sie stehen und der Lauf meldet das. So liefert `make all` den
-mitgelieferten Plan. Wer den Plan aus dem Code neu ableiten will, löscht die Datei vorher —
-dann ändern sich Knotenplan, Fahrplan und alle Dokumente.
+### Die übrigen exakten Läufe
 
 Die übrigen exakten Läufe kamen trotz Zeitlimit identisch heraus: Knotenzahl-Studie,
 kuratierte Mengen, Beschleunigungsvergleich und alle acht Zentrierungsläufe (bis auf eine
 Rundung in der letzten Stelle eines Knotengewichts: Hannover 753,5 statt 753,6).
-
-Die Tabelle `takt_varianten` wies T1 bisher als „Optimalität bewiesen“ aus, obwohl die
-Lösung K20 am Zeitlimit endet. `27_takt_varianten.py` schreibt jetzt, was der Löser
-meldet. Ebenso korrigiert: der größte Zuschlag von T1 stand auf 29 Minuten — der Wert der
-Fassung 3; in der Lösung K20 sind es 26.
 
 ### Zwei Taktlagen hängen an der Gleitkommarundung
 
@@ -78,35 +48,18 @@ der Reihenfolge der Additionen ab. Der Neulauf ergibt 474 statt 472 Lagen (ICE 1
 Stuttgart, ICE 12 in Hannover). Mit gerundetem Vergleich kämen alle diese Lagen hinein,
 das wären 513 — eine fachliche Entscheidung, die hier nicht getroffen ist.
 
-### Datenbank, Studie und Arbeitsmappe waren nicht auf einem Stand
-
-Ein voller Neulauf ab `make analyse` reproduziert 32 der 36 Tabellen Zeile für Zeile, beide
-PDF-Bände textgleich und alle 36 CSV-Dateien byteidentisch. Die Abweichungen:
-
-* `takt_varianten` — die zwei Korrekturen oben;
-* `ist_takt` — die zwei Lagen oben;
-* `zentrierung` — die Rundung oben;
-* `ziel_linie` — die Spalte `knotenfolge` stammte noch aus Fassung 3 und nannte Knoten wie
-  Basel SBB, die keine Vollknoten mehr sind. Alle anderen Spalten sind identisch.
-
-Die mitgelieferten Dokumente sind älter als die Datenbank. In der Excel-Arbeitsmappe
-stehen in „Takt heute“ und „Knotenkapazität“ noch die Fassung-3-Tabellen (875 Lagen,
-64 Knoten). Zur Word-Studie siehe unten.
-
 ### Eine Tabelle ohne Erzeuger: `knoten_kante`
 
 `knoten_kante` stammt aus Fassung 1, wird von keinem Skript geschrieben und von keinem
 gelesen. Sie überlebt nur in der mitgelieferten Datenbank; ein Neuaufbau mit `make daten`
 verliert sie, und die CSV-Ausleitung hat dann 35 statt 36 Dateien.
 
-### Die mitgelieferte Word-Studie ist älter als die Datenbank
+### Der Fließtext der Studie steht fest im Generator
 
-Mit `src/28_doc_data.py` läuft `makedoc.js` wieder. Das Ergebnis stimmt in 19 der 23
-Tabellen mit `output/Systemtakt_Fernverkehr_Deutschland.docx` überein. Die übrigen vier —
-Taktqualität (Tabelle 3), Taktvarianten (8), Sprinter-Fahrplanlagen (11) und Gleisbedarf
-(15) — zeigen den neueren Stand der Datenbank. Der Fließtext steht fest in `makedoc.js`
-und nennt teils noch die alten Zahlen (etwa „83 Prozent aller Abfahrten“ zu Tabelle 3).
-Vor einem Neuerzeugen der Studie ist der Text an diesen vier Stellen nachzuziehen.
+`makedoc.js` erzeugt die Tabellen der Studie aus der Datenbank, den Text aber nicht: Zahlen
+im Fließtext sind von Hand eingetragen. Für den neuen Knotenplan sind sie nachgezogen
+(Reserve, Taktfamilien, Sprinterzuschläge, Kanten mit Überschussreserve, Taktqualität,
+Halte und Reisezeit); ändert sich der Plan wieder, ist der Text wieder zu prüfen.
 
 ### Das Dashboard wird nirgends zusammengesetzt
 
@@ -142,6 +95,52 @@ Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
   Optimalitätsnachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
 
 ---
+
+## Erledigt: Der Knotenplan K20 ist neu und aus dem Code gerechnet
+
+Die bisher eingecheckte Lösung `data/pesp_sym_K20.json` (Zielfunktion 26 848,8, Ø Reserve
+6,61 %, Sollband 54,4 %) war auf Kantenzeiten gerechnet, die `lib/knotenwahl.py` nicht
+liefert. 64 der 68 Kanten stimmten, vier nicht:
+
+| Kante | in der alten Lösung | aus dem Code |
+|---|---|---|
+| Berlin Hbf – Erfurt Hbf | 97 | 104 |
+| Erfurt Hbf – Leipzig Hbf | 39 | 42 |
+| Dortmund Hbf – Münster(Westf)Hbf | 34 | 30 |
+| Berlin Hbf – Nürnberg Hbf | 163 | 164 |
+
+Dieselbe Funktion liefert für `knotenwahl2.json` exakt die eingecheckten Zeiten; die
+Abweichung stammte also aus einem Zwischenstand, der nicht im Repository lag. Die alte
+Lösung ist durch eine neue ersetzt, gerechnet auf den Kantenzeiten des Codes: Zielfunktion
+26 913,4, **Ø Reserve 8,1 %, Sollband 52,6 %**, bewiesen optimal bis auf die eingestellte
+Lücke von 0,4 % (871 s). Das Zeitlimit von `12_optimize_final.py` ist dafür von 900 auf
+3 600 s angehoben — mit 900 s endete der Lauf knapp vor dem Nachweis, und das Ergebnis hing
+von der Rechenleistung ab.
+
+Knotenplan, Fahrplan, beide PDF-Bände, Studie, Arbeitsmappe und CSV-Ausleitung sind neu
+erzeugt; die Zahlen in README, `03-knotenplan.md`, `04-fahrplan.md` und in der Spalte
+„unser“ von `08-backtest-deutschlandtakt.md` sind nachgezogen. Was sich inhaltlich ändert:
+
+* Die mittlere Reserve steigt von 6,6 auf 8,1 % und liegt damit über dem schweizerischen
+  Zielwert von 7 %. Neubaufrei bleibt der Plan: keine Kante wird schneller befahren als heute.
+* Aus drei Taktfamilien werden zwei: zwölf Knoten um die volle und halbe Stunde, acht auf
+  :10 bis :21.
+* Sieben statt vier Kanten haben in einer Richtung mehr als 25 % Reserve, darunter
+  Frankfurt–Mannheim (45 %) und Erfurt–Leipzig (26 %).
+* Die mittlere Reisezeitverlängerung liegt bei +20,8 min (`lib/knotenwahl.py`,
+  `reisezeit`, richtungsgetrennt). Die alte Angabe +16,6 min ließ sich mit keiner Funktion
+  im Repository nachrechnen; dieselbe Funktion ergibt für den alten Plan +21,2 min.
+* Die Tabelle `takt_varianten` wies T1 als „Optimalität bewiesen“ aus, als die Lösung am
+  Zeitlimit endete; der größte Zuschlag stand auf 29 Minuten, dem Wert der Fassung 3.
+  `27_takt_varianten.py` schreibt jetzt, was der Löser meldet, und rechnet den Zuschlag aus
+  der Lösung.
+
+`12_optimize_final.py` ersetzt eine vorhandene Lösung nur durch eine bessere desselben
+Problems und meldet, wenn die vorhandene zu anderen Kantenzeiten gehört.
+
+Außerdem waren Datenbank und Dokumente vorher nicht auf einem Stand: `ziel_linie.knotenfolge`
+nannte noch Knoten der Fassung 3 wie Basel SBB, die Arbeitsmappe enthielt in „Takt heute“ und
+„Knotenkapazität“ die Fassung-3-Tabellen, und vier Tabellen der Studie zeigten ältere Werte.
 
 ## Erledigt: Die Pipeline baut den Knotenplan wieder selbst auf
 

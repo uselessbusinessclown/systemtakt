@@ -1,7 +1,7 @@
 ﻿korridor;relation;knoten_a;phi_a;knoten_b;phi_b;abfahrt;ankunft;t_heute_best;t_soll;delta;bewertung
 SPR-1;Hamburg – Hannover – Frankfurt;Frankfurt(Main)Hbf;14;Hamburg Hbf;15;:17;:12;214;235;21;21 min langsamer als heute (10 % Systemzuschlag)
-SPR-2;Hamburg – Ruhr – Köln;Hamburg Hbf;15;Duisburg Hbf;13;:18;:10;219;232;13;13 min langsamer als heute (6 % Systemzuschlag)
-SPR-3;Berlin – Köln/Bonn;Köln Hbf;29;Berlin Hbf;0;:32;:57;259;290;31;31 min langsamer als heute (12 % Systemzuschlag)
-SPR-4;Berlin – Erfurt – Nürnberg – München;München Hbf;24;Erfurt Hbf;16;:27;:13;154;164;10;10 min langsamer als heute (6 % Systemzuschlag)
-SPR-5;Berlin – Erfurt – Frankfurt;Erfurt Hbf;16;Frankfurt(Main)Hbf;14;:19;:11;159;146;-13;13 min schneller als heute – Beschleunigung nötig
-SPR-7;Stuttgart – Nürnberg – Berlin;Stuttgart Hbf;17;Berlin Hbf;0;:20;:57;293;337;44;44 min langsamer als heute (15 % Systemzuschlag)
+SPR-2;Hamburg – Ruhr – Köln;Hamburg Hbf;15;Duisburg Hbf;10;:18;:07;219;230;11;11 min langsamer als heute (5 % Systemzuschlag)
+SPR-3;Berlin – Köln/Bonn;Köln Hbf;29;Berlin Hbf;0;:32;:57;259;295;36;36 min langsamer als heute (14 % Systemzuschlag)
+SPR-4;Berlin – Erfurt – Nürnberg – München;München Hbf;0;Erfurt Hbf;28;:03;:25;154;164;10;10 min langsamer als heute (6 % Systemzuschlag)
+SPR-5;Berlin – Erfurt – Frankfurt;Erfurt Hbf;28;Frankfurt(Main)Hbf;14;:31;:11;159;161;2;2 min langsamer als heute (1 % Systemzuschlag)
+SPR-7;Stuttgart – Nürnberg – Berlin;Stuttgart Hbf;0;Berlin Hbf;0;:03;:57;293;319;26;26 min langsamer als heute (9 % Systemzuschlag)

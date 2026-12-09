@@ -14,29 +14,30 @@ beidseitige Knotenbindung überhaupt erst möglich macht (siehe [Methodik](02-me
 | Vollknoten | Knotenzeit | Ankunft | Abfahrt | Kanten |
 |---|---|---|---|---|
 | Berlin Hbf | :00 / :30 | Ri1 :58 · Ri2 :55 | Ri1 :05 · Ri2 :02 | 8 |
-| Dortmund Hbf | :00 / :30 | Ri1 :58 · Ri2 :57 | Ri1 :03 · Ri2 :02 | 7 |
-| Leipzig Hbf | :00 / :30 | Ri1 :58 · Ri2 :55 | Ri1 :05 · Ri2 :02 | 5 |
-| Mannheim Hbf | :00 / :30 | Ri1 :56 · Ri2 :58 | Ri1 :05 · Ri2 :02 | 10 |
-| Duisburg Hbf | :13 / :43 | Ri1 :08 · Ri2 :11 | Ri1 :17 · Ri2 :18 | 7 |
-| Frankfurt(Main)Hbf | :14 / :44 | Ri1 :09 · Ri2 :12 | Ri1 :16 · Ri2 :19 | 13 |
+| Dortmund Hbf | :00 / :30 | Ri1 :58 · Ri2 :56 | Ri1 :03 · Ri2 :02 | 7 |
+| Dresden Hbf | :00 / :30 | Ri1 :58 · Ri2 :55 | Ri1 :05 · Ri2 :02 | 2 |
+| Hannover Hbf | :00 / :30 | Ri1 :56 · Ri2 :58 | Ri1 :02 · Ri2 :03 | 11 |
+| Kassel-Wilhelmshöhe | :00 / :30 | Ri1 :55 · Ri2 :58 | Ri1 :05 · Ri2 :05 | 8 |
+| München Hbf | :00 / :30 | Ri1 :55 · Ri2 :55 | Ri1 :05 · Ri2 :02 | 6 |
+| Stuttgart Hbf | :00 / :30 | Ri1 :58 · Ri2 :58 | Ri1 :02 · Ri2 :02 | 6 |
+| Leipzig Hbf | :01 / :31 | Ri1 :56 · Ri2 :56 | Ri1 :06 · Ri2 :06 | 5 |
+| Duisburg Hbf | :10 / :40 | Ri1 :08 · Ri2 :08 | Ri1 :12 · Ri2 :15 | 7 |
+| Frankfurt(Main)Hbf | :14 / :44 | Ri1 :09 · Ri2 :12 | Ri1 :16 · Ri2 :17 | 13 |
 | Fulda | :14 / :44 | Ri1 :12 · Ri2 :09 | Ri1 :19 · Ri2 :16 | 8 |
 | Bremen Hbf | :15 / :45 | Ri1 :13 · Ri2 :13 | Ri1 :17 · Ri2 :17 | 3 |
-| Dresden Hbf | :15 / :45 | Ri1 :10 · Ri2 :13 | Ri1 :17 · Ri2 :20 | 2 |
-| Hamburg Hbf | :15 / :45 | Ri1 :13 · Ri2 :13 | Ri1 :17 · Ri2 :17 | 4 |
-| Münster(Westf)Hbf | :15 / :45 | Ri1 :10 · Ri2 :13 | Ri1 :17 · Ri2 :20 | 5 |
-| Erfurt Hbf | :16 / :46 | Ri1 :12 · Ri2 :14 | Ri1 :18 · Ri2 :18 | 7 |
-| Stuttgart Hbf | :17 / :47 | Ri1 :15 · Ri2 :15 | Ri1 :19 · Ri2 :20 | 6 |
-| München Hbf | :24 / :54 | Ri1 :19 · Ri2 :19 | Ri1 :29 · Ri2 :29 | 6 |
-| Nürnberg Hbf | :26 / :56 | Ri1 :21 · Ri2 :24 | Ri1 :31 · Ri2 :28 | 6 |
-| Karlsruhe Hbf | :27 / :57 | Ri1 :22 · Ri2 :25 | Ri1 :30 · Ri2 :29 | 5 |
-| Hannover Hbf | :29 / :59 | Ri1 :26 · Ri2 :27 | Ri1 :31 · Ri2 :34 | 11 |
-| Kassel-Wilhelmshöhe | :29 / :59 | Ri1 :24 · Ri2 :24 | Ri1 :34 · Ri2 :34 | 8 |
-| Köln Hbf | :29 / :59 | Ri1 :24 · Ri2 :24 | Ri1 :34 · Ri2 :34 | 7 |
+| Hamburg Hbf | :15 / :45 | Ri1 :13 · Ri2 :12 | Ri1 :17 · Ri2 :17 | 4 |
+| Mannheim Hbf | :18 / :48 | Ri1 :14 · Ri2 :13 | Ri1 :20 · Ri2 :23 | 10 |
+| Karlsruhe Hbf | :19 / :49 | Ri1 :14 · Ri2 :17 | Ri1 :21 · Ri2 :24 | 5 |
+| Münster(Westf)Hbf | :21 / :51 | Ri1 :16 · Ri2 :19 | Ri1 :23 · Ri2 :25 | 5 |
+| Erfurt Hbf | :28 / :58 | Ri1 :23 · Ri2 :23 | Ri1 :33 · Ri2 :33 | 7 |
+| Köln Hbf | :29 / :59 | Ri1 :24 · Ri2 :25 | Ri1 :34 · Ri2 :31 | 7 |
+| Nürnberg Hbf | :29 / :59 | Ri1 :24 · Ri2 :24 | Ri1 :34 · Ri2 :34 | 6 |
 | Würzburg Hbf | :29 / :59 | Ri1 :27 · Ri2 :27 | Ri1 :31 · Ri2 :31 | 8 |
 
-Es bilden sich drei Taktfamilien: :00 (Berlin, Dortmund, Leipzig, Mannheim), :13–:17
-(Duisburg, Frankfurt, Fulda, Bremen, Dresden, Hamburg, Münster, Erfurt, Stuttgart) und
-:24–:29 (München, Nürnberg, Karlsruhe, Hannover, Kassel-Wilhelmshöhe, Köln, Würzburg).
+Es bilden sich zwei Taktfamilien. Zwölf Knoten liegen an der vollen und halben Stunde,
+zwischen :28 und :01 (Berlin, Dortmund, Dresden, Hannover, Kassel-Wilhelmshöhe, München,
+Stuttgart, Leipzig, Erfurt, Köln, Nürnberg, Würzburg); acht liegen dazwischen auf :10 bis :21
+(Duisburg, Frankfurt, Fulda, Bremen, Hamburg, Mannheim, Karlsruhe, Münster).
 Diese Gruppierung ist nicht gesetzt, sondern Ergebnis der Optimierung — sie spiegelt die
 Fahrzeiten zwischen den Knoten.
 
@@ -65,7 +66,8 @@ Knoten, und jede Fahrt sammelt mehr davon ein.
 Gewählt wurde **K20 kuratiert**: zwanzig Vollknoten, geografisch ausgewogen und zugleich
 die Bahnhöfe mit den meisten Umsteigebeziehungen. Die Werte in der Tabelle stammen aus dem
 einseitigen Vergleichsmodell; der finale Plan mit beidseitiger Knotenbindung erreicht
-6,61 % mittlere Reserve und +16,6 Minuten mittlere Reisezeit.
+8,1 % mittlere Reserve (Sollband 52,6 %) und +20,8 Minuten mittlere Reisezeit. Er ist bis auf
+die eingestellte Optimalitätslücke von 0,4 % bewiesen optimal.
 
 ## Kantenplan
 
@@ -79,6 +81,5 @@ heute.
 ## Der Sonderfall Sprinter
 
 Ein Sprinter ist nur an seinen beiden Metropolknoten taktgebunden, nicht an den Knoten
-dazwischen. Bindet man ihn auch dort, verliert er seinen Vorsprung — für Berlin–Köln ergäbe
-die knotenweise Einpassung 5:26 statt 4:22. Das ist die Regel, die die Prioritätenordnung
+dazwischen. Bindet man ihn auch dort, verliert er seinen Vorsprung. Das ist die Regel, die die Prioritätenordnung
 auf der Fahrplanebene wirksam macht.

@@ -312,6 +312,7 @@ ICE 26;Bremen Hbf;Hannover;1.39;15(1.2), 12(0.2);15;0.84;1.0;1.2;60-min-Takt sta
 ICE 20;Frankfurt(Main)Hbf;Basel;3.26;20(3.2), 22(0.0);20;0.99;1.0;0.2;60-min-Takt stabil
 ICE 62;Mannheim Hbf;Dortmund;1.0;55(1.0);55;1.0;1.0;0.0;60-min-Takt stabil
 ICE 41;Duisburg Hbf;Dortmund;2.1;53(1.0), 52(0.7), 58(0.1), 19(0.1), 04(0.1), 02(0.0);53;0.49;0.85;6.1;Zwei-Lagen-Takt (120 min)
+ICE 11;Stuttgart Hbf;Frankfurt;1.0;49(0.9), 58(0.0), 52(0.0);49;0.94;0.97;1.7;60-min-Takt stabil
 ICE 11;Mannheim Hbf;Frankfurt;1.0;29(0.8), 38(0.1), 51(0.1), 42(0.0), 07(0.0);29;0.77;0.87;7.8;60-min-Takt stabil
 ICE 43;Karlsruhe Hbf;Köln;1.1;59(1.1);59;1.0;1.0;0.0;60-min-Takt stabil
 ICE 43;Mannheim Hbf;Köln;1.1;33(1.1);33;1.0;1.0;0.0;60-min-Takt stabil
@@ -384,6 +385,7 @@ ICE 15;Berlin Hbf;Ostseebad Binz;4.0;58(4.0);58;1.0;1.0;0.0;60-min-Takt stabil
 ICE 20;Karlsruhe Hbf;Frankfurt;1.0;37(1.0);37;1.0;1.0;0.0;60-min-Takt stabil
 ICE 20;Mannheim Hbf;Frankfurt;1.0;03(1.0);3;1.0;1.0;0.0;60-min-Takt stabil
 ICE 14;Duisburg Hbf;Berlin;1.26;34(0.6), 32(0.5), 30(0.1);34;0.46;0.9;1.8;Zwei-Lagen-Takt (120 min)
+ICE 12;Hannover Hbf;Berlin;1.0;17(0.8), 31(0.1), 21(0.0), 15(0.0), 32(0.0);17;0.81;0.9;5.2;60-min-Takt stabil
 IC 56;Bremen Hbf;Hannover;1.0;09(1.0);9;1.0;1.0;0.0;60-min-Takt stabil
 ICE 28;München Hbf;Hamburg;4.48;48(2.5), 49(2.0);48;0.55;1.0;0.7;Zwei-Lagen-Takt (120 min)
 IC 61;Karlsruhe Hbf;Nürnberg;3.06;06(3.1);6;1.0;1.0;0.0;60-min-Takt stabil

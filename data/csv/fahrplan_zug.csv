@@ -1,13 +1,13 @@
 ﻿zug_id;linie;gattung;nummer;produkt;kategorie;betreiber;richtung;von;nach;abfahrt;ankunft;dauer;halte;takt
-1;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;376;643;267;3;120
-2;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;496;763;267;3;120
-3;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;616;883;267;3;120
-4;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;736;1003;267;3;120
-5;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;856;1123;267;3;120
-6;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;976;1243;267;3;120
-7;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1096;1363;267;3;120
-8;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1216;1483;267;3;120
-9;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1336;1603;267;3;120
+1;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;376;642;266;3;120
+2;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;496;762;266;3;120
+3;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;616;882;266;3;120
+4;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;736;1002;266;3;120
+5;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;856;1122;266;3;120
+6;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;976;1242;266;3;120
+7;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1096;1362;266;3;120
+8;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1216;1482;266;3;120
+9;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Hamburg Hbf;1336;1602;266;3;120
 10;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Hamburg Hbf;Frankfurt(Main)Hbf;377;642;265;3;120
 11;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Hamburg Hbf;Frankfurt(Main)Hbf;497;762;265;3;120
 12;ICE-Sprinter 1;ICE;1;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Hamburg Hbf;Frankfurt(Main)Hbf;617;882;265;3;120
@@ -26,24 +26,24 @@
 25;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Hamburg Hbf;Köln Hbf;1097;1374;277;9;120
 26;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Hamburg Hbf;Köln Hbf;1217;1494;277;9;120
 27;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Hamburg Hbf;Köln Hbf;1337;1614;277;9;120
-28;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;394;673;279;9;120
-29;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;514;793;279;9;120
-30;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;634;913;279;9;120
-31;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;754;1033;279;9;120
-32;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;874;1153;279;9;120
-33;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;994;1273;279;9;120
-34;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1114;1393;279;9;120
-35;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1234;1513;279;9;120
-36;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1354;1633;279;9;120
-37;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;394;696;302;8;120
-38;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;514;816;302;8;120
-39;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;634;936;302;8;120
-40;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;754;1056;302;8;120
-41;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;874;1176;302;8;120
-42;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;994;1296;302;8;120
-43;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1114;1416;302;8;120
-44;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1234;1536;302;8;120
-45;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1354;1656;302;8;120
+28;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;391;673;282;9;120
+29;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;511;793;282;9;120
+30;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;631;913;282;9;120
+31;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;751;1033;282;9;120
+32;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;871;1153;282;9;120
+33;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;991;1273;282;9;120
+34;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1111;1393;282;9;120
+35;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1231;1513;282;9;120
+36;ICE-Sprinter 2;ICE;2;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Köln Hbf;Hamburg Hbf;1351;1633;282;9;120
+37;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;391;696;305;8;120
+38;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;511;816;305;8;120
+39;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;631;936;305;8;120
+40;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;751;1056;305;8;120
+41;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;871;1176;305;8;120
+42;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;991;1296;305;8;120
+43;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1111;1416;305;8;120
+44;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1231;1536;305;8;120
+45;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1351;1656;305;8;120
 46;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;414;714;300;8;120
 47;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;534;834;300;8;120
 48;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;654;954;300;8;120
@@ -53,33 +53,33 @@
 52;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1134;1434;300;8;120
 53;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1254;1554;300;8;120
 54;ICE-Sprinter 3;ICE;3;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1374;1674;300;8;120
-55;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;389;645;256;5;120
-56;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;509;765;256;5;120
-57;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;629;885;256;5;120
-58;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;749;1005;256;5;120
-59;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;869;1125;256;5;120
-60;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;989;1245;256;5;120
-61;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1109;1365;256;5;120
-62;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1229;1485;256;5;120
-63;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1349;1605;256;5;120
-64;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;405;679;274;5;120
-65;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;525;799;274;5;120
-66;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;645;919;274;5;120
-67;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;765;1039;274;5;120
-68;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;885;1159;274;5;120
-69;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1005;1279;274;5;120
-70;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1125;1399;274;5;120
-71;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1245;1519;274;5;120
-72;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1365;1639;274;5;120
-73;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;379;625;246;5;120
-74;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;499;745;246;5;120
-75;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;619;865;246;5;120
-76;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;739;985;246;5;120
-77;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;859;1105;246;5;120
-78;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;979;1225;246;5;120
-79;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1099;1345;246;5;120
-80;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1219;1465;246;5;120
-81;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1339;1585;246;5;120
+55;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;365;630;265;5;120
+56;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;485;750;265;5;120
+57;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;605;870;265;5;120
+58;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;725;990;265;5;120
+59;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;845;1110;265;5;120
+60;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;965;1230;265;5;120
+61;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1085;1350;265;5;120
+62;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1205;1470;265;5;120
+63;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;1;München Hbf;Berlin Südkreuz;1325;1590;265;5;120
+64;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;416;685;269;5;120
+65;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;536;805;269;5;120
+66;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;656;925;269;5;120
+67;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;776;1045;269;5;120
+68;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;896;1165;269;5;120
+69;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1016;1285;269;5;120
+70;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1136;1405;269;5;120
+71;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1256;1525;269;5;120
+72;ICE-Sprinter 4;ICE;4;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Südkreuz;München Hbf;1376;1645;269;5;120
+73;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;377;625;248;5;120
+74;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;497;745;248;5;120
+75;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;617;865;248;5;120
+76;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;737;985;248;5;120
+77;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;857;1105;248;5;120
+78;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;977;1225;248;5;120
+79;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1097;1345;248;5;120
+80;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1217;1465;248;5;120
+81;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Hbf;1337;1585;248;5;120
 82;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Hbf;Frankfurt(Main)Hbf;365;609;244;5;120
 83;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Hbf;Frankfurt(Main)Hbf;485;729;244;5;120
 84;ICE-Sprinter 5;ICE;5;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Hbf;Frankfurt(Main)Hbf;605;849;244;5;120
@@ -107,24 +107,24 @@
 106;ICE-Sprinter 6;ICE;6;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Saarbrücken Hbf;Paris Est;1080;1189;109;3;120
 107;ICE-Sprinter 6;ICE;6;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Saarbrücken Hbf;Paris Est;1200;1309;109;3;120
 108;ICE-Sprinter 6;ICE;6;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Saarbrücken Hbf;Paris Est;1320;1429;109;3;120
-109;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;380;726;346;5;120
-110;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;500;846;346;5;120
-111;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;620;966;346;5;120
-112;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;740;1086;346;5;120
-113;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;860;1206;346;5;120
-114;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;980;1326;346;5;120
-115;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1100;1446;346;5;120
-116;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1220;1566;346;5;120
-117;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1340;1686;346;5;120
-118;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;414;735;321;5;120
-119;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;534;855;321;5;120
-120;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;654;975;321;5;120
-121;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;774;1095;321;5;120
-122;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;894;1215;321;5;120
-123;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1014;1335;321;5;120
-124;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1134;1455;321;5;120
-125;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1254;1575;321;5;120
-126;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1374;1695;321;5;120
+109;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;362;696;334;5;120
+110;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;482;816;334;5;120
+111;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;602;936;334;5;120
+112;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;722;1056;334;5;120
+113;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;842;1176;334;5;120
+114;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;962;1296;334;5;120
+115;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1082;1416;334;5;120
+116;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1202;1536;334;5;120
+117;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1322;1656;334;5;120
+118;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;414;748;334;5;120
+119;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;534;868;334;5;120
+120;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;654;988;334;5;120
+121;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;774;1108;334;5;120
+122;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;894;1228;334;5;120
+123;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1014;1348;334;5;120
+124;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1134;1468;334;5;120
+125;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1254;1588;334;5;120
+126;ICE-Sprinter 7;ICE;7;ICE;ICE-Sprinter;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1374;1708;334;5;120
 127;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;1;Padborg st;Koebenhavn H;360;521;161;5;120
 128;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;1;Padborg st;Koebenhavn H;480;641;161;5;120
 129;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;1;Padborg st;Koebenhavn H;600;761;161;5;120
@@ -143,24 +143,24 @@
 142;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;2;Koebenhavn H;Padborg st;1080;1230;150;5;120
 143;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;2;Koebenhavn H;Padborg st;1200;1350;150;5;120
 144;ECE (Dänische Staatsbahnen);ECE;;ICE;ICE;Dänische Staatsbahnen;2;Koebenhavn H;Padborg st;1320;1470;150;5;120
-145;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;400;853;453;12;120
-146;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;520;973;453;12;120
-147;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;640;1093;453;12;120
-148;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;760;1213;453;12;120
-149;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;880;1333;453;12;120
-150;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1000;1453;453;12;120
-151;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1120;1573;453;12;120
-152;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1240;1693;453;12;120
-153;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1360;1813;453;12;120
-154;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;377;819;442;12;120
-155;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;497;939;442;12;120
-156;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;617;1059;442;12;120
-157;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;737;1179;442;12;120
-158;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;857;1299;442;12;120
-159;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;977;1419;442;12;120
-160;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1097;1539;442;12;120
-161;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1217;1659;442;12;120
-162;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1337;1779;442;12;120
+145;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;392;852;460;12;120
+146;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;512;972;460;12;120
+147;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;632;1092;460;12;120
+148;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;752;1212;460;12;120
+149;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;872;1332;460;12;120
+150;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;992;1452;460;12;120
+151;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1112;1572;460;12;120
+152;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1232;1692;460;12;120
+153;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1352;1812;460;12;120
+154;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;377;844;467;12;120
+155;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;497;964;467;12;120
+156;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;617;1084;467;12;120
+157;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;737;1204;467;12;120
+158;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;857;1324;467;12;120
+159;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;977;1444;467;12;120
+160;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1097;1564;467;12;120
+161;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1217;1684;467;12;120
+162;ECE 20;ECE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1337;1804;467;12;120
 163;ECE 27;ECE;27;ICE;ICE;DB Fernverkehr AG;1;Flensburg;Hamburg-Altona;360;461;101;2;120
 164;ECE 27;ECE;27;ICE;ICE;DB Fernverkehr AG;1;Flensburg;Hamburg-Altona;480;581;101;2;120
 165;ECE 27;ECE;27;ICE;ICE;DB Fernverkehr AG;1;Flensburg;Hamburg-Altona;600;701;101;2;120
@@ -197,42 +197,42 @@
 196;ECE 75;ECE;75;ICE;ICE;DB Fernverkehr AG;2;Padborg st;Hamburg Hbf;1094;1213;119;4;120
 197;ECE 75;ECE;75;ICE;ICE;DB Fernverkehr AG;2;Padborg st;Hamburg Hbf;1214;1333;119;4;120
 198;ECE 75;ECE;75;ICE;ICE;DB Fernverkehr AG;2;Padborg st;Hamburg Hbf;1334;1453;119;4;120
-199;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;410;642;232;6;120
-200;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;530;762;232;6;120
-201;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;650;882;232;6;120
-202;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;770;1002;232;6;120
-203;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;890;1122;232;6;120
-204;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1010;1242;232;6;120
-205;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1130;1362;232;6;120
-206;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1250;1482;232;6;120
-207;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1370;1602;232;6;120
-208;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;376;571;195;6;120
-209;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;496;691;195;6;120
-210;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;616;811;195;6;120
-211;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;736;931;195;6;120
-212;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;856;1051;195;6;120
-213;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;976;1171;195;6;120
-214;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1096;1291;195;6;120
-215;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1216;1411;195;6;120
-216;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1336;1531;195;6;120
-217;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;372;499;127;4;120
-218;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;492;619;127;4;120
-219;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;612;739;127;4;120
-220;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;732;859;127;4;120
-221;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;852;979;127;4;120
-222;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;972;1099;127;4;120
-223;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1092;1219;127;4;120
-224;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1212;1339;127;4;120
-225;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1332;1459;127;4;120
-226;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;389;506;117;4;120
-227;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;509;626;117;4;120
-228;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;629;746;117;4;120
-229;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;749;866;117;4;120
-230;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;869;986;117;4;120
-231;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;989;1106;117;4;120
-232;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1109;1226;117;4;120
-233;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1229;1346;117;4;120
-234;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1349;1466;117;4;120
+199;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;402;612;210;6;120
+200;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;522;732;210;6;120
+201;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;642;852;210;6;120
+202;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;762;972;210;6;120
+203;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;882;1092;210;6;120
+204;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1002;1212;210;6;120
+205;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1122;1332;210;6;120
+206;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1242;1452;210;6;120
+207;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;1;Basel Bad Bf;Frankfurt(Main)Hbf;1362;1572;210;6;120
+208;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;376;566;190;6;120
+209;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;496;686;190;6;120
+210;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;616;806;190;6;120
+211;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;736;926;190;6;120
+212;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;856;1046;190;6;120
+213;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;976;1166;190;6;120
+214;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1096;1286;190;6;120
+215;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1216;1406;190;6;120
+216;ECE 85;ECE;85;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Basel Bad Bf;1336;1526;190;6;120
+217;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;408;535;127;4;120
+218;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;528;655;127;4;120
+219;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;648;775;127;4;120
+220;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;768;895;127;4;120
+221;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;888;1015;127;4;120
+222;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1008;1135;127;4;120
+223;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1128;1255;127;4;120
+224;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1248;1375;127;4;120
+225;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;1;Lindau-Reutin;München Hbf;1368;1495;127;4;120
+226;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;365;482;117;4;120
+227;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;485;602;117;4;120
+228;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;605;722;117;4;120
+229;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;725;842;117;4;120
+230;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;845;962;117;4;120
+231;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;965;1082;117;4;120
+232;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1085;1202;117;4;120
+233;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1205;1322;117;4;120
+234;ECE 88;ECE;88;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Lindau-Reutin;1325;1442;117;4;120
 235;ICE (Nederlandse Spoorwegen);ICE;;ICE;ICE;Nederlandse Spoorwegen;1;Arnhem Centraal;Amsterdam Centraal;300;359;59;3;60
 236;ICE (Nederlandse Spoorwegen);ICE;;ICE;ICE;Nederlandse Spoorwegen;1;Arnhem Centraal;Amsterdam Centraal;360;419;59;3;60
 237;ICE (Nederlandse Spoorwegen);ICE;;ICE;ICE;Nederlandse Spoorwegen;1;Arnhem Centraal;Amsterdam Centraal;420;479;59;3;60
@@ -307,24 +307,24 @@
 306;ICE (ÖBB);ICE;;ICE;ICE;ÖBB;2;Salzburg Hbf;Graz Hbf;1080;1297;217;14;120
 307;ICE (ÖBB);ICE;;ICE;ICE;ÖBB;2;Salzburg Hbf;Graz Hbf;1200;1417;217;14;120
 308;ICE (ÖBB);ICE;;ICE;ICE;ÖBB;2;Salzburg Hbf;Graz Hbf;1320;1537;217;14;120
-309;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;391;987;596;14;120
-310;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;511;1107;596;14;120
-311;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;631;1227;596;14;120
-312;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;751;1347;596;14;120
-313;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;871;1467;596;14;120
-314;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;991;1587;596;14;120
-315;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1111;1707;596;14;120
-316;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1231;1827;596;14;120
-317;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1351;1947;596;14;120
-318;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;362;1044;682;14;120
-319;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;482;1164;682;14;120
-320;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;602;1284;682;14;120
-321;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;722;1404;682;14;120
-322;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;842;1524;682;14;120
-323;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;962;1644;682;14;120
-324;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1082;1764;682;14;120
-325;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1202;1884;682;14;120
-326;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1322;2004;682;14;120
+309;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;394;957;563;14;120
+310;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;514;1077;563;14;120
+311;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;634;1197;563;14;120
+312;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;754;1317;563;14;120
+313;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;874;1437;563;14;120
+314;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;994;1557;563;14;120
+315;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1114;1677;563;14;120
+316;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1234;1797;563;14;120
+317;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Hamburg-Altona;1354;1917;563;14;120
+318;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;361;1014;653;14;120
+319;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;481;1134;653;14;120
+320;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;601;1254;653;14;120
+321;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;721;1374;653;14;120
+322;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;841;1494;653;14;120
+323;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;961;1614;653;14;120
+324;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1081;1734;653;14;120
+325;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1201;1854;653;14;120
+326;ICE 1;ICE;1;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Nürnberg Hbf;1321;1974;653;14;120
 327;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;305;594;289;9;30
 328;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;335;624;289;9;30
 329;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;365;654;289;9;30
@@ -361,132 +361,132 @@
 360;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;1295;1584;289;9;30
 361;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;1325;1614;289;9;30
 362;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Köln Hbf;1355;1644;289;9;30
-363;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;304;595;291;9;30
-364;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;334;625;291;9;30
-365;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;364;655;291;9;30
-366;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;394;685;291;9;30
-367;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;424;715;291;9;30
-368;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;454;745;291;9;30
-369;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;484;775;291;9;30
-370;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;514;805;291;9;30
-371;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;544;835;291;9;30
-372;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;574;865;291;9;30
-373;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;604;895;291;9;30
-374;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;634;925;291;9;30
-375;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;664;955;291;9;30
-376;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;694;985;291;9;30
-377;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;724;1015;291;9;30
-378;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;754;1045;291;9;30
-379;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;784;1075;291;9;30
-380;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;814;1105;291;9;30
-381;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;844;1135;291;9;30
-382;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;874;1165;291;9;30
-383;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;904;1195;291;9;30
-384;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;934;1225;291;9;30
-385;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;964;1255;291;9;30
-386;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;994;1285;291;9;30
-387;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1024;1315;291;9;30
-388;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1054;1345;291;9;30
-389;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1084;1375;291;9;30
-390;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1114;1405;291;9;30
-391;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1144;1435;291;9;30
-392;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1174;1465;291;9;30
-393;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1204;1495;291;9;30
-394;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1234;1525;291;9;30
-395;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1264;1555;291;9;30
-396;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1294;1585;291;9;30
-397;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1324;1615;291;9;30
-398;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1354;1645;291;9;30
-399;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;412;949;537;15;120
-400;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;532;1069;537;15;120
-401;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;652;1189;537;15;120
-402;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;772;1309;537;15;120
-403;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;892;1429;537;15;120
-404;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1012;1549;537;15;120
-405;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1132;1669;537;15;120
-406;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1252;1789;537;15;120
-407;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1372;1909;537;15;120
-408;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;389;906;517;15;120
-409;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;509;1026;517;15;120
-410;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;629;1146;517;15;120
-411;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;749;1266;517;15;120
-412;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;869;1386;517;15;120
-413;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;989;1506;517;15;120
-414;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1109;1626;517;15;120
-415;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1229;1746;517;15;120
-416;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1349;1866;517;15;120
-417;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;406;865;459;16;120
-418;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;526;985;459;16;120
-419;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;646;1105;459;16;120
-420;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;766;1225;459;16;120
-421;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;886;1345;459;16;120
-422;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1006;1465;459;16;120
-423;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1126;1585;459;16;120
-424;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1246;1705;459;16;120
-425;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1366;1825;459;16;120
-426;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;365;850;485;16;120
-427;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;485;970;485;16;120
-428;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;605;1090;485;16;120
-429;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;725;1210;485;16;120
-430;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;845;1330;485;16;120
-431;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;965;1450;485;16;120
-432;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1085;1570;485;16;120
-433;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1205;1690;485;16;120
-434;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1325;1810;485;16;120
-435;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;370;647;277;11;120
-436;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;490;767;277;11;120
-437;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;610;887;277;11;120
-438;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;730;1007;277;11;120
-439;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;850;1127;277;11;120
-440;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;970;1247;277;11;120
-441;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1090;1367;277;11;120
-442;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1210;1487;277;11;120
-443;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1330;1607;277;11;120
-444;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;402;683;281;11;120
-445;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;522;803;281;11;120
-446;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;642;923;281;11;120
-447;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;762;1043;281;11;120
-448;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;882;1163;281;11;120
-449;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1002;1283;281;11;120
-450;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1122;1403;281;11;120
-451;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1242;1523;281;11;120
-452;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1362;1643;281;11;120
-453;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;410;656;246;10;120
-454;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;530;776;246;10;120
-455;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;650;896;246;10;120
-456;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;770;1016;246;10;120
-457;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;890;1136;246;10;120
-458;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1010;1256;246;10;120
-459;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1130;1376;246;10;120
-460;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1250;1496;246;10;120
-461;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1370;1616;246;10;120
-462;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;396;644;248;10;120
-463;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;516;764;248;10;120
-464;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;636;884;248;10;120
-465;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;756;1004;248;10;120
-466;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;876;1124;248;10;120
-467;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;996;1244;248;10;120
-468;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1116;1364;248;10;120
-469;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1236;1484;248;10;120
-470;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1356;1604;248;10;120
-471;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;379;666;287;6;120
-472;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;499;786;287;6;120
-473;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;619;906;287;6;120
-474;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;739;1026;287;6;120
-475;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;859;1146;287;6;120
-476;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;979;1266;287;6;120
-477;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1099;1386;287;6;120
-478;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1219;1506;287;6;120
-479;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1339;1626;287;6;120
-480;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;414;699;285;6;120
-481;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;534;819;285;6;120
-482;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;654;939;285;6;120
-483;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;774;1059;285;6;120
-484;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;894;1179;285;6;120
-485;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1014;1299;285;6;120
-486;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1134;1419;285;6;120
-487;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1254;1539;285;6;120
-488;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1374;1659;285;6;120
+363;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;301;595;294;9;30
+364;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;331;625;294;9;30
+365;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;361;655;294;9;30
+366;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;391;685;294;9;30
+367;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;421;715;294;9;30
+368;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;451;745;294;9;30
+369;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;481;775;294;9;30
+370;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;511;805;294;9;30
+371;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;541;835;294;9;30
+372;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;571;865;294;9;30
+373;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;601;895;294;9;30
+374;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;631;925;294;9;30
+375;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;661;955;294;9;30
+376;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;691;985;294;9;30
+377;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;721;1015;294;9;30
+378;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;751;1045;294;9;30
+379;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;781;1075;294;9;30
+380;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;811;1105;294;9;30
+381;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;841;1135;294;9;30
+382;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;871;1165;294;9;30
+383;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;901;1195;294;9;30
+384;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;931;1225;294;9;30
+385;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;961;1255;294;9;30
+386;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;991;1285;294;9;30
+387;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1021;1315;294;9;30
+388;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1051;1345;294;9;30
+389;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1081;1375;294;9;30
+390;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1111;1405;294;9;30
+391;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1141;1435;294;9;30
+392;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1171;1465;294;9;30
+393;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1201;1495;294;9;30
+394;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1231;1525;294;9;30
+395;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1261;1555;294;9;30
+396;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1291;1585;294;9;30
+397;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1321;1615;294;9;30
+398;ICE 10;ICE;10;ICE;ICE;DB Fernverkehr AG;2;Köln Hbf;Berlin Hbf;1351;1645;294;9;30
+399;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;412;985;573;15;120
+400;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;532;1105;573;15;120
+401;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;652;1225;573;15;120
+402;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;772;1345;573;15;120
+403;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;892;1465;573;15;120
+404;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1012;1585;573;15;120
+405;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1132;1705;573;15;120
+406;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1252;1825;573;15;120
+407;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;1;Berlin Gesundbrunnen;München Hbf;1372;1945;573;15;120
+408;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;365;936;571;15;120
+409;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;485;1056;571;15;120
+410;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;605;1176;571;15;120
+411;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;725;1296;571;15;120
+412;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;845;1416;571;15;120
+413;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;965;1536;571;15;120
+414;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1085;1656;571;15;120
+415;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1205;1776;571;15;120
+416;ICE 11;ICE;11;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Berlin Gesundbrunnen;1325;1896;571;15;120
+417;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;398;865;467;16;120
+418;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;518;985;467;16;120
+419;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;638;1105;467;16;120
+420;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;758;1225;467;16;120
+421;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;878;1345;467;16;120
+422;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;998;1465;467;16;120
+423;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1118;1585;467;16;120
+424;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1238;1705;467;16;120
+425;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Berlin Hbf;1358;1825;467;16;120
+426;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;365;875;510;16;120
+427;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;485;995;510;16;120
+428;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;605;1115;510;16;120
+429;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;725;1235;510;16;120
+430;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;845;1355;510;16;120
+431;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;965;1475;510;16;120
+432;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1085;1595;510;16;120
+433;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1205;1715;510;16;120
+434;ICE 12;ICE;12;ICE;ICE;DB Fernverkehr AG;2;Berlin Hbf;Basel SBB;1325;1835;510;16;120
+435;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;370;648;278;11;120
+436;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;490;768;278;11;120
+437;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;610;888;278;11;120
+438;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;730;1008;278;11;120
+439;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;850;1128;278;11;120
+440;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;970;1248;278;11;120
+441;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1090;1368;278;11;120
+442;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1210;1488;278;11;120
+443;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Berlin-Charlottenburg;1330;1608;278;11;120
+444;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;376;653;277;11;120
+445;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;496;773;277;11;120
+446;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;616;893;277;11;120
+447;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;736;1013;277;11;120
+448;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;856;1133;277;11;120
+449;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;976;1253;277;11;120
+450;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1096;1373;277;11;120
+451;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1216;1493;277;11;120
+452;ICE 13;ICE;13;ICE;ICE;DB Fernverkehr AG;2;Berlin-Charlottenburg;Frankfurt(M) Flughafen Fernbf;1336;1613;277;11;120
+453;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;381;626;245;10;120
+454;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;501;746;245;10;120
+455;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;621;866;245;10;120
+456;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;741;986;245;10;120
+457;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;861;1106;245;10;120
+458;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;981;1226;245;10;120
+459;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1101;1346;245;10;120
+460;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1221;1466;245;10;120
+461;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;1;Berlin-Charlottenburg;Essen Hbf;1341;1586;245;10;120
+462;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;396;645;249;10;120
+463;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;516;765;249;10;120
+464;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;636;885;249;10;120
+465;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;756;1005;249;10;120
+466;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;876;1125;249;10;120
+467;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;996;1245;249;10;120
+468;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1116;1365;249;10;120
+469;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1236;1485;249;10;120
+470;ICE 14;ICE;14;ICE;ICE;DB Fernverkehr AG;2;Essen Hbf;Berlin-Charlottenburg;1356;1605;249;10;120
+471;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;377;636;259;6;120
+472;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;497;756;259;6;120
+473;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;617;876;259;6;120
+474;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;737;996;259;6;120
+475;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;857;1116;259;6;120
+476;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;977;1236;259;6;120
+477;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1097;1356;259;6;120
+478;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1217;1476;259;6;120
+479;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Berlin Gesundbrunnen;1337;1596;259;6;120
+480;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;414;669;255;6;120
+481;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;534;789;255;6;120
+482;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;654;909;255;6;120
+483;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;774;1029;255;6;120
+484;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;894;1149;255;6;120
+485;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1014;1269;255;6;120
+486;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1134;1389;255;6;120
+487;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1254;1509;255;6;120
+488;ICE 15;ICE;15;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Frankfurt(Main)Hbf;1374;1629;255;6;120
 489;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;377;446;69;2;120
 490;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;497;566;69;2;120
 491;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;617;686;69;2;120
@@ -496,15 +496,15 @@
 495;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;1097;1166;69;2;120
 496;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;1217;1286;69;2;120
 497;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;1;Bremen Hbf;Hannover Hbf;1337;1406;69;2;120
-498;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;394;463;69;2;120
-499;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;514;583;69;2;120
-500;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;634;703;69;2;120
-501;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;754;823;69;2;120
-502;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;874;943;69;2;120
-503;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;994;1063;69;2;120
-504;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1114;1183;69;2;120
-505;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1234;1303;69;2;120
-506;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1354;1423;69;2;120
+498;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;363;433;70;2;120
+499;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;483;553;70;2;120
+500;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;603;673;70;2;120
+501;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;723;793;70;2;120
+502;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;843;913;70;2;120
+503;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;963;1033;70;2;120
+504;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1083;1153;70;2;120
+505;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1203;1273;70;2;120
+506;ICE 16;ICE;16;ICE;ICE;DB Fernverkehr AG;2;Hannover Hbf;Bremen Hbf;1323;1393;70;2;120
 507;ICE 17;ICE;17;ICE;ICE;DB Fernverkehr AG;1;Stralsund Hbf;Berlin Gesundbrunnen;360;535;175;7;120
 508;ICE 17;ICE;17;ICE;ICE;DB Fernverkehr AG;1;Stralsund Hbf;Berlin Gesundbrunnen;480;655;175;7;120
 509;ICE 17;ICE;17;ICE;ICE;DB Fernverkehr AG;1;Stralsund Hbf;Berlin Gesundbrunnen;600;775;175;7;120
@@ -532,24 +532,24 @@
 531;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Hamburg-Altona;1085;1227;142;6;120
 532;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Hamburg-Altona;1205;1347;142;6;120
 533;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;1;Berlin Hbf;Hamburg-Altona;1325;1467;142;6;120
-534;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;362;505;143;6;120
-535;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;482;625;143;6;120
-536;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;602;745;143;6;120
-537;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;722;865;143;6;120
-538;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;842;985;143;6;120
-539;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;962;1105;143;6;120
-540;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1082;1225;143;6;120
-541;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1202;1345;143;6;120
-542;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1322;1465;143;6;120
-543;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;394;697;303;8;120
-544;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;514;817;303;8;120
-545;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;634;937;303;8;120
-546;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;754;1057;303;8;120
-547;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;874;1177;303;8;120
-548;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;994;1297;303;8;120
-549;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1114;1417;303;8;120
-550;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1234;1537;303;8;120
-551;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1354;1657;303;8;120
+534;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;361;505;144;6;120
+535;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;481;625;144;6;120
+536;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;601;745;144;6;120
+537;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;721;865;144;6;120
+538;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;841;985;144;6;120
+539;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;961;1105;144;6;120
+540;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1081;1225;144;6;120
+541;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1201;1345;144;6;120
+542;ICE 18;ICE;18;ICE;ICE;DB Fernverkehr AG;2;Hamburg-Altona;Berlin Hbf;1321;1465;144;6;120
+543;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;391;697;306;8;120
+544;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;511;817;306;8;120
+545;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;631;937;306;8;120
+546;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;751;1057;306;8;120
+547;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;871;1177;306;8;120
+548;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;991;1297;306;8;120
+549;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1111;1417;306;8;120
+550;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1231;1537;306;8;120
+551;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Berlin Südkreuz;1351;1657;306;8;120
 552;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;410;714;304;8;120
 553;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;530;834;304;8;120
 554;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;650;954;304;8;120
@@ -559,42 +559,42 @@
 558;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1130;1434;304;8;120
 559;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1250;1554;304;8;120
 560;ICE 19;ICE;19;ICE;ICE;DB Fernverkehr AG;2;Berlin Südkreuz;Köln Hbf;1370;1674;304;8;120
-561;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;400;853;453;12;120
-562;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;520;973;453;12;120
-563;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;640;1093;453;12;120
-564;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;760;1213;453;12;120
-565;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;880;1333;453;12;120
-566;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1000;1453;453;12;120
-567;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1120;1573;453;12;120
-568;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1240;1693;453;12;120
-569;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1360;1813;453;12;120
-570;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;377;819;442;12;120
-571;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;497;939;442;12;120
-572;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;617;1059;442;12;120
-573;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;737;1179;442;12;120
-574;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;857;1299;442;12;120
-575;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;977;1419;442;12;120
-576;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1097;1539;442;12;120
-577;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1217;1659;442;12;120
-578;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1337;1779;442;12;120
-579;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;380;733;353;8;120
-580;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;500;853;353;8;120
-581;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;620;973;353;8;120
-582;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;740;1093;353;8;120
-583;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;860;1213;353;8;120
-584;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;980;1333;353;8;120
-585;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1100;1453;353;8;120
-586;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1220;1573;353;8;120
-587;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1340;1693;353;8;120
-588;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;377;735;358;8;120
-589;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;497;855;358;8;120
-590;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;617;975;358;8;120
-591;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;737;1095;358;8;120
-592;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;857;1215;358;8;120
-593;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;977;1335;358;8;120
-594;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1097;1455;358;8;120
-595;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1217;1575;358;8;120
-596;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1337;1695;358;8;120
+561;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;392;852;460;12;120
+562;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;512;972;460;12;120
+563;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;632;1092;460;12;120
+564;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;752;1212;460;12;120
+565;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;872;1332;460;12;120
+566;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;992;1452;460;12;120
+567;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1112;1572;460;12;120
+568;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1232;1692;460;12;120
+569;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;1;Basel SBB;Hamburg Hbf;1352;1812;460;12;120
+570;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;377;844;467;12;120
+571;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;497;964;467;12;120
+572;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;617;1084;467;12;120
+573;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;737;1204;467;12;120
+574;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;857;1324;467;12;120
+575;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;977;1444;467;12;120
+576;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1097;1564;467;12;120
+577;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1217;1684;467;12;120
+578;ICE 20;ICE;20;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Basel SBB;1337;1804;467;12;120
+579;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;362;732;370;8;120
+580;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;482;852;370;8;120
+581;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;602;972;370;8;120
+582;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;722;1092;370;8;120
+583;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;842;1212;370;8;120
+584;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;962;1332;370;8;120
+585;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1082;1452;370;8;120
+586;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1202;1572;370;8;120
+587;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Hamburg Hbf;1322;1692;370;8;120
+588;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;377;748;371;8;120
+589;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;497;868;371;8;120
+590;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;617;988;371;8;120
+591;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;737;1108;371;8;120
+592;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;857;1228;371;8;120
+593;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;977;1348;371;8;120
+594;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1097;1468;371;8;120
+595;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1217;1588;371;8;120
+596;ICE 22;ICE;22;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;Stuttgart Hbf;1337;1708;371;8;120
 597;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Westerland(Sylt);376;881;505;16;120
 598;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Westerland(Sylt);496;1001;505;16;120
 599;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Westerland(Sylt);616;1121;505;16;120
@@ -613,51 +613,51 @@
 612;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;2;Westerland(Sylt);Frankfurt(Main)Hbf;1099;1602;503;16;120
 613;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;2;Westerland(Sylt);Frankfurt(Main)Hbf;1219;1722;503;16;120
 614;ICE 24;ICE;24;ICE;ICE;DB Fernverkehr AG;2;Westerland(Sylt);Frankfurt(Main)Hbf;1339;1842;503;16;120
-615;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;329;733;404;11;60
-616;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;389;793;404;11;60
-617;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;449;853;404;11;60
-618;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;509;913;404;11;60
-619;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;569;973;404;11;60
-620;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;629;1033;404;11;60
-621;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;689;1093;404;11;60
-622;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;749;1153;404;11;60
-623;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;809;1213;404;11;60
-624;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;869;1273;404;11;60
-625;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;929;1333;404;11;60
-626;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;989;1393;404;11;60
-627;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1049;1453;404;11;60
-628;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1109;1513;404;11;60
-629;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1169;1573;404;11;60
-630;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1229;1633;404;11;60
-631;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1289;1693;404;11;60
-632;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1349;1753;404;11;60
-633;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;317;739;422;11;60
-634;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;377;799;422;11;60
-635;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;437;859;422;11;60
-636;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;497;919;422;11;60
-637;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;557;979;422;11;60
-638;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;617;1039;422;11;60
-639;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;677;1099;422;11;60
-640;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;737;1159;422;11;60
-641;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;797;1219;422;11;60
-642;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;857;1279;422;11;60
-643;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;917;1339;422;11;60
-644;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;977;1399;422;11;60
-645;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1037;1459;422;11;60
-646;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1097;1519;422;11;60
-647;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1157;1579;422;11;60
-648;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1217;1639;422;11;60
-649;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1277;1699;422;11;60
-650;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1337;1759;422;11;60
-651;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;394;463;69;2;120
-652;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;514;583;69;2;120
-653;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;634;703;69;2;120
-654;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;754;823;69;2;120
-655;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;874;943;69;2;120
-656;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;994;1063;69;2;120
-657;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1114;1183;69;2;120
-658;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1234;1303;69;2;120
-659;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1354;1423;69;2;120
+615;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;305;702;397;11;60
+616;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;365;762;397;11;60
+617;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;425;822;397;11;60
+618;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;485;882;397;11;60
+619;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;545;942;397;11;60
+620;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;605;1002;397;11;60
+621;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;665;1062;397;11;60
+622;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;725;1122;397;11;60
+623;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;785;1182;397;11;60
+624;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;845;1242;397;11;60
+625;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;905;1302;397;11;60
+626;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;965;1362;397;11;60
+627;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1025;1422;397;11;60
+628;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1085;1482;397;11;60
+629;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1145;1542;397;11;60
+630;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1205;1602;397;11;60
+631;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1265;1662;397;11;60
+632;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Hamburg Hbf;1325;1722;397;11;60
+633;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;317;745;428;11;60
+634;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;377;805;428;11;60
+635;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;437;865;428;11;60
+636;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;497;925;428;11;60
+637;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;557;985;428;11;60
+638;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;617;1045;428;11;60
+639;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;677;1105;428;11;60
+640;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;737;1165;428;11;60
+641;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;797;1225;428;11;60
+642;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;857;1285;428;11;60
+643;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;917;1345;428;11;60
+644;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;977;1405;428;11;60
+645;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1037;1465;428;11;60
+646;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1097;1525;428;11;60
+647;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1157;1585;428;11;60
+648;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1217;1645;428;11;60
+649;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1277;1705;428;11;60
+650;ICE 25;ICE;25;ICE;ICE;DB Fernverkehr AG;2;Hamburg Hbf;München Hbf;1337;1765;428;11;60
+651;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;363;433;70;2;120
+652;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;483;553;70;2;120
+653;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;603;673;70;2;120
+654;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;723;793;70;2;120
+655;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;843;913;70;2;120
+656;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;963;1033;70;2;120
+657;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1083;1153;70;2;120
+658;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1203;1273;70;2;120
+659;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;1;Hannover Hbf;Bremen Hbf;1323;1393;70;2;120
 660;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;377;446;69;2;120
 661;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;497;566;69;2;120
 662;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;617;686;69;2;120
@@ -667,60 +667,60 @@
 666;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;1097;1166;69;2;120
 667;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;1217;1286;69;2;120
 668;ICE 26;ICE;26;ICE;ICE;DB Fernverkehr AG;2;Bremen Hbf;Hannover Hbf;1337;1406;69;2;120
-669;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;380;516;136;5;120
-670;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;500;636;136;5;120
-671;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;620;756;136;5;120
-672;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;740;876;136;5;120
-673;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;860;996;136;5;120
-674;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;980;1116;136;5;120
-675;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1100;1236;136;5;120
-676;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1220;1356;136;5;120
-677;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1340;1476;136;5;120
-678;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;414;550;136;5;120
-679;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;534;670;136;5;120
-680;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;654;790;136;5;120
-681;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;774;910;136;5;120
-682;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;894;1030;136;5;120
-683;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1014;1150;136;5;120
-684;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1134;1270;136;5;120
-685;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1254;1390;136;5;120
-686;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1374;1510;136;5;120
-687;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;361;829;468;13;120
-688;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;481;949;468;13;120
-689;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;601;1069;468;13;120
-690;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;721;1189;468;13;120
-691;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;841;1309;468;13;120
-692;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;961;1429;468;13;120
-693;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1081;1549;468;13;120
-694;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1201;1669;468;13;120
-695;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1321;1789;468;13;120
-696;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;389;838;449;13;120
-697;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;509;958;449;13;120
-698;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;629;1078;449;13;120
-699;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;749;1198;449;13;120
-700;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;869;1318;449;13;120
-701;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;989;1438;449;13;120
-702;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1109;1558;449;13;120
-703;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1229;1678;449;13;120
-704;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1349;1798;449;13;120
-705;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;389;666;277;8;120
-706;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;509;786;277;8;120
-707;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;629;906;277;8;120
-708;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;749;1026;277;8;120
-709;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;869;1146;277;8;120
-710;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;989;1266;277;8;120
-711;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1109;1386;277;8;120
-712;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1229;1506;277;8;120
-713;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1349;1626;277;8;120
-714;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;412;709;297;8;120
-715;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;532;829;297;8;120
-716;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;652;949;297;8;120
-717;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;772;1069;297;8;120
-718;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;892;1189;297;8;120
-719;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1012;1309;297;8;120
-720;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1132;1429;297;8;120
-721;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1252;1549;297;8;120
-722;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1372;1669;297;8;120
+669;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;362;486;124;5;120
+670;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;482;606;124;5;120
+671;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;602;726;124;5;120
+672;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;722;846;124;5;120
+673;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;842;966;124;5;120
+674;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;962;1086;124;5;120
+675;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1082;1206;124;5;120
+676;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1202;1326;124;5;120
+677;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Berlin Gesundbrunnen;1322;1446;124;5;120
+678;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;414;538;124;5;120
+679;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;534;658;124;5;120
+680;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;654;778;124;5;120
+681;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;774;898;124;5;120
+682;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;894;1018;124;5;120
+683;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1014;1138;124;5;120
+684;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1134;1258;124;5;120
+685;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1254;1378;124;5;120
+686;ICE 27;ICE;27;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Dresden Hbf;1374;1498;124;5;120
+687;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;360;835;475;13;120
+688;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;480;955;475;13;120
+689;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;600;1075;475;13;120
+690;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;720;1195;475;13;120
+691;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;840;1315;475;13;120
+692;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;960;1435;475;13;120
+693;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1080;1555;475;13;120
+694;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1200;1675;475;13;120
+695;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1320;1795;475;13;120
+696;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;365;838;473;13;120
+697;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;485;958;473;13;120
+698;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;605;1078;473;13;120
+699;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;725;1198;473;13;120
+700;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;845;1318;473;13;120
+701;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;965;1438;473;13;120
+702;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1085;1558;473;13;120
+703;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1205;1678;473;13;120
+704;ICE 28;ICE;28;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1325;1798;473;13;120
+705;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;365;666;301;8;120
+706;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;485;786;301;8;120
+707;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;605;906;301;8;120
+708;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;725;1026;301;8;120
+709;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;845;1146;301;8;120
+710;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;965;1266;301;8;120
+711;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1085;1386;301;8;120
+712;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1205;1506;301;8;120
+713;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Berlin Gesundbrunnen;1325;1626;301;8;120
+714;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;412;715;303;8;120
+715;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;532;835;303;8;120
+716;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;652;955;303;8;120
+717;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;772;1075;303;8;120
+718;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;892;1195;303;8;120
+719;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1012;1315;303;8;120
+720;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1132;1435;303;8;120
+721;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1252;1555;303;8;120
+722;ICE 29;ICE;29;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;München Hbf;1372;1675;303;8;120
 723;ICE 3;ICE;3;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Frankfurt(M) Flughafen Regionalbf;411;693;282;5;120
 724;ICE 3;ICE;3;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Frankfurt(M) Flughafen Regionalbf;531;813;282;5;120
 725;ICE 3;ICE;3;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Frankfurt(M) Flughafen Regionalbf;651;933;282;5;120
@@ -757,141 +757,141 @@
 756;ICE 33;ICE;33;ICE;ICE;DB Fernverkehr AG;2;Ostseebad Binz;Hamburg-Altona;1131;1347;216;10;120
 757;ICE 33;ICE;33;ICE;ICE;DB Fernverkehr AG;2;Ostseebad Binz;Hamburg-Altona;1251;1467;216;10;120
 758;ICE 33;ICE;33;ICE;ICE;DB Fernverkehr AG;2;Ostseebad Binz;Hamburg-Altona;1371;1587;216;10;120
-759;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;377;665;288;4;120
-760;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;497;785;288;4;120
-761;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;617;905;288;4;120
-762;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;737;1025;288;4;120
-763;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;857;1145;288;4;120
-764;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;977;1265;288;4;120
-765;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1097;1385;288;4;120
-766;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1217;1505;288;4;120
-767;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1337;1625;288;4;120
-768;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;411;703;292;4;120
-769;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;531;823;292;4;120
-770;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;651;943;292;4;120
-771;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;771;1063;292;4;120
-772;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;891;1183;292;4;120
-773;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1011;1303;292;4;120
-774;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1131;1423;292;4;120
-775;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1251;1543;292;4;120
-776;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1371;1663;292;4;120
-777;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;329;646;317;9;60
-778;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;389;706;317;9;60
-779;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;449;766;317;9;60
-780;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;509;826;317;9;60
-781;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;569;886;317;9;60
-782;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;629;946;317;9;60
-783;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;689;1006;317;9;60
-784;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;749;1066;317;9;60
-785;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;809;1126;317;9;60
-786;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;869;1186;317;9;60
-787;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;929;1246;317;9;60
-788;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;989;1306;317;9;60
-789;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1049;1366;317;9;60
-790;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1109;1426;317;9;60
-791;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1169;1486;317;9;60
-792;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1229;1546;317;9;60
-793;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1289;1606;317;9;60
-794;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1349;1666;317;9;60
-795;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;339;679;340;9;60
-796;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;399;739;340;9;60
-797;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;459;799;340;9;60
-798;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;519;859;340;9;60
-799;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;579;919;340;9;60
-800;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;639;979;340;9;60
-801;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;699;1039;340;9;60
-802;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;759;1099;340;9;60
-803;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;819;1159;340;9;60
-804;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;879;1219;340;9;60
-805;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;939;1279;340;9;60
-806;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;999;1339;340;9;60
-807;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1059;1399;340;9;60
-808;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1119;1459;340;9;60
-809;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1179;1519;340;9;60
-810;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1239;1579;340;9;60
-811;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1299;1639;340;9;60
-812;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1359;1699;340;9;60
-813;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;362;979;617;19;120
-814;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;482;1099;617;19;120
-815;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;602;1219;617;19;120
-816;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;722;1339;617;19;120
-817;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;842;1459;617;19;120
-818;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;962;1579;617;19;120
-819;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1082;1699;617;19;120
-820;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1202;1819;617;19;120
-821;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1322;1939;617;19;120
-822;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;389;1019;630;19;120
-823;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;509;1139;630;19;120
-824;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;629;1259;630;19;120
-825;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;749;1379;630;19;120
-826;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;869;1499;630;19;120
-827;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;989;1619;630;19;120
-828;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1109;1739;630;19;120
-829;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1229;1859;630;19;120
-830;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1349;1979;630;19;120
-831;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;362;909;547;19;120
-832;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;482;1029;547;19;120
-833;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;602;1149;547;19;120
-834;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;722;1269;547;19;120
-835;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;842;1389;547;19;120
-836;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;962;1509;547;19;120
-837;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1082;1629;547;19;120
-838;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1202;1749;547;19;120
-839;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1322;1869;547;19;120
-840;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;405;988;583;19;120
-841;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;525;1108;583;19;120
-842;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;645;1228;583;19;120
-843;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;765;1348;583;19;120
-844;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;885;1468;583;19;120
-845;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1005;1588;583;19;120
-846;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1125;1708;583;19;120
-847;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1245;1828;583;19;120
-848;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1365;1948;583;19;120
-849;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;394;585;191;8;120
-850;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;514;705;191;8;120
-851;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;634;825;191;8;120
-852;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;754;945;191;8;120
-853;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;874;1065;191;8;120
-854;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;994;1185;191;8;120
-855;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1114;1305;191;8;120
-856;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1234;1425;191;8;120
-857;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1354;1545;191;8;120
-858;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;380;564;184;8;120
-859;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;500;684;184;8;120
-860;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;620;804;184;8;120
-861;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;740;924;184;8;120
-862;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;860;1044;184;8;120
-863;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;980;1164;184;8;120
-864;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1100;1284;184;8;120
-865;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1220;1404;184;8;120
-866;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1340;1524;184;8;120
-867;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;416;739;323;11;120
-868;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;536;859;323;11;120
-869;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;656;979;323;11;120
-870;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;776;1099;323;11;120
-871;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;896;1219;323;11;120
-872;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1016;1339;323;11;120
-873;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1136;1459;323;11;120
-874;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1256;1579;323;11;120
-875;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1376;1699;323;11;120
-876;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;389;721;332;11;120
-877;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;509;841;332;11;120
-878;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;629;961;332;11;120
-879;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;749;1081;332;11;120
-880;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;869;1201;332;11;120
-881;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;989;1321;332;11;120
-882;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1109;1441;332;11;120
-883;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1229;1561;332;11;120
-884;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1349;1681;332;11;120
-885;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;394;492;98;6;120
-886;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;514;612;98;6;120
-887;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;634;732;98;6;120
-888;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;754;852;98;6;120
-889;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;874;972;98;6;120
-890;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;994;1092;98;6;120
-891;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1114;1212;98;6;120
-892;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1234;1332;98;6;120
-893;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1354;1452;98;6;120
+759;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;377;663;286;4;120
+760;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;497;783;286;4;120
+761;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;617;903;286;4;120
+762;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;737;1023;286;4;120
+763;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;857;1143;286;4;120
+764;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;977;1263;286;4;120
+765;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1097;1383;286;4;120
+766;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1217;1503;286;4;120
+767;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;1;Hamburg Hbf;Frankfurt(M) Flughafen Regionalbf;1337;1623;286;4;120
+768;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;411;702;291;4;120
+769;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;531;822;291;4;120
+770;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;651;942;291;4;120
+771;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;771;1062;291;4;120
+772;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;891;1182;291;4;120
+773;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1011;1302;291;4;120
+774;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1131;1422;291;4;120
+775;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1251;1542;291;4;120
+776;ICE 4;ICE;4;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(M) Flughafen Regionalbf;Hamburg Hbf;1371;1662;291;4;120
+777;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;305;614;309;9;60
+778;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;365;674;309;9;60
+779;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;425;734;309;9;60
+780;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;485;794;309;9;60
+781;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;545;854;309;9;60
+782;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;605;914;309;9;60
+783;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;665;974;309;9;60
+784;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;725;1034;309;9;60
+785;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;785;1094;309;9;60
+786;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;845;1154;309;9;60
+787;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;905;1214;309;9;60
+788;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;965;1274;309;9;60
+789;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1025;1334;309;9;60
+790;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1085;1394;309;9;60
+791;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1145;1454;309;9;60
+792;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1205;1514;309;9;60
+793;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1265;1574;309;9;60
+794;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;1;München Hbf;Düsseldorf Hbf;1325;1634;309;9;60
+795;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;339;685;346;9;60
+796;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;399;745;346;9;60
+797;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;459;805;346;9;60
+798;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;519;865;346;9;60
+799;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;579;925;346;9;60
+800;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;639;985;346;9;60
+801;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;699;1045;346;9;60
+802;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;759;1105;346;9;60
+803;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;819;1165;346;9;60
+804;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;879;1225;346;9;60
+805;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;939;1285;346;9;60
+806;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;999;1345;346;9;60
+807;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1059;1405;346;9;60
+808;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1119;1465;346;9;60
+809;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1179;1525;346;9;60
+810;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1239;1585;346;9;60
+811;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1299;1645;346;9;60
+812;ICE 41;ICE;41;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;München Hbf;1359;1705;346;9;60
+813;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;361;955;594;19;120
+814;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;481;1075;594;19;120
+815;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;601;1195;594;19;120
+816;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;721;1315;594;19;120
+817;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;841;1435;594;19;120
+818;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;961;1555;594;19;120
+819;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1081;1675;594;19;120
+820;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1201;1795;594;19;120
+821;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;München Hbf;1321;1915;594;19;120
+822;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;365;989;624;19;120
+823;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;485;1109;624;19;120
+824;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;605;1229;624;19;120
+825;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;725;1349;624;19;120
+826;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;845;1469;624;19;120
+827;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;965;1589;624;19;120
+828;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1085;1709;624;19;120
+829;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1205;1829;624;19;120
+830;ICE 42;ICE;42;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Hamburg-Altona;1325;1949;624;19;120
+831;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;361;904;543;19;120
+832;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;481;1024;543;19;120
+833;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;601;1144;543;19;120
+834;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;721;1264;543;19;120
+835;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;841;1384;543;19;120
+836;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;961;1504;543;19;120
+837;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1081;1624;543;19;120
+838;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1201;1744;543;19;120
+839;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;1;Hamburg-Altona;Basel SBB;1321;1864;543;19;120
+840;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;397;928;531;19;120
+841;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;517;1048;531;19;120
+842;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;637;1168;531;19;120
+843;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;757;1288;531;19;120
+844;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;877;1408;531;19;120
+845;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;997;1528;531;19;120
+846;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1117;1648;531;19;120
+847;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1237;1768;531;19;120
+848;ICE 43;ICE;43;ICE;ICE;DB Fernverkehr AG;2;Basel SBB;Hamburg-Altona;1357;1888;531;19;120
+849;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;394;568;174;8;120
+850;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;514;688;174;8;120
+851;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;634;808;174;8;120
+852;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;754;928;174;8;120
+853;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;874;1048;174;8;120
+854;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;994;1168;174;8;120
+855;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1114;1288;174;8;120
+856;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1234;1408;174;8;120
+857;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1354;1528;174;8;120
+858;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;362;535;173;8;120
+859;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;482;655;173;8;120
+860;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;602;775;173;8;120
+861;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;722;895;173;8;120
+862;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;842;1015;173;8;120
+863;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;962;1135;173;8;120
+864;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1082;1255;173;8;120
+865;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1202;1375;173;8;120
+866;ICE 45;ICE;45;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1322;1495;173;8;120
+867;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;416;745;329;11;120
+868;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;536;865;329;11;120
+869;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;656;985;329;11;120
+870;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;776;1105;329;11;120
+871;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;896;1225;329;11;120
+872;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1016;1345;329;11;120
+873;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1136;1465;329;11;120
+874;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1256;1585;329;11;120
+875;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;1;Essen Hbf;München Hbf;1376;1705;329;11;120
+876;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;362;718;356;11;120
+877;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;482;838;356;11;120
+878;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;602;958;356;11;120
+879;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;722;1078;356;11;120
+880;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;842;1198;356;11;120
+881;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;962;1318;356;11;120
+882;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1082;1438;356;11;120
+883;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1202;1558;356;11;120
+884;ICE 47;ICE;47;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Essen Hbf;1322;1678;356;11;120
+885;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;391;492;101;6;120
+886;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;511;612;101;6;120
+887;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;631;732;101;6;120
+888;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;751;852;101;6;120
+889;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;871;972;101;6;120
+890;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;991;1092;101;6;120
+891;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1111;1212;101;6;120
+892;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1231;1332;101;6;120
+893;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Frankfurt(Main)Hbf;1351;1452;101;6;120
 894;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;376;474;98;6;120
 895;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;496;594;98;6;120
 896;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;616;714;98;6;120
@@ -901,159 +901,159 @@
 900;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;1096;1194;98;6;120
 901;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;1216;1314;98;6;120
 902;ICE 49;ICE;49;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Köln Hbf;1336;1434;98;6;120
-903;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;418;733;315;10;120
-904;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;538;853;315;10;120
-905;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;658;973;315;10;120
-906;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;778;1093;315;10;120
-907;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;898;1213;315;10;120
-908;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1018;1333;315;10;120
-909;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1138;1453;315;10;120
-910;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1258;1573;315;10;120
-911;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1378;1693;315;10;120
-912;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;377;662;285;10;120
-913;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;497;782;285;10;120
-914;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;617;902;285;10;120
-915;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;737;1022;285;10;120
-916;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;857;1142;285;10;120
-917;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;977;1262;285;10;120
-918;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1097;1382;285;10;120
-919;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1217;1502;285;10;120
-920;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1337;1622;285;10;120
-921;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;377;840;463;14;120
-922;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;497;960;463;14;120
-923;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;617;1080;463;14;120
-924;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;737;1200;463;14;120
-925;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;857;1320;463;14;120
-926;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;977;1440;463;14;120
-927;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1097;1560;463;14;120
-928;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1217;1680;463;14;120
-929;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1337;1800;463;14;120
-930;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;418;913;495;14;120
-931;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;538;1033;495;14;120
-932;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;658;1153;495;14;120
-933;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;778;1273;495;14;120
-934;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;898;1393;495;14;120
-935;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1018;1513;495;14;120
-936;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1138;1633;495;14;120
-937;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1258;1753;495;14;120
-938;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1378;1873;495;14;120
-939;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;394;675;281;8;120
-940;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;514;795;281;8;120
-941;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;634;915;281;8;120
-942;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;754;1035;281;8;120
-943;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;874;1155;281;8;120
-944;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;994;1275;281;8;120
-945;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1114;1395;281;8;120
-946;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1234;1515;281;8;120
-947;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1354;1635;281;8;120
-948;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;380;654;274;8;120
-949;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;500;774;274;8;120
-950;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;620;894;274;8;120
-951;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;740;1014;274;8;120
-952;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;860;1134;274;8;120
-953;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;980;1254;274;8;120
-954;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1100;1374;274;8;120
-955;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1220;1494;274;8;120
-956;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1340;1614;274;8;120
-957;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;380;726;346;5;120
-958;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;500;846;346;5;120
-959;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;620;966;346;5;120
-960;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;740;1086;346;5;120
-961;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;860;1206;346;5;120
-962;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;980;1326;346;5;120
-963;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1100;1446;346;5;120
-964;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1220;1566;346;5;120
-965;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1340;1686;346;5;120
-966;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;412;735;323;5;120
-967;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;532;855;323;5;120
-968;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;652;975;323;5;120
-969;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;772;1095;323;5;120
-970;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;892;1215;323;5;120
-971;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1012;1335;323;5;120
-972;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1132;1455;323;5;120
-973;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1252;1575;323;5;120
-974;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1372;1695;323;5;120
-975;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;390;589;199;7;120
-976;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;510;709;199;7;120
-977;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;630;829;199;7;120
-978;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;750;949;199;7;120
-979;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;870;1069;199;7;120
-980;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;990;1189;199;7;120
-981;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1110;1309;199;7;120
-982;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1230;1429;199;7;120
-983;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1350;1549;199;7;120
-984;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;389;595;206;7;120
-985;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;509;715;206;7;120
-986;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;629;835;206;7;120
-987;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;749;955;206;7;120
-988;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;869;1075;206;7;120
-989;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;989;1195;206;7;120
-990;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1109;1315;206;7;120
-991;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1229;1435;206;7;120
-992;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1349;1555;206;7;120
-993;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;376;495;119;6;120
-994;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;496;615;119;6;120
-995;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;616;735;119;6;120
-996;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;736;855;119;6;120
-997;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;856;975;119;6;120
-998;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;976;1095;119;6;120
-999;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1096;1215;119;6;120
-1000;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1216;1335;119;6;120
-1001;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1336;1455;119;6;120
-1002;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;380;492;112;6;120
-1003;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;500;612;112;6;120
-1004;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;620;732;112;6;120
-1005;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;740;852;112;6;120
-1006;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;860;972;112;6;120
-1007;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;980;1092;112;6;120
-1008;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1100;1212;112;6;120
-1009;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1220;1332;112;6;120
-1010;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1340;1452;112;6;120
-1011;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;412;668;256;10;120
-1012;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;532;788;256;10;120
-1013;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;652;908;256;10;120
-1014;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;772;1028;256;10;120
-1015;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;892;1148;256;10;120
-1016;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1012;1268;256;10;120
-1017;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1132;1388;256;10;120
-1018;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1252;1508;256;10;120
-1019;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1372;1628;256;10;120
-1020;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;382;637;255;10;120
-1021;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;502;757;255;10;120
-1022;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;622;877;255;10;120
-1023;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;742;997;255;10;120
-1024;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;862;1117;255;10;120
-1025;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;982;1237;255;10;120
-1026;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1102;1357;255;10;120
-1027;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1222;1477;255;10;120
-1028;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1342;1597;255;10;120
-1029;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;376;560;184;9;120
-1030;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;496;680;184;9;120
-1031;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;616;800;184;9;120
-1032;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;736;920;184;9;120
-1033;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;856;1040;184;9;120
-1034;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;976;1160;184;9;120
-1035;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1096;1280;184;9;120
-1036;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1216;1400;184;9;120
-1037;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1336;1520;184;9;120
-1038;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;366;582;216;9;120
-1039;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;486;702;216;9;120
-1040;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;606;822;216;9;120
-1041;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;726;942;216;9;120
-1042;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;846;1062;216;9;120
-1043;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;966;1182;216;9;120
-1044;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1086;1302;216;9;120
-1045;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1206;1422;216;9;120
-1046;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1326;1542;216;9;120
-1047;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;396;612;216;8;120
-1048;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;516;732;216;8;120
-1049;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;636;852;216;8;120
-1050;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;756;972;216;8;120
-1051;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;876;1092;216;8;120
-1052;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;996;1212;216;8;120
-1053;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1116;1332;216;8;120
-1054;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1236;1452;216;8;120
-1055;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1356;1572;216;8;120
+903;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;418;745;327;10;120
+904;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;538;865;327;10;120
+905;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;658;985;327;10;120
+906;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;778;1105;327;10;120
+907;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;898;1225;327;10;120
+908;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1018;1345;327;10;120
+909;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1138;1465;327;10;120
+910;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1258;1585;327;10;120
+911;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(M) Flughafen Fernbf;Dresden Hbf;1378;1705;327;10;120
+912;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;365;690;325;10;120
+913;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;485;810;325;10;120
+914;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;605;930;325;10;120
+915;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;725;1050;325;10;120
+916;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;845;1170;325;10;120
+917;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;965;1290;325;10;120
+918;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1085;1410;325;10;120
+919;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1205;1530;325;10;120
+920;ICE 50;ICE;50;ICE;ICE;DB Fernverkehr AG;2;Dresden Hbf;Frankfurt(M) Flughafen Fernbf;1325;1650;325;10;120
+921;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;365;865;500;14;120
+922;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;485;985;500;14;120
+923;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;605;1105;500;14;120
+924;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;725;1225;500;14;120
+925;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;845;1345;500;14;120
+926;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;965;1465;500;14;120
+927;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1085;1585;500;14;120
+928;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1205;1705;500;14;120
+929;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;1;Dresden Hbf;Düsseldorf Hbf;1325;1825;500;14;120
+930;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;415;895;480;14;120
+931;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;535;1015;480;14;120
+932;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;655;1135;480;14;120
+933;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;775;1255;480;14;120
+934;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;895;1375;480;14;120
+935;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1015;1495;480;14;120
+936;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1135;1615;480;14;120
+937;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1255;1735;480;14;120
+938;ICE 51;ICE;51;ICE;ICE;DB Fernverkehr AG;2;Düsseldorf Hbf;Dresden Hbf;1375;1855;480;14;120
+939;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;394;658;264;8;120
+940;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;514;778;264;8;120
+941;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;634;898;264;8;120
+942;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;754;1018;264;8;120
+943;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;874;1138;264;8;120
+944;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;994;1258;264;8;120
+945;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1114;1378;264;8;120
+946;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1234;1498;264;8;120
+947;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;1;Köln Hbf;Stuttgart Hbf;1354;1618;264;8;120
+948;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;362;625;263;8;120
+949;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;482;745;263;8;120
+950;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;602;865;263;8;120
+951;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;722;985;263;8;120
+952;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;842;1105;263;8;120
+953;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;962;1225;263;8;120
+954;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1082;1345;263;8;120
+955;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1202;1465;263;8;120
+956;ICE 55;ICE;55;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Köln Hbf;1322;1585;263;8;120
+957;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;362;696;334;5;120
+958;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;482;816;334;5;120
+959;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;602;936;334;5;120
+960;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;722;1056;334;5;120
+961;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;842;1176;334;5;120
+962;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;962;1296;334;5;120
+963;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1082;1416;334;5;120
+964;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1202;1536;334;5;120
+965;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;1;Stuttgart Hbf;Berlin Gesundbrunnen;1322;1656;334;5;120
+966;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;412;748;336;5;120
+967;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;532;868;336;5;120
+968;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;652;988;336;5;120
+969;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;772;1108;336;5;120
+970;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;892;1228;336;5;120
+971;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1012;1348;336;5;120
+972;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1132;1468;336;5;120
+973;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1252;1588;336;5;120
+974;ICE 6;ICE;6;ICE;ICE;DB Fernverkehr AG;2;Berlin Gesundbrunnen;Stuttgart Hbf;1372;1708;336;5;120
+975;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;381;595;214;7;120
+976;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;501;715;214;7;120
+977;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;621;835;214;7;120
+978;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;741;955;214;7;120
+979;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;861;1075;214;7;120
+980;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;981;1195;214;7;120
+981;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1101;1315;214;7;120
+982;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1221;1435;214;7;120
+983;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;1;Karlsruhe Hbf;München Hbf;1341;1555;214;7;120
+984;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;365;557;192;7;120
+985;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;485;677;192;7;120
+986;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;605;797;192;7;120
+987;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;725;917;192;7;120
+988;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;845;1037;192;7;120
+989;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;965;1157;192;7;120
+990;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1085;1277;192;7;120
+991;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1205;1397;192;7;120
+992;ICE 60;ICE;60;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Karlsruhe Hbf;1325;1517;192;7;120
+993;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;376;478;102;6;120
+994;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;496;598;102;6;120
+995;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;616;718;102;6;120
+996;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;736;838;102;6;120
+997;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;856;958;102;6;120
+998;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;976;1078;102;6;120
+999;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1096;1198;102;6;120
+1000;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1216;1318;102;6;120
+1001;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Stuttgart Hbf;1336;1438;102;6;120
+1002;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;362;462;100;6;120
+1003;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;482;582;100;6;120
+1004;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;602;702;100;6;120
+1005;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;722;822;100;6;120
+1006;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;842;942;100;6;120
+1007;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;962;1062;100;6;120
+1008;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1082;1182;100;6;120
+1009;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1202;1302;100;6;120
+1010;ICE 62;ICE;62;ICE;ICE;DB Fernverkehr AG;2;Stuttgart Hbf;Frankfurt(Main)Hbf;1322;1422;100;6;120
+1011;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;412;669;257;10;120
+1012;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;532;789;257;10;120
+1013;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;652;909;257;10;120
+1014;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;772;1029;257;10;120
+1015;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;892;1149;257;10;120
+1016;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1012;1269;257;10;120
+1017;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1132;1389;257;10;120
+1018;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1252;1509;257;10;120
+1019;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;1;Berlin Südkreuz;Hengelo;1372;1629;257;10;120
+1020;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;413;667;254;10;120
+1021;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;533;787;254;10;120
+1022;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;653;907;254;10;120
+1023;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;773;1027;254;10;120
+1024;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;893;1147;254;10;120
+1025;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1013;1267;254;10;120
+1026;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1133;1387;254;10;120
+1027;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1253;1507;254;10;120
+1028;ICE 77;ICE;77;ICE;ICE;DB Fernverkehr AG;2;Hengelo;Berlin Südkreuz;1373;1627;254;10;120
+1029;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;376;557;181;9;120
+1030;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;496;677;181;9;120
+1031;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;616;797;181;9;120
+1032;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;736;917;181;9;120
+1033;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;856;1037;181;9;120
+1034;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;976;1157;181;9;120
+1035;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1096;1277;181;9;120
+1036;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1216;1397;181;9;120
+1037;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;1;Frankfurt(Main)Hbf;Arnhem Centraal;1336;1517;181;9;120
+1038;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;366;552;186;9;120
+1039;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;486;672;186;9;120
+1040;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;606;792;186;9;120
+1041;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;726;912;186;9;120
+1042;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;846;1032;186;9;120
+1043;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;966;1152;186;9;120
+1044;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1086;1272;186;9;120
+1045;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1206;1392;186;9;120
+1046;ICE 78;ICE;78;ICE;ICE;DB Fernverkehr AG;2;Arnhem Centraal;Frankfurt(Main)Hbf;1326;1512;186;9;120
+1047;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;397;582;185;8;120
+1048;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;517;702;185;8;120
+1049;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;637;822;185;8;120
+1050;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;757;942;185;8;120
+1051;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;877;1062;185;8;120
+1052;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;997;1182;185;8;120
+1053;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1117;1302;185;8;120
+1054;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1237;1422;185;8;120
+1055;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;1;Bruxelles Midi;Frankfurt(Main)Hbf;1357;1542;185;8;120
 1056;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;376;561;185;8;120
 1057;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;496;681;185;8;120
 1058;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;616;801;185;8;120
@@ -1063,24 +1063,24 @@
 1062;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;1096;1281;185;8;120
 1063;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;1216;1401;185;8;120
 1064;ICE 79;ICE;79;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Bruxelles Midi;1336;1521;185;8;120
-1065;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;403;552;149;4;120
-1066;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;523;672;149;4;120
-1067;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;643;792;149;4;120
-1068;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;763;912;149;4;120
-1069;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;883;1032;149;4;120
-1070;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1003;1152;149;4;120
-1071;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1123;1272;149;4;120
-1072;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1243;1392;149;4;120
-1073;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1363;1512;149;4;120
-1074;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;376;534;158;4;120
-1075;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;496;654;158;4;120
-1076;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;616;774;158;4;120
-1077;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;736;894;158;4;120
-1078;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;856;1014;158;4;120
-1079;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;976;1134;158;4;120
-1080;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1096;1254;158;4;120
-1081;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1216;1374;158;4;120
-1082;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1336;1494;158;4;120
+1065;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;418;552;134;4;120
+1066;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;538;672;134;4;120
+1067;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;658;792;134;4;120
+1068;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;778;912;134;4;120
+1069;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;898;1032;134;4;120
+1070;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1018;1152;134;4;120
+1071;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1138;1272;134;4;120
+1072;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1258;1392;134;4;120
+1073;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;1;Saarbrücken Hbf;Frankfurt(Main)Hbf;1378;1512;134;4;120
+1074;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;376;519;143;4;120
+1075;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;496;639;143;4;120
+1076;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;616;759;143;4;120
+1077;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;736;879;143;4;120
+1078;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;856;999;143;4;120
+1079;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;976;1119;143;4;120
+1080;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1096;1239;143;4;120
+1081;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1216;1359;143;4;120
+1082;ICE 82;ICE;82;ICE;ICE;DB Fernverkehr AG;2;Frankfurt(Main)Hbf;Saarbrücken Hbf;1336;1479;143;4;120
 1083;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;1;Strasbourg;Paris Est;360;463;103;2;120
 1084;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;1;Strasbourg;Paris Est;480;583;103;2;120
 1085;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;1;Strasbourg;Paris Est;600;703;103;2;120
@@ -1099,42 +1099,42 @@
 1098;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;2;Paris Est;Strasbourg;1080;1185;105;2;120
 1099;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;2;Paris Est;Strasbourg;1200;1305;105;2;120
 1100;ICE 83;ICE;83;ICE;ICE;DB Fernverkehr AG;2;Paris Est;Strasbourg;1320;1425;105;2;120
-1101;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;389;499;110;5;120
-1102;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;509;619;110;5;120
-1103;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;629;739;110;5;120
-1104;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;749;859;110;5;120
-1105;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;869;979;110;5;120
-1106;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;989;1099;110;5;120
-1107;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1109;1219;110;5;120
-1108;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1229;1339;110;5;120
-1109;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1349;1459;110;5;120
-1110;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;389;499;110;5;120
-1111;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;509;619;110;5;120
-1112;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;629;739;110;5;120
-1113;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;749;859;110;5;120
-1114;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;869;979;110;5;120
-1115;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;989;1099;110;5;120
-1116;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1109;1219;110;5;120
-1117;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1229;1339;110;5;120
-1118;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1349;1459;110;5;120
-1119;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;391;807;416;15;120
-1120;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;511;927;416;15;120
-1121;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;631;1047;416;15;120
-1122;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;751;1167;416;15;120
-1123;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;871;1287;416;15;120
-1124;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;991;1407;416;15;120
-1125;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1111;1527;416;15;120
-1126;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1231;1647;416;15;120
-1127;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1351;1767;416;15;120
-1128;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;363;864;501;15;120
-1129;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;483;984;501;15;120
-1130;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;603;1104;501;15;120
-1131;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;723;1224;501;15;120
-1132;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;843;1344;501;15;120
-1133;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;963;1464;501;15;120
-1134;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1083;1584;501;15;120
-1135;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1203;1704;501;15;120
-1136;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1323;1824;501;15;120
+1101;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;365;475;110;5;120
+1102;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;485;595;110;5;120
+1103;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;605;715;110;5;120
+1104;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;725;835;110;5;120
+1105;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;845;955;110;5;120
+1106;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;965;1075;110;5;120
+1107;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1085;1195;110;5;120
+1108;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1205;1315;110;5;120
+1109;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;1;Salzburg Hbf;München Hbf;1325;1435;110;5;120
+1110;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;365;475;110;5;120
+1111;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;485;595;110;5;120
+1112;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;605;715;110;5;120
+1113;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;725;835;110;5;120
+1114;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;845;955;110;5;120
+1115;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;965;1075;110;5;120
+1116;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1085;1195;110;5;120
+1117;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1205;1315;110;5;120
+1118;ICE 90;ICE;90;ICE;ICE;DB Fernverkehr AG;2;München Hbf;Salzburg Hbf;1325;1435;110;5;120
+1119;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;394;806;412;15;120
+1120;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;514;926;412;15;120
+1121;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;634;1046;412;15;120
+1122;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;754;1166;412;15;120
+1123;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;874;1286;412;15;120
+1124;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;994;1406;412;15;120
+1125;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1114;1526;412;15;120
+1126;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1234;1646;412;15;120
+1127;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;1;Nürnberg Hbf;Dortmund Hbf;1354;1766;412;15;120
+1128;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;363;834;471;15;120
+1129;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;483;954;471;15;120
+1130;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;603;1074;471;15;120
+1131;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;723;1194;471;15;120
+1132;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;843;1314;471;15;120
+1133;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;963;1434;471;15;120
+1134;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1083;1554;471;15;120
+1135;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1203;1674;471;15;120
+1136;ICE 91;ICE;91;ICE;ICE;DB Fernverkehr AG;2;Dortmund Hbf;Nürnberg Hbf;1323;1794;471;15;120
 1137;EC (Ceske Drahy);EC;;IC;IC/EC;Ceske Drahy;1;Praha hl.n.;Decin hl.n.;360;445;85;4;120
 1138;EC (Ceske Drahy);EC;;IC;IC/EC;Ceske Drahy;1;Praha hl.n.;Decin hl.n.;480;565;85;4;120
 1139;EC (Ceske Drahy);EC;;IC;IC/EC;Ceske Drahy;1;Praha hl.n.;Decin hl.n.;600;685;85;4;120
@@ -1225,24 +1225,24 @@
 1224;EC (ÖBB);EC;;IC;IC/EC;ÖBB;2;St. Margrethen SG;Lindau-Reutin;1080;1096;16;3;120
 1225;EC (ÖBB);EC;;IC;IC/EC;ÖBB;2;St. Margrethen SG;Lindau-Reutin;1200;1216;16;3;120
 1226;EC (ÖBB);EC;;IC;IC/EC;ÖBB;2;St. Margrethen SG;Lindau-Reutin;1320;1336;16;3;120
-1227;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;389;488;99;5;120
-1228;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;509;608;99;5;120
-1229;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;629;728;99;5;120
-1230;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;749;848;99;5;120
-1231;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;869;968;99;5;120
-1232;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;989;1088;99;5;120
-1233;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1109;1208;99;5;120
-1234;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1229;1328;99;5;120
-1235;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1349;1448;99;5;120
-1236;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;400;499;99;5;120
-1237;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;520;619;99;5;120
-1238;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;640;739;99;5;120
-1239;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;760;859;99;5;120
-1240;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;880;979;99;5;120
-1241;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1000;1099;99;5;120
-1242;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1120;1219;99;5;120
-1243;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1240;1339;99;5;120
-1244;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1360;1459;99;5;120
+1227;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;365;464;99;5;120
+1228;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;485;584;99;5;120
+1229;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;605;704;99;5;120
+1230;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;725;824;99;5;120
+1231;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;845;944;99;5;120
+1232;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;965;1064;99;5;120
+1233;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1085;1184;99;5;120
+1234;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1205;1304;99;5;120
+1235;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;1;München Hbf;Salzburg Hbf;1325;1424;99;5;120
+1236;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;376;475;99;5;120
+1237;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;496;595;99;5;120
+1238;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;616;715;99;5;120
+1239;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;736;835;99;5;120
+1240;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;856;955;99;5;120
+1241;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;976;1075;99;5;120
+1242;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1096;1195;99;5;120
+1243;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1216;1315;99;5;120
+1244;EC 62;EC;62;IC;IC/EC;DB Fernverkehr AG;2;Salzburg Hbf;München Hbf;1336;1435;99;5;120
 1245;EC 85;EC;85;IC;IC/EC;DB Fernverkehr AG;1;Basel SBB;Basel Bad Bf;360;367;7;2;120
 1246;EC 85;EC;85;IC;IC/EC;DB Fernverkehr AG;1;Basel SBB;Basel Bad Bf;480;487;7;2;120
 1247;EC 85;EC;85;IC;IC/EC;DB Fernverkehr AG;1;Basel SBB;Basel Bad Bf;600;607;7;2;120
@@ -1335,24 +1335,24 @@
 1334;EC 96;EC;96;IC;IC/EC;DB Fernverkehr AG;2;Berlin-Lichtenberg;Rzepin;1080;1151;71;4;120
 1335;EC 96;EC;96;IC;IC/EC;DB Fernverkehr AG;2;Berlin-Lichtenberg;Rzepin;1200;1271;71;4;120
 1336;EC 96;EC;96;IC;IC/EC;DB Fernverkehr AG;2;Berlin-Lichtenberg;Rzepin;1320;1391;71;4;120
-1337;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;410;538;128;6;120
-1338;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;530;658;128;6;120
-1339;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;650;778;128;6;120
-1340;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;770;898;128;6;120
-1341;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;890;1018;128;6;120
-1342;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1010;1138;128;6;120
-1343;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1130;1258;128;6;120
-1344;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1250;1378;128;6;120
-1345;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1370;1498;128;6;120
-1346;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);365;487;122;6;120
-1347;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);485;607;122;6;120
-1348;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);605;727;122;6;120
-1349;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);725;847;122;6;120
-1350;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);845;967;122;6;120
-1351;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);965;1087;122;6;120
-1352;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1085;1207;122;6;120
-1353;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1205;1327;122;6;120
-1354;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1325;1447;122;6;120
+1337;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;408;536;128;6;120
+1338;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;528;656;128;6;120
+1339;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;648;776;128;6;120
+1340;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;768;896;128;6;120
+1341;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;888;1016;128;6;120
+1342;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1008;1136;128;6;120
+1343;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1128;1256;128;6;120
+1344;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1248;1376;128;6;120
+1345;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;1;Horka(Gr);Leipzig Hbf;1368;1496;128;6;120
+1346;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);366;488;122;6;120
+1347;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);486;608;122;6;120
+1348;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);606;728;122;6;120
+1349;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);726;848;122;6;120
+1350;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);846;968;122;6;120
+1351;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);966;1088;122;6;120
+1352;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1086;1208;122;6;120
+1353;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1206;1328;122;6;120
+1354;EC 97;EC;97;IC;IC/EC;DB Fernverkehr AG;2;Leipzig Hbf;Horka(Gr);1326;1448;122;6;120
 1355;IC (Ceske Drahy);IC;;IC;IC/EC;Ceske Drahy;1;Breclav;Bohumin(Gr);360;475;115;4;120
 1356;IC (Ceske Drahy);IC;;IC;IC/EC;Ceske Drahy;1;Breclav;Bohumin(Gr);480;595;115;4;120
 1357;IC (Ceske Drahy);IC;;IC;IC/EC;Ceske Drahy;1;Breclav;Bohumin(Gr);600;715;115;4;120
@@ -1499,168 +1499,168 @@
 1498;IC 1;IC;1;IC;IC/EC;SBB;2;Bern;Zürich HB;1080;1138;58;3;120
 1499;IC 1;IC;1;IC;IC/EC;SBB;2;Bern;Zürich HB;1200;1258;58;3;120
 1500;IC 1;IC;1;IC;IC/EC;SBB;2;Bern;Zürich HB;1320;1378;58;3;120
-1501;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;377;611;234;9;120
-1502;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;497;731;234;9;120
-1503;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;617;851;234;9;120
-1504;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;737;971;234;9;120
-1505;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;857;1091;234;9;120
-1506;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;977;1211;234;9;120
-1507;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1097;1331;234;9;120
-1508;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1217;1451;234;9;120
-1509;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1337;1571;234;9;120
-1510;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;376;610;234;9;120
-1511;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;496;730;234;9;120
-1512;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;616;850;234;9;120
-1513;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;736;970;234;9;120
-1514;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;856;1090;234;9;120
-1515;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;976;1210;234;9;120
-1516;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1096;1330;234;9;120
-1517;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1216;1450;234;9;120
-1518;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1336;1570;234;9;120
-1519;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;409;714;305;17;120
-1520;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;529;834;305;17;120
-1521;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;649;954;305;17;120
-1522;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;769;1074;305;17;120
-1523;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;889;1194;305;17;120
-1524;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1009;1314;305;17;120
-1525;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1129;1434;305;17;120
-1526;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1249;1554;305;17;120
-1527;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1369;1674;305;17;120
-1528;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;394;673;279;17;120
-1529;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;514;793;279;17;120
-1530;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;634;913;279;17;120
-1531;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;754;1033;279;17;120
-1532;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;874;1153;279;17;120
-1533;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;994;1273;279;17;120
-1534;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1114;1393;279;17;120
-1535;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1234;1513;279;17;120
-1536;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1354;1633;279;17;120
-1537;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;363;689;326;17;120
-1538;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;483;809;326;17;120
-1539;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;603;929;326;17;120
-1540;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;723;1049;326;17;120
-1541;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;843;1169;326;17;120
-1542;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;963;1289;326;17;120
-1543;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1083;1409;326;17;120
-1544;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1203;1529;326;17;120
-1545;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1323;1649;326;17;120
-1546;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;361;687;326;17;120
-1547;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;481;807;326;17;120
-1548;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;601;927;326;17;120
-1549;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;721;1047;326;17;120
-1550;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;841;1167;326;17;120
-1551;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;961;1287;326;17;120
-1552;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1081;1407;326;17;120
-1553;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1201;1527;326;17;120
-1554;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1321;1647;326;17;120
-1555;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;343;493;150;8;60
-1556;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;403;553;150;8;60
-1557;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;463;613;150;8;60
-1558;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;523;673;150;8;60
-1559;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;583;733;150;8;60
-1560;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;643;793;150;8;60
-1561;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;703;853;150;8;60
-1562;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;763;913;150;8;60
-1563;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;823;973;150;8;60
-1564;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;883;1033;150;8;60
-1565;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;943;1093;150;8;60
-1566;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1003;1153;150;8;60
-1567;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1063;1213;150;8;60
-1568;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1123;1273;150;8;60
-1569;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1183;1333;150;8;60
-1570;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1243;1393;150;8;60
-1571;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1303;1453;150;8;60
-1572;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1363;1513;150;8;60
-1573;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;317;467;150;8;60
-1574;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;377;527;150;8;60
-1575;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;437;587;150;8;60
-1576;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;497;647;150;8;60
-1577;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;557;707;150;8;60
-1578;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;617;767;150;8;60
-1579;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;677;827;150;8;60
-1580;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;737;887;150;8;60
-1581;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;797;947;150;8;60
-1582;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;857;1007;150;8;60
-1583;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;917;1067;150;8;60
-1584;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;977;1127;150;8;60
-1585;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1037;1187;150;8;60
-1586;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1097;1247;150;8;60
-1587;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1157;1307;150;8;60
-1588;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1217;1367;150;8;60
-1589;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1277;1427;150;8;60
-1590;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1337;1487;150;8;60
-1591;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;362;705;343;18;120
-1592;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;482;825;343;18;120
-1593;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;602;945;343;18;120
-1594;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;722;1065;343;18;120
-1595;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;842;1185;343;18;120
-1596;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;962;1305;343;18;120
-1597;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1082;1425;343;18;120
-1598;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1202;1545;343;18;120
-1599;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1322;1665;343;18;120
-1600;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;406;748;342;18;120
-1601;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;526;868;342;18;120
-1602;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;646;988;342;18;120
-1603;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;766;1108;342;18;120
-1604;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;886;1228;342;18;120
-1605;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1006;1348;342;18;120
-1606;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1126;1468;342;18;120
-1607;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1246;1588;342;18;120
-1608;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1366;1708;342;18;120
-1609;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;365;610;245;11;120
-1610;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;485;730;245;11;120
-1611;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;605;850;245;11;120
-1612;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;725;970;245;11;120
-1613;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;845;1090;245;11;120
-1614;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;965;1210;245;11;120
-1615;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1085;1330;245;11;120
-1616;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1205;1450;245;11;120
-1617;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1325;1570;245;11;120
-1618;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;419;658;239;11;120
-1619;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;539;778;239;11;120
-1620;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;659;898;239;11;120
-1621;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;779;1018;239;11;120
-1622;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;899;1138;239;11;120
-1623;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1019;1258;239;11;120
-1624;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1139;1378;239;11;120
-1625;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1259;1498;239;11;120
-1626;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1379;1618;239;11;120
-1627;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;390;465;75;4;120
-1628;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;510;585;75;4;120
-1629;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;630;705;75;4;120
-1630;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;750;825;75;4;120
-1631;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;870;945;75;4;120
-1632;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;990;1065;75;4;120
-1633;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1110;1185;75;4;120
-1634;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1230;1305;75;4;120
-1635;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1350;1425;75;4;120
-1636;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;380;445;65;4;120
-1637;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;500;565;65;4;120
-1638;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;620;685;65;4;120
-1639;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;740;805;65;4;120
-1640;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;860;925;65;4;120
-1641;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;980;1045;65;4;120
-1642;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1100;1165;65;4;120
-1643;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1220;1285;65;4;120
-1644;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1340;1405;65;4;120
-1645;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;391;595;204;11;120
-1646;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;511;715;204;11;120
-1647;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;631;835;204;11;120
-1648;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;751;955;204;11;120
-1649;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;871;1075;204;11;120
-1650;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;991;1195;204;11;120
-1651;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1111;1315;204;11;120
-1652;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1231;1435;204;11;120
-1653;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1351;1555;204;11;120
-1654;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;390;624;234;11;120
-1655;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;510;744;234;11;120
-1656;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;630;864;234;11;120
-1657;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;750;984;234;11;120
-1658;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;870;1104;234;11;120
-1659;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;990;1224;234;11;120
-1660;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1110;1344;234;11;120
-1661;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1230;1464;234;11;120
-1662;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1350;1584;234;11;120
+1501;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;365;599;234;9;120
+1502;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;485;719;234;9;120
+1503;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;605;839;234;9;120
+1504;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;725;959;234;9;120
+1505;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;845;1079;234;9;120
+1506;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;965;1199;234;9;120
+1507;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1085;1319;234;9;120
+1508;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1205;1439;234;9;120
+1509;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;1;Dresden Hbf;Rostock Hbf;1325;1559;234;9;120
+1510;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;364;598;234;9;120
+1511;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;484;718;234;9;120
+1512;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;604;838;234;9;120
+1513;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;724;958;234;9;120
+1514;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;844;1078;234;9;120
+1515;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;964;1198;234;9;120
+1516;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1084;1318;234;9;120
+1517;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1204;1438;234;9;120
+1518;IC 17;IC;17;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Dresden Hbf;1324;1558;234;9;120
+1519;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;415;714;299;17;120
+1520;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;535;834;299;17;120
+1521;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;655;954;299;17;120
+1522;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;775;1074;299;17;120
+1523;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;895;1194;299;17;120
+1524;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1015;1314;299;17;120
+1525;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1135;1434;299;17;120
+1526;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1255;1554;299;17;120
+1527;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;1;Norddeich Mole;Köln Hbf;1375;1674;299;17;120
+1528;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;391;649;258;17;120
+1529;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;511;769;258;17;120
+1530;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;631;889;258;17;120
+1531;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;751;1009;258;17;120
+1532;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;871;1129;258;17;120
+1533;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;991;1249;258;17;120
+1534;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1111;1369;258;17;120
+1535;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1231;1489;258;17;120
+1536;IC 35;IC;35;IC;IC/EC;DB Fernverkehr AG;2;Köln Hbf;Norddeich Mole;1351;1609;258;17;120
+1537;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;363;704;341;17;120
+1538;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;483;824;341;17;120
+1539;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;603;944;341;17;120
+1540;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;723;1064;341;17;120
+1541;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;843;1184;341;17;120
+1542;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;963;1304;341;17;120
+1543;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1083;1424;341;17;120
+1544;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1203;1544;341;17;120
+1545;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;1;Dortmund Hbf;Gera Hbf;1323;1664;341;17;120
+1546;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;372;716;344;17;120
+1547;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;492;836;344;17;120
+1548;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;612;956;344;17;120
+1549;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;732;1076;344;17;120
+1550;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;852;1196;344;17;120
+1551;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;972;1316;344;17;120
+1552;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1092;1436;344;17;120
+1553;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1212;1556;344;17;120
+1554;IC 51;IC;51;IC;IC/EC;DB Fernverkehr AG;2;Gera Hbf;Dortmund Hbf;1332;1676;344;17;120
+1555;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;344;505;161;8;60
+1556;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;404;565;161;8;60
+1557;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;464;625;161;8;60
+1558;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;524;685;161;8;60
+1559;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;584;745;161;8;60
+1560;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;644;805;161;8;60
+1561;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;704;865;161;8;60
+1562;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;764;925;161;8;60
+1563;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;824;985;161;8;60
+1564;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;884;1045;161;8;60
+1565;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;944;1105;161;8;60
+1566;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1004;1165;161;8;60
+1567;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1064;1225;161;8;60
+1568;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1124;1285;161;8;60
+1569;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1184;1345;161;8;60
+1570;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1244;1405;161;8;60
+1571;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1304;1465;161;8;60
+1572;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;1;Magdeburg Hbf;Dresden Hbf;1364;1525;161;8;60
+1573;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;305;468;163;8;60
+1574;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;365;528;163;8;60
+1575;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;425;588;163;8;60
+1576;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;485;648;163;8;60
+1577;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;545;708;163;8;60
+1578;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;605;768;163;8;60
+1579;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;665;828;163;8;60
+1580;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;725;888;163;8;60
+1581;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;785;948;163;8;60
+1582;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;845;1008;163;8;60
+1583;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;905;1068;163;8;60
+1584;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;965;1128;163;8;60
+1585;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1025;1188;163;8;60
+1586;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1085;1248;163;8;60
+1587;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1145;1308;163;8;60
+1588;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1205;1368;163;8;60
+1589;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1265;1428;163;8;60
+1590;IC 55;IC;55;IC;IC/EC;DB Fernverkehr AG;2;Dresden Hbf;Magdeburg Hbf;1325;1488;163;8;60
+1591;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;366;705;339;18;120
+1592;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;486;825;339;18;120
+1593;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;606;945;339;18;120
+1594;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;726;1065;339;18;120
+1595;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;846;1185;339;18;120
+1596;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;966;1305;339;18;120
+1597;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1086;1425;339;18;120
+1598;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1206;1545;339;18;120
+1599;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Emden Hbf;1326;1665;339;18;120
+1600;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;406;746;340;18;120
+1601;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;526;866;340;18;120
+1602;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;646;986;340;18;120
+1603;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;766;1106;340;18;120
+1604;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;886;1226;340;18;120
+1605;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1006;1346;340;18;120
+1606;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1126;1466;340;18;120
+1607;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1246;1586;340;18;120
+1608;IC 56;IC;56;IC;IC/EC;DB Fernverkehr AG;2;Emden Hbf;Leipzig Hbf;1366;1706;340;18;120
+1609;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;366;611;245;11;120
+1610;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;486;731;245;11;120
+1611;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;606;851;245;11;120
+1612;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;726;971;245;11;120
+1613;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;846;1091;245;11;120
+1614;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;966;1211;245;11;120
+1615;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1086;1331;245;11;120
+1616;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1206;1451;245;11;120
+1617;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;1;Leipzig Hbf;Rostock Hbf;1326;1571;245;11;120
+1618;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;417;656;239;11;120
+1619;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;537;776;239;11;120
+1620;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;657;896;239;11;120
+1621;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;777;1016;239;11;120
+1622;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;897;1136;239;11;120
+1623;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1017;1256;239;11;120
+1624;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1137;1376;239;11;120
+1625;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1257;1496;239;11;120
+1626;IC 57;IC;57;IC;IC/EC;DB Fernverkehr AG;2;Rostock Hbf;Leipzig Hbf;1377;1616;239;11;120
+1627;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;381;448;67;4;120
+1628;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;501;568;67;4;120
+1629;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;621;688;67;4;120
+1630;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;741;808;67;4;120
+1631;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;861;928;67;4;120
+1632;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;981;1048;67;4;120
+1633;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1101;1168;67;4;120
+1634;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1221;1288;67;4;120
+1635;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;1;Karlsruhe Hbf;Stuttgart Hbf;1341;1408;67;4;120
+1636;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;362;437;75;4;120
+1637;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;482;557;75;4;120
+1638;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;602;677;75;4;120
+1639;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;722;797;75;4;120
+1640;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;842;917;75;4;120
+1641;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;962;1037;75;4;120
+1642;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1082;1157;75;4;120
+1643;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1202;1277;75;4;120
+1644;IC 60;IC;60;IC;IC/EC;DB Fernverkehr AG;2;Stuttgart Hbf;Karlsruhe Hbf;1322;1397;75;4;120
+1645;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;394;617;223;11;120
+1646;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;514;737;223;11;120
+1647;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;634;857;223;11;120
+1648;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;754;977;223;11;120
+1649;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;874;1097;223;11;120
+1650;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;994;1217;223;11;120
+1651;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1114;1337;223;11;120
+1652;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1234;1457;223;11;120
+1653;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;1;Nürnberg Hbf;Karlsruhe Hbf;1354;1577;223;11;120
+1654;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;381;594;213;11;120
+1655;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;501;714;213;11;120
+1656;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;621;834;213;11;120
+1657;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;741;954;213;11;120
+1658;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;861;1074;213;11;120
+1659;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;981;1194;213;11;120
+1660;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1101;1314;213;11;120
+1661;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1221;1434;213;11;120
+1662;IC 61;IC;61;IC;IC/EC;DB Fernverkehr AG;2;Karlsruhe Hbf;Nürnberg Hbf;1341;1554;213;11;120
 1663;IC 87;IC;87;IC;IC/EC;DB Fernverkehr AG;1;Singen(Hohentwiel);Schaffhausen;300;313;13;2;60
 1664;IC 87;IC;87;IC;IC/EC;DB Fernverkehr AG;1;Singen(Hohentwiel);Schaffhausen;360;373;13;2;60
 1665;IC 87;IC;87;IC;IC/EC;DB Fernverkehr AG;1;Singen(Hohentwiel);Schaffhausen;420;433;13;2;60

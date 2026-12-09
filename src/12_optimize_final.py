@@ -8,7 +8,9 @@ for name in ('K16 kuratiert','K20 kuratiert'):
     NODES=set(json.load(open(os.path.join(DATA, 'knotenwahl2.json')))[name]['knoten'])
     ed=K.build_edges(NODES)
     t=time.time()
-    r=pesp_sym.solve(ed, anchor='Berlin Hbf', time_limit=900, mip_gap=0.004)
+    # 900 s reichten für K20 nicht zum Optimalitätsnachweis; mit 3600 s endet der Lauf
+    # bewiesen optimal (Lücke 0,4 %) und ist damit unabhängig von der Rechenleistung.
+    r=pesp_sym.solve(ed, anchor='Berlin Hbf', time_limit=3600, mip_gap=0.004)
     if r is None: print(name,'keine Lösung',flush=True); continue
     print(name, {k:v for k,v in r.items() if k in ('kosten','kosten_je_gewicht','reserve_pct','sollband_pct','optimal')},
           round(time.time()-t),'s', flush=True)

@@ -2,20 +2,20 @@
 Berlin Hbf;:00 / :30;8;204.9;16.3;8.1;10;anspruchsvoll
 Bremen Hbf;:15 / :45;3;76.2;6.0;3.0;4;unkritisch
 Dortmund Hbf;:00 / :30;7;114.3;9.1;4.5;6;unkritisch
-Dresden Hbf;:15 / :45;2;44.5;3.5;1.8;3;unkritisch
-Duisburg Hbf;:13 / :43;7;107.1;8.5;4.3;5;unkritisch
-Erfurt Hbf;:16 / :46;7;113.8;9.0;4.5;6;unkritisch
+Dresden Hbf;:00 / :30;2;44.5;3.5;1.8;3;unkritisch
+Duisburg Hbf;:10 / :40;7;107.1;8.5;4.3;5;unkritisch
+Erfurt Hbf;:28 / :58;7;113.8;9.0;4.5;6;unkritisch
 Frankfurt(Main)Hbf;:14 / :44;13;224.2;17.8;8.9;11;Engpass – Ausbau/Entflechtung nötig
 Fulda;:14 / :44;8;98.3;7.8;3.9;5;unkritisch
 Hamburg Hbf;:15 / :45;4;155.9;12.4;6.2;8;anspruchsvoll
-Hannover Hbf;:29 / :59;11;221.1;17.6;8.8;11;Engpass – Ausbau/Entflechtung nötig
-Karlsruhe Hbf;:27 / :57;5;91.2;7.2;3.6;5;unkritisch
-Kassel-Wilhelmshöhe;:29 / :59;8;114.2;9.1;4.5;6;unkritisch
+Hannover Hbf;:00 / :30;11;221.1;17.6;8.8;11;Engpass – Ausbau/Entflechtung nötig
+Karlsruhe Hbf;:19 / :49;5;91.2;7.2;3.6;5;unkritisch
+Kassel-Wilhelmshöhe;:00 / :30;8;114.2;9.1;4.5;6;unkritisch
 Köln Hbf;:29 / :59;7;190.7;15.1;7.6;9;anspruchsvoll
-Leipzig Hbf;:00 / :30;5;102.9;8.2;4.1;5;unkritisch
-Mannheim Hbf;:00 / :30;10;157.2;12.5;6.2;8;anspruchsvoll
-München Hbf;:24 / :54;6;222.7;17.7;8.8;11;Engpass – Ausbau/Entflechtung nötig
-Münster(Westf)Hbf;:15 / :45;5;65.8;5.2;2.6;4;unkritisch
-Nürnberg Hbf;:26 / :56;6;160.2;12.7;6.4;8;anspruchsvoll
-Stuttgart Hbf;:17 / :47;6;132.3;10.5;5.3;7;anspruchsvoll
+Leipzig Hbf;:01 / :31;5;102.9;8.2;4.1;5;unkritisch
+Mannheim Hbf;:18 / :48;10;157.2;12.5;6.2;8;anspruchsvoll
+München Hbf;:00 / :30;6;222.7;17.7;8.8;11;Engpass – Ausbau/Entflechtung nötig
+Münster(Westf)Hbf;:21 / :51;5;65.8;5.2;2.6;4;unkritisch
+Nürnberg Hbf;:29 / :59;6;160.2;12.7;6.4;8;anspruchsvoll
+Stuttgart Hbf;:00 / :30;6;132.3;10.5;5.3;7;anspruchsvoll
 Würzburg Hbf;:29 / :59;8;82.1;6.5;3.3;4;unkritisch

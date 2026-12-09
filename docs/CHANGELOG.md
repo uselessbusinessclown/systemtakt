@@ -8,12 +8,20 @@ warum — die verworfenen Fassungen liegen unter [`src/legacy/`](../src/legacy/)
 
 ## Nach Fassung 4 — Reproduktionspfad geschlossen
 
-Keine inhaltliche Änderung am Knotenplan. `make all` hat jetzt für jede Tabelle und jedes
+**Neuer Knotenplan K20.** Die eingecheckte Lösung war auf vier Kantenzeiten gerechnet, die der
+Code nicht liefert, und ließ sich deshalb nicht wieder herstellen. Sie ist durch eine Lösung
+ersetzt, die `make all` aus dem Code erzeugt: Ø Reserve **8,1 %** statt 6,6 % (damit über dem
+schweizerischen Zielwert von 7 %), Sollband 52,6 % statt 54,4 %, zwei statt drei
+Taktfamilien, sieben Kanten über 25 % Reserve (darunter Frankfurt–Mannheim mit 45 %),
+mittlere Reisezeitverlängerung +20,8 min. Knotenplan, Fahrplan, PDF-Bände, Studie,
+Arbeitsmappe, CSV und die Zahlen in README und `docs/` sind neu erzeugt bzw. nachgezogen.
+
+**Reproduktionspfad geschlossen.** `make all` hat jetzt für jede Tabelle und jedes
 Zwischenergebnis einen Erzeuger; die Vergleichsläufe aus `src/legacy/` sind als Schritte 11b
 und 23–26 in die Pipeline übernommen, der Knotenplan wird von `12b_knotenplan.py` in die
-Datenbank geschrieben. Zwei Werte in `takt_varianten` waren falsch und sind berichtigt: T1
-endet am Zeitlimit und ist nicht als optimal bewiesen, und sein größter Zuschlag beträgt 26
-statt 29 Minuten. Einzelheiten in [07-bekannte-luecken.md](07-bekannte-luecken.md).
+Datenbank geschrieben, `28_doc_data.py` liefert die Daten der Studie. `takt_varianten` schreibt
+den Optimalitätsstatus und den größten Zuschlag jetzt aus der Lösung statt fest.
+Einzelheiten in [07-bekannte-luecken.md](07-bekannte-luecken.md).
 
 ---
 
