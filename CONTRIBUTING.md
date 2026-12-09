@@ -31,11 +31,17 @@ cd src/web && npm install
 
 ## Vor dem Pull Request
 
-Die drei Prüfungen, die auch im CI laufen:
+Die Prüfungen, die auch im CI laufen:
 
 ```bash
 python -m compileall -q src && python tools/check_bootstrap.py && python tools/check_links.py
+python -m unittest discover -s tests
 ```
+
+Die Tests in `tests/` prüfen `data/bahn.db` gegen die beiden Zusagen der Studie: Jeder
+Halt an einem Vollknoten liegt in dessen Fenster, und keine Kante wird schneller befahren
+als heute. Wer die Datenbank neu baut, prüft sie vor dem Einchecken; eine andere Datei
+lässt sich mit `SYSTEMTAKT_DB=pfad/zur/bahn.db` prüfen. `make pruefen` fährt alles zusammen.
 
 Zusätzlich, wenn `ruff` installiert ist:
 
