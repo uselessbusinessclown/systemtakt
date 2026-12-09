@@ -12,14 +12,20 @@ for name in ('K16 kuratiert','K20 kuratiert'):
     if r is None: print(name,'keine Lösung',flush=True); continue
     print(name, {k:v for k,v in r.items() if k in ('kosten','kosten_je_gewicht','reserve_pct','sollband_pct','optimal')},
           round(time.time()-t),'s', flush=True)
-    # Der Lauf endet bei K20 am Zeitlimit; was HiGHS bis dahin findet, hängt von der Maschine ab.
-    # Eine schlechtere Lösung überschreibt deshalb keine bessere, die schon vorliegt — sonst
-    # änderte jeder Neulauf auf einem langsameren Rechner den ganzen Fahrplan.
+    # Eine vorhandene Lösung wird nur durch eine bessere Lösung DESSELBEN Problems ersetzt.
+    # K20 endet am Zeitlimit, das Ergebnis hängt also von der Maschine ab; und die eingecheckte
+    # Lösung wurde mit vier abweichenden Kantenzeiten gerechnet (docs/07-bekannte-luecken.md).
+    # Ohne diese Regel verschöbe jeder Neulauf den ganzen Fahrplan. Neu rechnen: Datei löschen.
     ziel=os.path.join(DATA, f"pesp_sym_{name.split()[0]}.json")
     if os.path.exists(ziel):
         alt=json.load(open(ziel))
+        gleich=sorted((k[0],k[1],k[2]) for k in alt['kanten'])==sorted((k[0],k[1],k[2]) for k in r['kanten'])
+        if not gleich:
+            d=[(k[0],k[1],k[2]) for k in alt['kanten'] if (k[0],k[1],k[2]) not in {(x[0],x[1],x[2]) for x in r['kanten']}]
+            print(f"   ACHTUNG: vorhandene Lösung gehört zu anderen Kantenzeiten ({len(d)} Kanten abweichend) – "
+                  f"behalten; zum Übernehmen {os.path.relpath(ziel, ROOT)} löschen und neu laufen lassen", flush=True)
+            continue
         if alt.get('optimal') or alt['kosten']<=r['kosten']:
-            print(f"   vorhandene Lösung behalten (Zielfunktion {alt['kosten']} gegen {r['kosten']}"
-                  f"{', bewiesen optimal' if alt.get('optimal') else ''})", flush=True)
+            print(f"   vorhandene Lösung behalten (Zielfunktion {alt['kosten']} gegen {r['kosten']})", flush=True)
             continue
     json.dump(r, open(ziel,'w'), ensure_ascii=False)

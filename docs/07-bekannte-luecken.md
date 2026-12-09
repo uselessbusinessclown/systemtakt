@@ -33,16 +33,32 @@ beste Variante —, wohl aber an den Prozentzahlen. `17_frankfurt_varianten.py` 
 Bewertungstexte („Taktqualität 43 % schlechter“) deshalb jetzt aus den Zahlen ab, statt sie
 fest zu verdrahten. Eine exakte Lösung mit `lib/pesp.py` würde die Streuung beseitigen.
 
-### Die finale Lösung K20 ist nicht nachzurechnen, nur zu bewahren
+### Die finale Lösung K20 lässt sich aus dem Code nicht wieder herstellen
 
-`12_optimize_final.py` löst K20 mit 900 s Zeitlimit, und HiGHS beweist in dieser Zeit keine
-Optimalität. Was es bis zum Limit findet, hängt von der Maschine und ihrer Auslastung ab.
-Drei Neuläufe auf der Prüfmaschine trafen die eingecheckte Lösung (Zielfunktion 26 848,8)
-nicht: 26 913,4 und 29 384,9, beide unter Last.
+Das ist die gewichtigste offene Lücke. `data/pesp_sym_K20.json`, aus dem Knotenplan,
+Fahrplan und Kursbuch abgeleitet sind, wurde auf Kantenzeiten gerechnet, die
+`lib/knotenwahl.py` heute nicht liefert. 64 der 68 Kanten stimmen, vier nicht:
 
-Damit ein Neulauf auf einem langsameren Rechner nicht den ganzen Fahrplan verschiebt,
-überschreibt `12_optimize_final.py` eine vorhandene `data/pesp_sym_K20.json` nur noch mit
-einer besseren Lösung. Wer bewusst neu rechnen will, löscht die Datei vorher.
+| Kante | in der Lösung | aus dem Code |
+|---|---|---|
+| Berlin Hbf – Erfurt Hbf | 97 | 104 |
+| Erfurt Hbf – Leipzig Hbf | 39 | 42 |
+| Dortmund Hbf – Münster(Westf)Hbf | 34 | 30 |
+| Berlin Hbf – Nürnberg Hbf | 163 | 164 |
+
+Dieselbe Funktion liefert für die kuratierten Mengen in `knotenwahl2.json` exakt die
+eingecheckten Zeiten; die Abweichung muss also aus einem Zwischenstand stammen, der nicht im
+Repository liegt. Auf den Kantenzeiten des Codes findet HiGHS in 60 Minuten eine Lösung
+mit Zielfunktion 29 384,9 und beweist sie bis auf die eingestellte Lücke von 0,4 % als
+optimal (Ø Reserve 8,36 %, Sollband 52,0 %). Die eingecheckte hat 26 848,8 (6,61 %, 54,4 %)
+— auf einem anderen Problem. Mit dem 900-s-Limit von `12_optimize_final.py` endeten zwei
+Neuläufe unter Last bei 26 913,4 und 29 384,9.
+
+`12_optimize_final.py` ersetzt eine vorhandene `data/pesp_sym_K20.json` deshalb nur noch
+durch eine bessere Lösung desselben Problems; gehört die vorhandene zu anderen
+Kantenzeiten, bleibt sie stehen und der Lauf meldet das. So liefert `make all` den
+mitgelieferten Plan. Wer den Plan aus dem Code neu ableiten will, löscht die Datei vorher —
+dann ändern sich Knotenplan, Fahrplan und alle Dokumente.
 
 Die übrigen exakten Läufe kamen trotz Zeitlimit identisch heraus: Knotenzahl-Studie,
 kuratierte Mengen, Beschleunigungsvergleich und alle acht Zentrierungsläufe (bis auf eine
