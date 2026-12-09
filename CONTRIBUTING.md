@@ -37,6 +37,19 @@ Die drei Prüfungen, die auch im CI laufen:
 python -m compileall -q src && python tools/check_bootstrap.py && python tools/check_links.py
 ```
 
+Dazu die Regressionstests (`pip install -r requirements-dev.txt`, Laufzeit wenige
+Sekunden):
+
+```bash
+make test        # oder: python -m pytest tests -q
+```
+
+Sie prüfen die Datenbank, nicht den Code allein: dass jede Kante die Taktbedingung in
+beiden Richtungen erfüllt, keine schneller fährt als heute, jeder Halt an einem Vollknoten
+im Knotenfenster liegt und die Zahlen im README mit der Datenbank übereinstimmen. Nach
+einem eigenen `make all` gehören sie zuerst gerechnet. Wer eine Zahl im README ändert,
+ändert damit einen Test — gewollt.
+
 Zusätzlich, wenn `ruff` installiert ist:
 
 ```bash
