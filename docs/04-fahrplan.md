@@ -41,12 +41,13 @@ Zeiten nach Mitternacht werden als 24:xx und 25:xx geführt.
 
 ## Prüfungen
 
-* **Knotendisziplin.** Alle 4.014 Halte an Vollknoten liegen in ihrem Fenster. Kein
+* **Knotendisziplin.** Alle 3.924 Halte an Vollknoten liegen in ihrem Fenster. Kein
   einziger Ausreißer.
 * **Reisezeit.** Die mittlere Verlängerung gegenüber dem heutigen Fahrplan beträgt
-  **+16,6 Minuten**, gewichtet nach Bedienhäufigkeit.
+  **+20,8 Minuten**, gewichtet nach Bedienhäufigkeit
+  (`lib/knotenwahl.py`, `reisezeit`, mit den richtungsgetrennten Soll-Zeiten).
 * **Anschlüsse.** Stichprobe Frankfurt Hbf: alle Ankünfte zwischen :09 und :12, alle
-  Abfahrten zwischen :16 und :19. Der Knoten funktioniert.
+  Abfahrten zwischen :16 und :17. Der Knoten funktioniert.
 
 ## Die Ausgaben
 

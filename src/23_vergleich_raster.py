@@ -1,10 +1,12 @@
+"""Rastervergleich (heuristisch, 64 Knoten, eine Richtung): N0–N3 -> data/neubaufrei.json.
+T2 und T3 in takt_varianten kommen von hier."""
 import os, sys
 _HERE = os.path.dirname(os.path.abspath(__file__))
 # paths.py liegt in src/lib — erreichbar sowohl aus src/ als auch aus src/lib und src/legacy
 sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE), 'lib')]
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
 import json, opt2, time
-rows=opt2.load()
+rows=opt2.load(zeit='t_best')   # heutige Bestzeit, 64 Knoten
 t=time.time()
 res={}
 print("N0  Referenz (Beschleunigung erlaubt)", flush=True)

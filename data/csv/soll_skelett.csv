@@ -1,189 +1,189 @@
 ﻿linie_key;prio;kategorie;folge;knoten;ankunft_min;abfahrt_min;kantenzeit_min;kum_min
-ICE 1;2;ICE;0;Nürnberg Hbf;;31;;0
-ICE 1;2;ICE;1;Würzburg Hbf;27;31;56;62
-ICE 1;2;ICE;2;Frankfurt(Main)Hbf;12;16;71;139
-ICE 1;2;ICE;3;Köln Hbf;24;34;68;213
-ICE 1;2;ICE;4;Duisburg Hbf;11;17;37;256
-ICE 1;2;ICE;5;Hamburg Hbf;13;;206;468
+ICE 1;2;ICE;0;Nürnberg Hbf;;34;;0
+ICE 1;2;ICE;1;Würzburg Hbf;27;31;53;59
+ICE 1;2;ICE;2;Frankfurt(Main)Hbf;12;16;71;136
+ICE 1;2;ICE;3;Köln Hbf;24;31;68;210
+ICE 1;2;ICE;4;Duisburg Hbf;8;12;37;253
+ICE 1;2;ICE;5;Hamburg Hbf;13;;181;440
 ICE 43;1;ICE-Sprinter;0;Hamburg Hbf;;17;;0
 ICE 43;1;ICE-Sprinter;1;Bremen Hbf;13;17;56;62
-ICE 43;1;ICE-Sprinter;2;Münster(Westf)Hbf;10;20;83;151
-ICE 43;1;ICE-Sprinter;3;Duisburg Hbf;11;17;81;238
-ICE 43;1;ICE-Sprinter;4;Köln Hbf;24;34;37;281
-ICE 43;1;ICE-Sprinter;5;Mannheim Hbf;56;2;112;399
-ICE 43;1;ICE-Sprinter;6;Karlsruhe Hbf;25;;23;428
-IC 56;3;IC/EC;0;Leipzig Hbf;;2;;0
-IC 56;3;IC/EC;1;Hannover Hbf;27;34;175;181
-IC 56;3;IC/EC;2;Bremen Hbf;13;;69;256
+ICE 43;1;ICE-Sprinter;2;Münster(Westf)Hbf;16;25;89;157
+ICE 43;1;ICE-Sprinter;3;Duisburg Hbf;8;12;73;236
+ICE 43;1;ICE-Sprinter;4;Köln Hbf;24;34;42;284
+ICE 43;1;ICE-Sprinter;5;Mannheim Hbf;14;23;100;390
+ICE 43;1;ICE-Sprinter;6;Karlsruhe Hbf;17;;24;420
+IC 56;3;IC/EC;0;Leipzig Hbf;;6;;0
+IC 56;3;IC/EC;1;Hannover Hbf;58;3;172;178
+IC 56;3;IC/EC;2;Bremen Hbf;13;;70;254
 ICE 78;2;ICE;0;Frankfurt(Main)Hbf;;16;;0
-ICE 78;2;ICE;1;Köln Hbf;24;34;68;74
-ICE 78;2;ICE;2;Duisburg Hbf;11;;37;117
+ICE 78;2;ICE;1;Köln Hbf;24;31;68;74
+ICE 78;2;ICE;2;Duisburg Hbf;8;;37;117
 ICE 55;2;ICE;0;Köln Hbf;;34;;0
-ICE 55;2;ICE;1;Mannheim Hbf;56;5;112;118
-ICE 55;2;ICE;2;Stuttgart Hbf;15;;40;164
-ICE 79;2;ICE;0;Köln Hbf;;34;;0
-ICE 79;2;ICE;1;Frankfurt(Main)Hbf;12;;68;74
+ICE 55;2;ICE;1;Mannheim Hbf;14;20;100;106
+ICE 55;2;ICE;2;Stuttgart Hbf;58;;38;150
+ICE 79;2;ICE;0;Köln Hbf;;31;;0
+ICE 79;2;ICE;1;Frankfurt(Main)Hbf;12;;71;77
 ICE 42;1;ICE-Sprinter;0;Hamburg Hbf;;17;;0
 ICE 42;1;ICE-Sprinter;1;Bremen Hbf;13;17;56;62
-ICE 42;1;ICE-Sprinter;2;Münster(Westf)Hbf;10;20;83;151
-ICE 42;1;ICE-Sprinter;3;Dortmund Hbf;57;3;37;194
+ICE 42;1;ICE-Sprinter;2;Münster(Westf)Hbf;16;25;89;157
+ICE 42;1;ICE-Sprinter;3;Dortmund Hbf;56;3;31;194
 ICE 42;1;ICE-Sprinter;4;Köln Hbf;24;34;81;281
-ICE 42;1;ICE-Sprinter;5;Mannheim Hbf;56;5;112;399
-ICE 42;1;ICE-Sprinter;6;Stuttgart Hbf;15;20;40;445
-ICE 42;1;ICE-Sprinter;7;München Hbf;19;;149;600
-ICE 26;2;ICE;0;Hannover Hbf;;34;;0
-ICE 26;2;ICE;1;Bremen Hbf;13;;69;75
-ICE 22;1;ICE-Sprinter;0;Stuttgart Hbf;;20;;0
-ICE 22;1;ICE-Sprinter;1;Mannheim Hbf;58;2;38;44
-ICE 22;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;40;90
-ICE 22;1;ICE-Sprinter;3;Kassel-Wilhelmshöhe;24;34;98;194
-ICE 22;1;ICE-Sprinter;4;Hannover Hbf;27;34;53;253
-ICE 22;1;ICE-Sprinter;5;Hamburg Hbf;13;;69;328
-ICE 91;2;ICE;0;Nürnberg Hbf;;31;;0
-ICE 91;2;ICE;1;Würzburg Hbf;27;31;56;62
-ICE 91;2;ICE;2;Frankfurt(Main)Hbf;12;16;71;139
-ICE 91;2;ICE;3;Köln Hbf;24;34;68;213
-ICE 91;2;ICE;4;Duisburg Hbf;11;18;37;256
-ICE 91;2;ICE;5;Dortmund Hbf;57;;39;301
-ICE 82;1;ICE-Sprinter;0;Mannheim Hbf;;2;;0
-ICE 82;1;ICE-Sprinter;1;Frankfurt(Main)Hbf;12;;40;46
-ICE 19;1;ICE-Sprinter;0;Köln Hbf;;34;;0
-ICE 19;1;ICE-Sprinter;1;Hannover Hbf;27;34;173;179
-ICE 19;1;ICE-Sprinter;2;Berlin Hbf;55;;111;296
+ICE 42;1;ICE-Sprinter;5;Mannheim Hbf;14;20;100;387
+ICE 42;1;ICE-Sprinter;6;Stuttgart Hbf;58;2;38;431
+ICE 42;1;ICE-Sprinter;7;München Hbf;55;;143;580
+ICE 26;2;ICE;0;Hannover Hbf;;3;;0
+ICE 26;2;ICE;1;Bremen Hbf;13;;70;76
+ICE 22;1;ICE-Sprinter;0;Stuttgart Hbf;;2;;0
+ICE 22;1;ICE-Sprinter;1;Mannheim Hbf;13;23;41;47
+ICE 22;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;49;102
+ICE 22;1;ICE-Sprinter;3;Kassel-Wilhelmshöhe;55;5;99;207
+ICE 22;1;ICE-Sprinter;4;Hannover Hbf;58;3;53;266
+ICE 22;1;ICE-Sprinter;5;Hamburg Hbf;12;;69;341
+ICE 91;2;ICE;0;Nürnberg Hbf;;34;;0
+ICE 91;2;ICE;1;Würzburg Hbf;27;31;53;59
+ICE 91;2;ICE;2;Frankfurt(Main)Hbf;12;16;71;136
+ICE 91;2;ICE;3;Köln Hbf;24;31;68;210
+ICE 91;2;ICE;4;Duisburg Hbf;8;15;37;253
+ICE 91;2;ICE;5;Dortmund Hbf;56;;41;300
+ICE 82;1;ICE-Sprinter;0;Mannheim Hbf;;23;;0
+ICE 82;1;ICE-Sprinter;1;Frankfurt(Main)Hbf;12;;49;55
+ICE 19;1;ICE-Sprinter;0;Köln Hbf;;31;;0
+ICE 19;1;ICE-Sprinter;1;Hannover Hbf;58;3;177;183
+ICE 19;1;ICE-Sprinter;2;Berlin Hbf;55;;112;301
 ICE 18;2;ICE;0;Berlin Hbf;;5;;0
 ICE 18;2;ICE;1;Hamburg Hbf;13;;128;134
-IC 61;3;IC/EC;0;Nürnberg Hbf;;31;;0
-IC 61;3;IC/EC;1;Stuttgart Hbf;15;20;134;140
-IC 61;3;IC/EC;2;Karlsruhe Hbf;25;;65;211
+IC 61;3;IC/EC;0;Nürnberg Hbf;;34;;0
+IC 61;3;IC/EC;1;Stuttgart Hbf;58;2;144;150
+IC 61;3;IC/EC;2;Karlsruhe Hbf;17;;45;201
 ICE 50;2;ICE;0;Frankfurt(Main)Hbf;;16;;0
 ICE 50;2;ICE;1;Fulda;12;16;56;62
-ICE 50;2;ICE;2;Erfurt Hbf;14;18;88;156
-ICE 50;2;ICE;3;Leipzig Hbf;58;2;40;202
-ICE 50;2;ICE;4;Dresden Hbf;13;;71;279
-ICE 15;1;ICE-Sprinter;0;Frankfurt(Main)Hbf;;19;;0
-ICE 15;1;ICE-Sprinter;1;Erfurt Hbf;14;18;145;151
-ICE 15;1;ICE-Sprinter;2;Berlin Hbf;55;;97;254
-ICE 12;1;ICE-Sprinter;0;Karlsruhe Hbf;;30;;0
-ICE 12;1;ICE-Sprinter;1;Mannheim Hbf;56;2;26;32
-ICE 12;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;40;78
-ICE 12;1;ICE-Sprinter;3;Fulda;12;19;56;140
-ICE 12;1;ICE-Sprinter;4;Kassel-Wilhelmshöhe;24;34;35;181
-ICE 12;1;ICE-Sprinter;5;Berlin Hbf;55;;171;358
+ICE 50;2;ICE;2;Erfurt Hbf;23;33;97;165
+ICE 50;2;ICE;3;Leipzig Hbf;56;6;53;224
+ICE 50;2;ICE;4;Dresden Hbf;55;;79;309
+ICE 15;1;ICE-Sprinter;0;Frankfurt(Main)Hbf;;17;;0
+ICE 15;1;ICE-Sprinter;1;Erfurt Hbf;23;33;126;132
+ICE 15;1;ICE-Sprinter;2;Berlin Hbf;55;;112;250
+ICE 12;1;ICE-Sprinter;0;Karlsruhe Hbf;;21;;0
+ICE 12;1;ICE-Sprinter;1;Mannheim Hbf;14;23;23;29
+ICE 12;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;49;84
+ICE 12;1;ICE-Sprinter;3;Fulda;12;19;56;146
+ICE 12;1;ICE-Sprinter;4;Kassel-Wilhelmshöhe;55;5;36;188
+ICE 12;1;ICE-Sprinter;5;Berlin Hbf;55;;170;364
 ICE 62;2;ICE;0;Frankfurt(Main)Hbf;;16;;0
-ICE 62;2;ICE;1;Stuttgart Hbf;15;;119;125
-ICE 47;2;ICE;0;Duisburg Hbf;;17;;0
-ICE 47;2;ICE;1;Mannheim Hbf;56;5;129;135
-ICE 47;2;ICE;2;München Hbf;19;;164;305
-ICE 41;2;ICE;0;München Hbf;;29;;0
-ICE 41;2;ICE;1;Nürnberg Hbf;21;31;82;88
-ICE 41;2;ICE;2;Würzburg Hbf;27;31;56;150
-ICE 41;2;ICE;3;Frankfurt(Main)Hbf;12;;71;227
+ICE 62;2;ICE;1;Stuttgart Hbf;58;;102;108
+ICE 47;2;ICE;0;Duisburg Hbf;;12;;0
+ICE 47;2;ICE;1;Mannheim Hbf;14;20;122;128
+ICE 47;2;ICE;2;München Hbf;55;;185;319
+ICE 41;2;ICE;0;München Hbf;;5;;0
+ICE 41;2;ICE;1;Nürnberg Hbf;24;34;79;85
+ICE 41;2;ICE;2;Würzburg Hbf;27;31;53;144
+ICE 41;2;ICE;3;Frankfurt(Main)Hbf;12;;71;221
 ICE 11;1;ICE-Sprinter;0;Berlin Hbf;;5;;0
-ICE 11;1;ICE-Sprinter;1;Leipzig Hbf;58;2;83;89
-ICE 11;1;ICE-Sprinter;2;Erfurt Hbf;14;18;42;137
-ICE 11;1;ICE-Sprinter;3;Fulda;12;16;84;227
-ICE 11;1;ICE-Sprinter;4;Frankfurt(Main)Hbf;12;16;56;289
-ICE 11;1;ICE-Sprinter;5;Mannheim Hbf;56;5;40;335
-ICE 11;1;ICE-Sprinter;6;Stuttgart Hbf;15;20;40;381
-ICE 11;1;ICE-Sprinter;7;München Hbf;19;;149;536
-IC 35;3;IC/EC;0;Münster(Westf)Hbf;;20;;0
-IC 35;3;IC/EC;1;Duisburg Hbf;11;17;81;87
-IC 35;3;IC/EC;2;Köln Hbf;24;;37;130
-ICE 25;2;ICE;0;München Hbf;;29;;0
-ICE 25;2;ICE;1;Nürnberg Hbf;21;31;82;88
-ICE 25;2;ICE;2;Würzburg Hbf;27;31;56;150
-ICE 25;2;ICE;3;Fulda;9;19;38;194
-ICE 25;2;ICE;4;Kassel-Wilhelmshöhe;24;34;35;235
-ICE 25;2;ICE;5;Hannover Hbf;27;34;53;294
-ICE 25;2;ICE;6;Hamburg Hbf;13;;69;369
-ICE 29;1;ICE-Sprinter;0;München Hbf;;29;;0
-ICE 29;1;ICE-Sprinter;1;Nürnberg Hbf;21;28;82;88
-ICE 29;1;ICE-Sprinter;2;Erfurt Hbf;14;18;76;170
-ICE 29;1;ICE-Sprinter;3;Berlin Hbf;55;;97;273
+ICE 11;1;ICE-Sprinter;1;Leipzig Hbf;56;6;81;87
+ICE 11;1;ICE-Sprinter;2;Erfurt Hbf;23;33;47;140
+ICE 11;1;ICE-Sprinter;3;Fulda;12;16;99;245
+ICE 11;1;ICE-Sprinter;4;Frankfurt(Main)Hbf;12;16;56;307
+ICE 11;1;ICE-Sprinter;5;Mannheim Hbf;14;20;58;371
+ICE 11;1;ICE-Sprinter;6;Stuttgart Hbf;58;2;38;415
+ICE 11;1;ICE-Sprinter;7;München Hbf;55;;143;564
+IC 35;3;IC/EC;0;Münster(Westf)Hbf;;25;;0
+IC 35;3;IC/EC;1;Duisburg Hbf;8;12;73;79
+IC 35;3;IC/EC;2;Köln Hbf;24;;42;127
+ICE 25;2;ICE;0;München Hbf;;5;;0
+ICE 25;2;ICE;1;Nürnberg Hbf;24;34;79;85
+ICE 25;2;ICE;2;Würzburg Hbf;27;31;53;144
+ICE 25;2;ICE;3;Fulda;9;19;38;188
+ICE 25;2;ICE;4;Kassel-Wilhelmshöhe;55;5;36;230
+ICE 25;2;ICE;5;Hannover Hbf;58;3;53;289
+ICE 25;2;ICE;6;Hamburg Hbf;12;;69;364
+ICE 29;1;ICE-Sprinter;0;München Hbf;;5;;0
+ICE 29;1;ICE-Sprinter;1;Nürnberg Hbf;24;34;79;85
+ICE 29;1;ICE-Sprinter;2;Erfurt Hbf;23;33;79;170
+ICE 29;1;ICE-Sprinter;3;Berlin Hbf;55;;112;288
 ICE 77;2;ICE;0;Berlin Hbf;;5;;0
-ICE 77;2;ICE;1;Hannover Hbf;26;;111;117
+ICE 77;2;ICE;1;Hannover Hbf;56;;111;117
 ICE 45;2;ICE;0;Köln Hbf;;34;;0
-ICE 45;2;ICE;1;Mannheim Hbf;56;5;112;118
-ICE 45;2;ICE;2;Stuttgart Hbf;15;;40;164
-ICE 20;1;ICE-Sprinter;0;Karlsruhe Hbf;;30;;0
-ICE 20;1;ICE-Sprinter;1;Mannheim Hbf;56;2;26;32
-ICE 20;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;40;78
-ICE 20;1;ICE-Sprinter;3;Kassel-Wilhelmshöhe;24;34;98;182
-ICE 20;1;ICE-Sprinter;4;Hannover Hbf;27;34;53;241
-ICE 20;1;ICE-Sprinter;5;Hamburg Hbf;13;;69;316
-ICE 60;2;ICE;0;Karlsruhe Hbf;;30;;0
-ICE 60;2;ICE;1;Stuttgart Hbf;15;20;45;51
-ICE 60;2;ICE;2;München Hbf;19;;149;206
+ICE 45;2;ICE;1;Mannheim Hbf;14;20;100;106
+ICE 45;2;ICE;2;Stuttgart Hbf;58;;38;150
+ICE 20;1;ICE-Sprinter;0;Karlsruhe Hbf;;21;;0
+ICE 20;1;ICE-Sprinter;1;Mannheim Hbf;14;23;23;29
+ICE 20;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;16;49;84
+ICE 20;1;ICE-Sprinter;3;Kassel-Wilhelmshöhe;55;5;99;189
+ICE 20;1;ICE-Sprinter;4;Hannover Hbf;58;3;53;248
+ICE 20;1;ICE-Sprinter;5;Hamburg Hbf;12;;69;323
+ICE 60;2;ICE;0;Karlsruhe Hbf;;21;;0
+ICE 60;2;ICE;1;Stuttgart Hbf;58;2;67;73
+ICE 60;2;ICE;2;München Hbf;55;;143;222
 ICE 13;1;ICE-Sprinter;0;Fulda;;19;;0
-ICE 13;1;ICE-Sprinter;1;Kassel-Wilhelmshöhe;24;;35;41
-IC 55;3;IC/EC;0;Leipzig Hbf;;2;;0
-IC 55;3;IC/EC;1;Dresden Hbf;13;;71;77
+ICE 13;1;ICE-Sprinter;1;Kassel-Wilhelmshöhe;55;;36;42
+IC 55;3;IC/EC;0;Leipzig Hbf;;6;;0
+IC 55;3;IC/EC;1;Dresden Hbf;55;;79;85
 ICE 10;2;ICE;0;Berlin Hbf;;5;;0
-ICE 10;2;ICE;1;Hannover Hbf;26;31;111;117
-ICE 10;2;ICE;2;Köln Hbf;24;;173;296
+ICE 10;2;ICE;1;Hannover Hbf;56;2;111;117
+ICE 10;2;ICE;2;Köln Hbf;24;;172;295
 ICE 24;2;ICE;0;Frankfurt(Main)Hbf;;16;;0
-ICE 24;2;ICE;1;Kassel-Wilhelmshöhe;24;34;98;104
-ICE 24;2;ICE;2;Hannover Hbf;27;34;53;163
-ICE 24;2;ICE;3;Hamburg Hbf;13;;69;238
-ICE 27;2;ICE;0;Dresden Hbf;;20;;0
-ICE 27;2;ICE;1;Berlin Hbf;55;;125;131
+ICE 24;2;ICE;1;Kassel-Wilhelmshöhe;55;5;99;105
+ICE 24;2;ICE;2;Hannover Hbf;58;3;53;164
+ICE 24;2;ICE;3;Hamburg Hbf;12;;69;239
+ICE 27;2;ICE;0;Dresden Hbf;;2;;0
+ICE 27;2;ICE;1;Berlin Hbf;55;;113;119
 ICE 28;1;ICE-Sprinter;0;Hamburg Hbf;;17;;0
 ICE 28;1;ICE-Sprinter;1;Berlin Hbf;55;5;128;134
-ICE 28;1;ICE-Sprinter;2;Leipzig Hbf;58;2;83;223
-ICE 28;1;ICE-Sprinter;3;Erfurt Hbf;14;18;42;271
-ICE 28;1;ICE-Sprinter;4;Nürnberg Hbf;21;28;93;370
-ICE 28;1;ICE-Sprinter;5;München Hbf;19;;81;457
+ICE 28;1;ICE-Sprinter;2;Leipzig Hbf;56;6;81;221
+ICE 28;1;ICE-Sprinter;3;Erfurt Hbf;23;33;47;274
+ICE 28;1;ICE-Sprinter;4;Nürnberg Hbf;24;34;81;361
+ICE 28;1;ICE-Sprinter;5;München Hbf;55;;81;448
 ICE 16;2;ICE;0;Bremen Hbf;;17;;0
-ICE 16;2;ICE;1;Hannover Hbf;26;;69;75
-ECE 20;2;ICE;0;Karlsruhe Hbf;;30;;0
-ECE 20;2;ICE;1;Mannheim Hbf;56;2;26;32
-ECE 20;2;ICE;2;Frankfurt(Main)Hbf;12;16;40;78
-ECE 20;2;ICE;3;Kassel-Wilhelmshöhe;24;34;98;182
-ECE 20;2;ICE;4;Hannover Hbf;27;34;53;241
-ECE 20;2;ICE;5;Hamburg Hbf;13;;69;316
-ECE 85;2;ICE;0;Karlsruhe Hbf;;30;;0
-ECE 85;2;ICE;1;Mannheim Hbf;56;2;26;32
-ECE 85;2;ICE;2;Frankfurt(Main)Hbf;12;;40;78
-ICE 51;2;ICE;0;Dresden Hbf;;17;;0
-ICE 51;2;ICE;1;Leipzig Hbf;58;2;71;77
-ICE 51;2;ICE;2;Erfurt Hbf;14;18;42;125
-ICE 51;2;ICE;3;Kassel-Wilhelmshöhe;24;34;96;227
-ICE 51;2;ICE;4;Dortmund Hbf;57;3;143;376
-ICE 51;2;ICE;5;Duisburg Hbf;8;;35;417
-ICE 49;2;ICE;0;Köln Hbf;;34;;0
-ICE 49;2;ICE;1;Frankfurt(Main)Hbf;12;;68;74
-ICE 14;2;ICE;0;Hannover Hbf;;34;;0
-ICE 14;2;ICE;1;Dortmund Hbf;57;;113;119
+ICE 16;2;ICE;1;Hannover Hbf;56;;69;75
+ECE 20;2;ICE;0;Karlsruhe Hbf;;21;;0
+ECE 20;2;ICE;1;Mannheim Hbf;14;23;23;29
+ECE 20;2;ICE;2;Frankfurt(Main)Hbf;12;16;49;84
+ECE 20;2;ICE;3;Kassel-Wilhelmshöhe;55;5;99;189
+ECE 20;2;ICE;4;Hannover Hbf;58;3;53;248
+ECE 20;2;ICE;5;Hamburg Hbf;12;;69;323
+ECE 85;2;ICE;0;Karlsruhe Hbf;;21;;0
+ECE 85;2;ICE;1;Mannheim Hbf;14;23;23;29
+ECE 85;2;ICE;2;Frankfurt(Main)Hbf;12;;49;84
+ICE 51;2;ICE;0;Dresden Hbf;;5;;0
+ICE 51;2;ICE;1;Leipzig Hbf;56;6;81;87
+ICE 51;2;ICE;2;Erfurt Hbf;23;33;47;140
+ICE 51;2;ICE;3;Kassel-Wilhelmshöhe;55;5;112;258
+ICE 51;2;ICE;4;Dortmund Hbf;56;3;141;405
+ICE 51;2;ICE;5;Duisburg Hbf;8;;35;446
+ICE 49;2;ICE;0;Köln Hbf;;31;;0
+ICE 49;2;ICE;1;Frankfurt(Main)Hbf;12;;71;77
+ICE 14;2;ICE;0;Hannover Hbf;;3;;0
+ICE 14;2;ICE;1;Dortmund Hbf;56;;113;119
 ICE 4;1;ICE-Sprinter;0;Hamburg Hbf;;17;;0
-ICE 4;1;ICE-Sprinter;1;Hannover Hbf;26;34;69;75
-ICE 4;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;;158;239
+ICE 4;1;ICE-Sprinter;1;Hannover Hbf;56;3;69;75
+ICE 4;1;ICE-Sprinter;2;Frankfurt(Main)Hbf;12;;159;240
 ICE 3;1;ICE-Sprinter;0;Berlin Hbf;;5;;0
 ICE 3;1;ICE-Sprinter;1;Frankfurt(Main)Hbf;9;;244;250
 IC 51;3;IC/EC;0;Dortmund Hbf;;3;;0
-IC 51;3;IC/EC;1;Kassel-Wilhelmshöhe;24;34;141;147
-IC 51;3;IC/EC;2;Erfurt Hbf;14;;100;253
-IC 60;3;IC/EC;0;Karlsruhe Hbf;;30;;0
-IC 60;3;IC/EC;1;Stuttgart Hbf;15;;45;51
-ICE 6;1;ICE-Sprinter;0;Stuttgart Hbf;;20;;0
-ICE 6;1;ICE-Sprinter;1;Nürnberg Hbf;24;28;154;160
-ICE 6;1;ICE-Sprinter;2;Berlin Hbf;55;;177;343
+IC 51;3;IC/EC;1;Kassel-Wilhelmshöhe;55;5;142;148
+IC 51;3;IC/EC;2;Erfurt Hbf;23;;108;262
+IC 60;3;IC/EC;0;Karlsruhe Hbf;;21;;0
+IC 60;3;IC/EC;1;Stuttgart Hbf;58;;67;73
+ICE 6;1;ICE-Sprinter;0;Stuttgart Hbf;;2;;0
+ICE 6;1;ICE-Sprinter;1;Nürnberg Hbf;24;34;142;148
+ICE 6;1;ICE-Sprinter;2;Berlin Hbf;55;;171;325
 ICE-Sprinter 1;1;ICE-Sprinter;0;Frankfurt(Main)Hbf;;16;;0
-ICE-Sprinter 1;1;ICE-Sprinter;1;Hannover Hbf;26;34;160;166
-ICE-Sprinter 1;1;ICE-Sprinter;2;Hamburg Hbf;13;;69;241
+ICE-Sprinter 1;1;ICE-Sprinter;1;Hannover Hbf;56;3;160;166
+ICE-Sprinter 1;1;ICE-Sprinter;2;Hamburg Hbf;12;;69;241
 ICE-Sprinter 2;1;ICE-Sprinter;0;Hamburg Hbf;;17;;0
 ICE-Sprinter 2;1;ICE-Sprinter;1;Bremen Hbf;13;17;56;62
-ICE-Sprinter 2;1;ICE-Sprinter;2;Münster(Westf)Hbf;10;20;83;151
-ICE-Sprinter 2;1;ICE-Sprinter;3;Dortmund Hbf;57;3;37;194
+ICE-Sprinter 2;1;ICE-Sprinter;2;Münster(Westf)Hbf;16;25;89;157
+ICE-Sprinter 2;1;ICE-Sprinter;3;Dortmund Hbf;56;3;31;194
 ICE-Sprinter 2;1;ICE-Sprinter;4;Köln Hbf;24;;81;281
-ICE-Sprinter 3;1;ICE-Sprinter;0;Köln Hbf;;34;;0
-ICE-Sprinter 3;1;ICE-Sprinter;1;Hannover Hbf;27;34;173;179
-ICE-Sprinter 3;1;ICE-Sprinter;2;Berlin Hbf;55;;111;296
-ICE-Sprinter 4;1;ICE-Sprinter;0;München Hbf;;29;;0
-ICE-Sprinter 4;1;ICE-Sprinter;1;Nürnberg Hbf;21;28;82;88
-ICE-Sprinter 4;1;ICE-Sprinter;2;Erfurt Hbf;14;;76;170
-ICE-Sprinter 5;1;ICE-Sprinter;0;Frankfurt(Main)Hbf;;19;;0
-ICE-Sprinter 5;1;ICE-Sprinter;1;Erfurt Hbf;14;18;145;151
-ICE-Sprinter 5;1;ICE-Sprinter;2;Berlin Hbf;55;;97;254
-ICE-Sprinter 7;1;ICE-Sprinter;0;Stuttgart Hbf;;20;;0
-ICE-Sprinter 7;1;ICE-Sprinter;1;Nürnberg Hbf;24;28;154;160
-ICE-Sprinter 7;1;ICE-Sprinter;2;Berlin Hbf;55;;177;343
+ICE-Sprinter 3;1;ICE-Sprinter;0;Köln Hbf;;31;;0
+ICE-Sprinter 3;1;ICE-Sprinter;1;Hannover Hbf;58;3;177;183
+ICE-Sprinter 3;1;ICE-Sprinter;2;Berlin Hbf;55;;112;301
+ICE-Sprinter 4;1;ICE-Sprinter;0;München Hbf;;5;;0
+ICE-Sprinter 4;1;ICE-Sprinter;1;Nürnberg Hbf;24;34;79;85
+ICE-Sprinter 4;1;ICE-Sprinter;2;Erfurt Hbf;23;;79;170
+ICE-Sprinter 5;1;ICE-Sprinter;0;Frankfurt(Main)Hbf;;17;;0
+ICE-Sprinter 5;1;ICE-Sprinter;1;Erfurt Hbf;23;33;126;132
+ICE-Sprinter 5;1;ICE-Sprinter;2;Berlin Hbf;55;;112;250
+ICE-Sprinter 7;1;ICE-Sprinter;0;Stuttgart Hbf;;2;;0
+ICE-Sprinter 7;1;ICE-Sprinter;1;Nürnberg Hbf;24;34;142;148
+ICE-Sprinter 7;1;ICE-Sprinter;2;Berlin Hbf;55;;171;325

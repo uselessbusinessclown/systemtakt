@@ -3,9 +3,13 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 # paths.py liegt in src/lib — erreichbar sowohl aus src/ als auch aus src/lib und src/legacy
 sys.path[:0] = [os.path.join(_HERE, 'lib'), os.path.join(os.path.dirname(_HERE), 'lib')]
 from paths import ROOT, DATA, OUT, DB, GTFS  # noqa: E402,F401
-import sys; import knotenwahl as K, opt2, pesp, sqlite3, json, time
+import knotenwahl as K, pesp, sqlite3, json, time, collections
 con=sqlite3.connect(DB)
-rank=[r[0] for r in con.execute("SELECT name FROM itf_knotenzeit ORDER BY gewicht DESC")]
+# Rangfolge nach Verkehrsgewicht der anliegenden ITF-Kanten (Schritt 09). Früher kam sie aus
+# itf_knotenzeit — die enthält aber erst nach der Optimierung Werte, und dann nur 20 Knoten.
+gw=collections.Counter()
+for a,b,w in con.execute("SELECT a,b,gewicht FROM itf_kante"): gw[a]+=w; gw[b]+=w
+rank=[n for n,_ in gw.most_common()]
 alle=set(rank)
 res={}
 for n in (16,20,24,30,40,64):

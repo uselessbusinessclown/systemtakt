@@ -52,7 +52,9 @@ wend_gm=sum(r[4] for r in rows if r[0]=='Frankfurt(Main)Hbf' and r[1]=='wendend/
 wend_f =sum(r[3] for r in rows if r[0]=='Frankfurt(Main)Hbf' and r[1]=='wendend/endend')
 CAP4=4*18*60
 V=json.load(open(os.path.join(DATA, 'varianten.json')))
-V['V0']['kosten']=13934.8
+kjg={k:V[k]['kosten']/V[k]['gewicht'] for k in ('V0','V1','V2')}
+def schlechter(k): return f"Taktqualität {100*(kjg[k]/kjg['V0']-1):.0f} % schlechter"
+ent_b=100*spr_gm/gh; ent_c=100*(wend_gm-wend_f*6)/gh; ausl_a=100*(gh+ga)/CAP4
 vr=[
  ('Status quo','Frankfurt Hbf ist Vollknoten, der Flughafen-Fernbahnhof ein Durchgangshalt',
   V['V0']['kanten'],V['V0']['gewicht'],V['V0']['kosten'],V['V0']['beschl_kanten'],
@@ -62,17 +64,17 @@ vr=[
   V['V1']['kanten'],V['V1']['gewicht'],V['V1']['kosten'],V['V1']['beschl_kanten'],
   V['V1']['anteil_sollband_pct'],V['V1']['mittlere_reserve_pct'],':18 / :48',':00 / :30',
   gh-spr_gm,ga+spr_gm,round(100*(ga+spr_gm)/CAP4,0),
-  'Taktqualität 43 % schlechter; Hbf nur um 10 % entlastet'),
+  f"{schlechter('V1')}; Hbf nur um {ent_b:.0f} % entlastet"),
  ('Variante A','Gesamter Fernverkehr an den Flughafen-Fernbahnhof, Hbf nur noch Nahverkehr',
   V['V2']['kanten'],V['V2']['gewicht'],V['V2']['kosten'],V['V2']['beschl_kanten'],
   V['V2']['anteil_sollband_pct'],V['V2']['mittlere_reserve_pct'],'entfällt',':12 / :42',
   0,gh+ga,round(100*(gh+ga)/CAP4,0),
-  'Taktqualität 17 % schlechter; Flughafen mit 4 Gleisen rechnerisch über 100 % ausgelastet'),
+  f"{schlechter('V2')}; Flughafen mit 4 Gleisen rechnerisch "+(f"über 100 % ausgelastet" if ausl_a>100 else f"zu {ausl_a:.0f} % ausgelastet")),
  ('Variante C','Fernbahntunnel: Hbf wird Durchgangsbahnhof, wendende Züge werden durchgebunden',
   V['V0']['kanten'],V['V0']['gewicht'],V['V0']['kosten'],V['V0']['beschl_kanten'],
   V['V0']['anteil_sollband_pct'],V['V0']['mittlere_reserve_pct'],':16 / :46','frei (Durchfahrt)',
   gh-(wend_gm-wend_f*6),ga,round(100*ga/CAP4,0),
-  'Taktqualität unverändert gut; Hbf um 59 % entlastet'),
+  f"Taktqualität unverändert gut; Hbf um {ent_c:.0f} % entlastet"),
 ]
 cur.executemany("INSERT INTO ffm_varianten VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
   [(v[0],v[1],64 if v[0]!='Variante B' else 65,v[2],v[3],v[4],round(v[4]/v[3],2),v[5],v[6],v[7],v[8],v[9],

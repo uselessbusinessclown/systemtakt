@@ -90,32 +90,38 @@ Knotenminuten aus unserem eigenen Fahrplan exakt wieder. Erst danach ist eine Au
 
 | Knoten | unser | Gutachterentwurf | Knotengüte dort |
 |---|---:|---:|---:|
-| Münster (Westf) Hbf | :15 | :00 | 92 % |
-| Dresden Hbf | :15 | :00 | 75 % |
-| Erfurt Hbf | :16 | :00 | 73 % |
+| Münster (Westf) Hbf | :21 | :00 | 92 % |
+| Dresden Hbf | :00 | :00 | 75 % |
+| Erfurt Hbf | :28 | :00 | 73 % |
 | Würzburg Hbf | :29 | :00 | 69 % |
-| Karlsruhe Hbf | :27 | :02 | 61 % |
-| Leipzig Hbf | :00 | :14 | 58 % |
+| Karlsruhe Hbf | :19 | :02 | 61 % |
+| Leipzig Hbf | :01 | :14 | 58 % |
 | Köln Hbf | :29 | :15 | 57 % |
-| Nürnberg Hbf | :26 | :00 | 55 % |
+| Nürnberg Hbf | :29 | :00 | 55 % |
 | Bremen Hbf | :15 | :15 | 54 % |
-| Mannheim Hbf | :00 | :00 | 53 % |
-| München Hbf | :24 | :16 | 52 % |
-| Hannover Hbf | :29 | :00 | 50 % |
-| Stuttgart Hbf | :17 | :00 | 48 % |
-| Duisburg Hbf | :13 | :02 | 41 % |
+| Mannheim Hbf | :18 | :00 | 53 % |
+| München Hbf | :00 | :16 | 52 % |
+| Hannover Hbf | :00 | :00 | 50 % |
+| Stuttgart Hbf | :00 | :00 | 48 % |
+| Duisburg Hbf | :10 | :02 | 41 % |
 | Frankfurt (Main) Hbf | :14 | :22 | 38 % |
 | Hamburg Hbf | :15 | :08 | 36 % |
-| Kassel-Wilhelmshöhe | :29 | :16 | 36 % |
+| Kassel-Wilhelmshöhe | :00 | :16 | 36 % |
 | Dortmund Hbf | :00 | :15 | 35 % |
 | Berlin Hbf | :00 | :00 | 35 % |
 | Fulda | :14 | :13 | 34 % |
 
 Der Knotenplan ist nur bis auf eine gemeinsame Verschiebung eindeutig — das ist Ergebnis 3
 der Studie und numerisch nachgewiesen. Also darf man die beste Verschiebung suchen und
-erst danach vergleichen. Sie beträgt +13 Minuten und führt zu **7,0 min mittlerer
-Abweichung**; bei völlig unabhängiger Lage wären 7,5 min zu erwarten. Sieben der zwanzig
-Knoten liegen danach innerhalb von drei Minuten, dreizehn nicht.
+erst danach vergleichen. Sie beträgt 0 Minuten und führt zu **6,6 min mittlerer
+Abweichung**; bei völlig unabhängiger Lage wären 7,5 min zu erwarten. Neun der zwanzig
+Knoten liegen innerhalb von drei Minuten, elf nicht.
+
+*Stand:* Die Spalte „unser“ und diese Verschiebung sind für den aktuellen Knotenplan
+neu gerechnet (aus der Tabelle selbst). Für den früheren Plan ergaben sie +13 Minuten,
+7,0 min und sieben von zwanzig. Die übrigen Zahlen dieses Kapitels — Eichprobe,
+Knotengüte unseres Fahrplans — brauchen die Rohdaten unter `backtest/input/` und sind
+für den neuen Plan nicht nachgerechnet.
 
 Das ist kein Beleg für Übereinstimmung. Aber es ist auch kein Beleg gegen unseren Plan,
 denn:

@@ -52,7 +52,11 @@ cur.executescript("""DROP TABLE IF EXISTS itf_kante;
 CREATE TABLE itf_kante(a_id TEXT,b_id TEXT,a TEXT,b TEXT,
  t_min INT,t_p15 INT,t_median INT,zwischenhalte INT,zwischen TEXT,
  f_sprinter REAL,f_ice REAL,f_ic REAL,f_gesamt REAL,gewicht REAL,linien TEXT,
+ t_best INT,
  PRIMARY KEY(a_id,b_id));""")
+# t_min wird in Schritt 10 auf die Systemfahrzeit der Linien angehoben. t_best behält die
+# heutige Bestzeit; auf ihr rechnen die Vergleiche (Zentralität, Beschleunigung, Raster,
+# Zentrierung, Frankfurt), damit sie nicht davon abhängen, ob Schritt 10 schon gelaufen ist.
 rows=[]
 for (a,b),e in E.items():
     tot=e['spr']+e['ice']+e['ic']
@@ -61,8 +65,8 @@ for (a,b),e in E.items():
     w = 3*e['spr'] + 2*e['ice'] + 1*e['ic']
     rows.append((a,b,nm[a],nm[b],ts[0],p15,int(st.median(ts)),min(e['zw']),
                  ' > '.join(e['zwn'] or []), round(e['spr'],2),round(e['ice'],2),round(e['ic'],2),
-                 round(tot,2), round(w,2), ', '.join(k for k,_ in e['lin'].most_common(8))))
-cur.executemany("INSERT INTO itf_kante VALUES(%s)"%','.join('?'*15), rows)
+                 round(tot,2), round(w,2), ', '.join(k for k,_ in e['lin'].most_common(8)), ts[0]))
+cur.executemany("INSERT INTO itf_kante VALUES(%s)"%','.join('?'*16), rows)
 con.commit()
 print('ITF-Knoten:',len(NID),' ITF-Kanten:',len(rows))
 for r in cur.execute("SELECT a,b,t_min,t_p15,zwischenhalte,f_gesamt,gewicht FROM itf_kante ORDER BY gewicht DESC LIMIT 25"):
