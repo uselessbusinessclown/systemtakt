@@ -5,7 +5,7 @@ PY := python3
 SRC := src
 
 .DEFAULT_GOAL := help
-.PHONY: help all daten analyse optimierung vergleich fahrplan ausgaben pruefen clean
+.PHONY: help all daten analyse optimierung vergleich fahrplan ausgaben pruefen test clean
 
 ## 0 — Übersicht der Ziele
 help:
@@ -17,7 +17,8 @@ help:
 	@echo "  fahrplan     Zielliniennetz und Minutenplan zum Tagesfahrplan ausrollen"
 	@echo "  ausgaben     PDFs, Word-Studie, Excel-Arbeitsmappe und CSV-Ausleitung erzeugen"
 	@echo "  all          alles der Reihe nach"
-	@echo "  pruefen      dieselben Prüfungen wie im CI"
+	@echo "  pruefen      dieselben Prüfungen wie im CI (inklusive test)"
+	@echo "  test         Regressionstests gegen data/bahn.db (SYSTEMTAKT_DB=… für eine andere)"
 	@echo "  clean        Rohdaten und Zwischenstände entfernen"
 	@echo
 	@echo "Bekannte Lücken der Reproduktion: docs/07-bekannte-luecken.md"
@@ -86,7 +87,12 @@ pruefen:
 	$(PY) -m compileall -q $(SRC)
 	$(PY) tools/check_bootstrap.py
 	$(PY) tools/check_links.py
-	@command -v ruff >/dev/null && ruff check $(SRC) || echo "ruff nicht installiert — übersprungen"
+	$(PY) -m unittest discover -s tests
+	@command -v ruff >/dev/null && ruff check $(SRC) tests || echo "ruff nicht installiert — übersprungen"
+
+## Nur die Regressionstests (SYSTEMTAKT_DB=pfad/zur/bahn.db für eine andere Datenbank)
+test:
+	$(PY) -m unittest discover -s tests
 
 clean:
 	rm -rf data/gtfs_fv

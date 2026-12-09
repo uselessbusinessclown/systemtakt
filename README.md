@@ -84,6 +84,7 @@ data/       bahn.db (SQLite, 36 Tabellen) und CSV-Export aller Tabellen
 output/     Die fertigen PDFs, die Word-Studie und die Excel-Arbeitsmappe
 backtest/   Gegenprobe gegen den offiziellen Deutschlandtakt
 tools/      Die Prüfungen, die auch im CI laufen
+tests/      Regressionstests gegen data/bahn.db: Knotenfenster, Taktbedingung, nichts schneller als heute, README-Zahlen
 ```
 
 Einstiegspunkte:

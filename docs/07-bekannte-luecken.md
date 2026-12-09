@@ -78,7 +78,32 @@ nicht im Repository, ein Wiederaufbau ist ohne `make daten` also nicht möglich.
 
 Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
 
-### Kleinigkeiten
+### Offen: Jede sechste Knoten-zu-Knoten-Fahrt verpasst ihre Soll-Lage
+
+Aufgefallen beim Schreiben von [`tests/test_zuege.py`](../tests/test_zuege.py). Von den 2.754
+Fahrten zwischen zwei benachbarten Vollknoten im Tagesfahrplan treffen 2.286 die
+Soll-Fahrzeit aus `itf_ergebnis` genau. Die übrigen **468** brauchen 30, 60 oder 90
+Minuten länger — zusammen 17.550 Zugminuten je Tag. Taktkonform ist das (die Tests
+verlangen nur „Soll-Zeit modulo 30"), aber es ist Wartezeit, die kein Anschluss erklärt.
+
+`src/lib/fahrplan2.py` übernimmt die Soll-Zeit nur, wenn die eigene Fahrzeit der Linie
+darunter liegt; sonst rundet es auf die nächste Lage. Am häufigsten betroffen:
+
+| Linie | Abschnitt | mehr als Soll |
+|---|---|---:|
+| ICE 25, ECE 20, ICE-Sprinter 1 | Hamburg – Hannover, beide Richtungen | 30 min |
+| ICE 25, ICE 41 | Würzburg – Nürnberg | 30 min |
+| ECE 85 | Karlsruhe – Mannheim | 30 min |
+| ICE 1 | Frankfurt – Köln, beide Richtungen | 90 min |
+
+Dass selbst der Sprinter zwischen Hamburg und Hannover eine halbe Stunde verliert,
+spricht dafür, dass die Basiszeit dieser Kanten für einen Teil der Linien zu knapp ist —
+`t_basis` ist höchstens das 75-%-Quantil der Linienzeiten und höchstens das 1,25-Fache
+der schnellsten Fahrt (`build_edges` in `src/lib/knotenwahl.py`); langsamere Linien fallen
+also systematisch heraus. Ob sich das mit einer anderen Basiszeit oder einer zweiten
+Taktlage für diese Linien beheben lässt, ist nicht untersucht.
+
+## Kleinigkeiten
 
 * **`/tmp` fest verdrahtet.** `src/02_stations.py` liest die Staats- und
   Bundeslandgrenzen aus `/tmp/countries.geojson` und `/tmp/bl.geojson` — genau dorthin lädt
@@ -89,10 +114,13 @@ Wiederherstellen lässt sich der Stand mit `git checkout -- data/bahn.db`.
   Fassung 3 und bleibt als Beleg liegen.
 * **Die Lizenz nennt keinen Rechteinhaber.** In [`LICENSE`](../LICENSE) steht
   „Copyright (c) 2026" ohne Namen.
-* **Keine Tests.** Geprüft wird im CI nur, dass alles übersetzt, keine Namen undefiniert
-  sind, der Pfad-Bootstrap trägt und kein Verweis in der Dokumentation tot ist. Ob die
-  Optimierung das Richtige rechnet, prüft niemand automatisch — dafür steht der
-  Optimalitätsnachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
+* **Erledigt: Tests.** [`tests/`](../tests/) prüft im CI an der eingecheckten Datenbank,
+  ob der Plan das Modell einhält: jeder Halt an einem Vollknoten im Fenster seiner
+  Richtung, nichts schneller als heute (Netzkante, Knotenabschnitt, Teilstrecke), die
+  Taktbedingung beider Richtungen je Kante, Knotenabschnitte gleich der Soll-Zeit modulo
+  30, die Kennzahlen im README gegen die Datenbank, und der Optimierer an kleinen Netzen
+  mit bekannter Lösung. *Nicht* geprüft wird, ob die Lösung optimal ist — dafür steht
+  weiter der Nachweis von HiGHS in [`02-methodik.md`](02-methodik.md).
 
 ---
 
