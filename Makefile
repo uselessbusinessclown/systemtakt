@@ -69,7 +69,8 @@ pruefen:
 	$(PY) -m compileall -q $(SRC)
 	$(PY) tools/check_bootstrap.py
 	$(PY) tools/check_links.py
-	@command -v ruff >/dev/null && ruff check $(SRC) || echo "ruff nicht installiert — übersprungen"
+	$(PY) -m unittest discover -s tests
+	@command -v ruff >/dev/null && ruff check $(SRC) tests || echo "ruff nicht installiert — übersprungen"
 
 clean:
 	rm -rf data/gtfs_fv
